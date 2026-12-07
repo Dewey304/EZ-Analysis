@@ -1,0 +1,88 @@
+========== EZ AUTO ENVIRONMENT ==========
+Mon Dec  7 23:24:58 UTC 2026
+========== EXISTING SCRIPTS ==========
+/storage/internal_new/EZ_UPLOAD.sh
+/storage/internal_new/EZ_AUTO.sh
+========== AVAILABLE TOOLS ==========
+apktool      NOT FOUND
+java         /opt/java/jdk1.8.0_212/bin/java
+jadx         NOT FOUND
+baksmali     NOT FOUND
+smali        NOT FOUND
+readelf      NOT FOUND
+nm           NOT FOUND
+strings      NOT FOUND
+objdump      NOT FOUND
+git          /usr/bin/git
+========== PROJECT FILES ==========
+========== UPLOAD SCRIPT ==========
+#!/bin/bash
+set -eu
+
+SRC="/storage/internal_new"
+WORK="$SRC/.ez_github_upload"
+REPO="https://github.com/Dewey304/EZ-Analysis.git"
+
+mkdir -p "$WORK"
+cd "$WORK"
+
+if [ ! -d .git ]; then
+    git init
+    git checkout -b main
+    git remote add origin "$REPO"
+    git config user.name "EZ Report Uploader"
+    git config user.email "ez-report@localhost"
+fi
+
+# Xóa bản sao cũ để đồng bộ báo cáo hiện tại
+find "$WORK" -maxdepth 1 -type f -name "*.txt" -delete
+
+COUNT=0
+for f in "$SRC"/*.txt; do
+    [ -s "$f" ] || continue
+    name=$(basename "$f")
+
+    case "$name" in
+        *KEY*|*LOGIN*|*ACTIVATION*|*AUTH*|*TOKEN*|*PASSWORD*|*SECRET*)
+            echo "Bo qua file nhay cam: $name"
+            continue
+            ;;
+    esac
+
+    cp "$f" "$WORK/$name"
+    COUNT=$((COUNT+1))
+done
+
+if [ "$COUNT" -eq 0 ]; then
+    echo "Khong co file TXT phu hop."
+    exit 1
+fi
+
+# Kiểm tra một số mẫu thông tin xác thực
+if grep -Eiq 'gh[pousr]_[A-Za-z0-9_]{20,}|github_pat_[A-Za-z0-9_]{20,}' "$WORK"/*.txt; then
+    echo "Canh bao: phat hien chuoi giong GitHub token. Huy upload."
+    exit 1
+fi
+
+git add -A
+
+if ! git diff --cached --quiet; then
+    git commit -m "Upload EZ analysis reports"
+fi
+
+echo "Dang upload $COUNT file..."
+git push -u origin main
+
+echo "================================"
+echo "UPLOAD THANH CONG"
+echo "================================"
+echo "Repository:"
+echo "https://github.com/Dewey304/EZ-Analysis"
+echo "Danh sach file:"
+for f in "$WORK"/*.txt; do
+    [ -f "$f" ] || continue
+    echo "https://github.com/Dewey304/EZ-Analysis/blob/main/$(basename "$f")"
+done
+========== GITHUB REMOTE ==========
+origin	https://github.com/Dewey304/EZ-Analysis.git (fetch)
+origin	https://github.com/Dewey304/EZ-Analysis.git (push)
