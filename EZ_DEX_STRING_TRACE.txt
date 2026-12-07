@@ -1,0 +1,7 @@
+===== DEX STRINGS: LOGIN / KEY / JNI =====
+
+===== NATIVE LIB STRINGS =====
+
+===== FILE HASHES =====
+48c914718c6dd1f402639623c24ff52569bc4d55ff74c45c31e0d42db4800c26  classes.dex
+146938e3b7890083cf9da82156c7683361041eecdcf6ea97805de2d6e99fa56d  lib/arm64-v8a/libdfhotfix.so

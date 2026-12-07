@@ -1,0 +1,275 @@
+========== APPLICATION CLASSES ==========
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/ApkProvider.smali
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/Clone$$ExternalSyntheticLambda0.smali
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/Clone$$ExternalSyntheticLambda1.smali
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/Clone$$ExternalSyntheticLambda2.smali
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/Clone$$ExternalSyntheticLambda3.smali
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/Clone$$ExternalSyntheticLambda4.smali
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/Clone$1$$ExternalSyntheticLambda0.smali
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/Clone$1.smali
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/Clone$Pack.smali
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/Clone.smali
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/CyberHeaderView$$ExternalSyntheticLambda0.smali
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/CyberHeaderView.smali
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/EzBackgroundView.smali
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/EzLogoView.smali
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/IShellService$Default.smali
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/IShellService$Stub$Proxy.smali
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/IShellService$Stub.smali
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/IShellService.smali
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LedBorderView$$ExternalSyntheticLambda0.smali
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LedBorderView.smali
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity$$ExternalSyntheticLambda0.smali
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity$$ExternalSyntheticLambda1.smali
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity$$ExternalSyntheticLambda2.smali
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity$$ExternalSyntheticLambda3.smali
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity$$ExternalSyntheticLambda4.smali
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity$$ExternalSyntheticLambda5.smali
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity$$ExternalSyntheticLambda6.smali
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity$$ExternalSyntheticLambda7.smali
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity$$ExternalSyntheticLambda8.smali
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity$1.smali
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity.smali
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/MainActivity$$ExternalSyntheticLambda0.smali
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/MainActivity$$ExternalSyntheticLambda1.smali
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/MainActivity$$ExternalSyntheticLambda2.smali
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/MainActivity$$ExternalSyntheticLambda3.smali
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/MainActivity$$ExternalSyntheticLambda4.smali
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/MainActivity$$ExternalSyntheticLambda5.smali
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/MainActivity$$ExternalSyntheticLambda6.smali
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/MainActivity$$ExternalSyntheticLambda7.smali
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/MainActivity$1.smali
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/MainActivity$2.smali
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/MainActivity$3.smali
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/MainActivity.smali
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/R$attr.smali
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/R$color.smali
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/R$drawable.smali
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/R$id.smali
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/R$layout.smali
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/R$mipmap.smali
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/R$raw.smali
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/R$string.smali
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/R$style.smali
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/R$styleable.smali
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/R.smali
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/UserService.smali
+
+========== CLASS DEFINITIONS ==========
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/ApkProvider.smali:1:.class public Lcom/lrj/kpmr/ApkProvider;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/ApkProvider.smali:2:.super Landroid/content/ContentProvider;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/Clone$$ExternalSyntheticLambda3.smali:1:.class public final synthetic Lcom/lrj/kpmr/Clone$$ExternalSyntheticLambda3;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/Clone$$ExternalSyntheticLambda3.smali:2:.super Ljava/lang/Object;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/Clone$$ExternalSyntheticLambda2.smali:1:.class public final synthetic Lcom/lrj/kpmr/Clone$$ExternalSyntheticLambda2;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/Clone$$ExternalSyntheticLambda2.smali:2:.super Ljava/lang/Object;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/Clone$$ExternalSyntheticLambda0.smali:1:.class public final synthetic Lcom/lrj/kpmr/Clone$$ExternalSyntheticLambda0;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/Clone$$ExternalSyntheticLambda0.smali:2:.super Ljava/lang/Object;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/Clone$$ExternalSyntheticLambda1.smali:1:.class public final synthetic Lcom/lrj/kpmr/Clone$$ExternalSyntheticLambda1;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/Clone$$ExternalSyntheticLambda1.smali:2:.super Ljava/lang/Object;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/CyberHeaderView$$ExternalSyntheticLambda0.smali:1:.class public final synthetic Lcom/lrj/kpmr/CyberHeaderView$$ExternalSyntheticLambda0;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/CyberHeaderView$$ExternalSyntheticLambda0.smali:2:.super Ljava/lang/Object;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/Clone.smali:1:.class public Lcom/lrj/kpmr/Clone;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/Clone.smali:2:.super Ljava/lang/Object;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/Clone$Pack.smali:1:.class final Lcom/lrj/kpmr/Clone$Pack;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/Clone$Pack.smali:2:.super Ljava/lang/Object;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/Clone$1.smali:1:.class Lcom/lrj/kpmr/Clone$1;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/Clone$1.smali:2:.super Landroid/content/BroadcastReceiver;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/Clone$1$$ExternalSyntheticLambda0.smali:1:.class public final synthetic Lcom/lrj/kpmr/Clone$1$$ExternalSyntheticLambda0;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/Clone$1$$ExternalSyntheticLambda0.smali:2:.super Ljava/lang/Object;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/Clone$$ExternalSyntheticLambda4.smali:1:.class public final synthetic Lcom/lrj/kpmr/Clone$$ExternalSyntheticLambda4;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/Clone$$ExternalSyntheticLambda4.smali:2:.super Ljava/lang/Object;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/EzLogoView.smali:1:.class public Lcom/lrj/kpmr/EzLogoView;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/EzLogoView.smali:2:.super Landroid/view/View;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/EzBackgroundView.smali:1:.class public Lcom/lrj/kpmr/EzBackgroundView;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/EzBackgroundView.smali:2:.super Landroid/view/View;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/CyberHeaderView.smali:1:.class public Lcom/lrj/kpmr/CyberHeaderView;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/CyberHeaderView.smali:2:.super Landroid/view/View;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LedBorderView$$ExternalSyntheticLambda0.smali:1:.class public final synthetic Lcom/lrj/kpmr/LedBorderView$$ExternalSyntheticLambda0;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LedBorderView$$ExternalSyntheticLambda0.smali:2:.super Ljava/lang/Object;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/IShellService.smali:1:.class public interface abstract Lcom/lrj/kpmr/IShellService;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/IShellService.smali:2:.super Ljava/lang/Object;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/IShellService$Stub.smali:1:.class public abstract Lcom/lrj/kpmr/IShellService$Stub;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/IShellService$Stub.smali:2:.super Landroid/os/Binder;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/IShellService$Stub$Proxy.smali:1:.class Lcom/lrj/kpmr/IShellService$Stub$Proxy;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/IShellService$Stub$Proxy.smali:2:.super Ljava/lang/Object;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/IShellService$Default.smali:1:.class public Lcom/lrj/kpmr/IShellService$Default;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/IShellService$Default.smali:2:.super Ljava/lang/Object;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity$$ExternalSyntheticLambda1.smali:1:.class public final synthetic Lcom/lrj/kpmr/LoginActivity$$ExternalSyntheticLambda1;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity$$ExternalSyntheticLambda1.smali:2:.super Ljava/lang/Object;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity$$ExternalSyntheticLambda0.smali:1:.class public final synthetic Lcom/lrj/kpmr/LoginActivity$$ExternalSyntheticLambda0;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity$$ExternalSyntheticLambda0.smali:2:.super Ljava/lang/Object;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LedBorderView.smali:1:.class public Lcom/lrj/kpmr/LedBorderView;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LedBorderView.smali:2:.super Landroid/view/View;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity$$ExternalSyntheticLambda7.smali:1:.class public final synthetic Lcom/lrj/kpmr/LoginActivity$$ExternalSyntheticLambda7;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity$$ExternalSyntheticLambda7.smali:2:.super Ljava/lang/Object;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity$$ExternalSyntheticLambda6.smali:1:.class public final synthetic Lcom/lrj/kpmr/LoginActivity$$ExternalSyntheticLambda6;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity$$ExternalSyntheticLambda6.smali:2:.super Ljava/lang/Object;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity$$ExternalSyntheticLambda4.smali:1:.class public final synthetic Lcom/lrj/kpmr/LoginActivity$$ExternalSyntheticLambda4;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity$$ExternalSyntheticLambda4.smali:2:.super Ljava/lang/Object;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity$$ExternalSyntheticLambda5.smali:1:.class public final synthetic Lcom/lrj/kpmr/LoginActivity$$ExternalSyntheticLambda5;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity$$ExternalSyntheticLambda5.smali:2:.super Ljava/lang/Object;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity$$ExternalSyntheticLambda3.smali:1:.class public final synthetic Lcom/lrj/kpmr/LoginActivity$$ExternalSyntheticLambda3;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity$$ExternalSyntheticLambda3.smali:2:.super Ljava/lang/Object;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity$$ExternalSyntheticLambda2.smali:1:.class public final synthetic Lcom/lrj/kpmr/LoginActivity$$ExternalSyntheticLambda2;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity$$ExternalSyntheticLambda2.smali:2:.super Ljava/lang/Object;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/MainActivity$$ExternalSyntheticLambda3.smali:1:.class public final synthetic Lcom/lrj/kpmr/MainActivity$$ExternalSyntheticLambda3;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/MainActivity$$ExternalSyntheticLambda3.smali:2:.super Ljava/lang/Object;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/MainActivity$$ExternalSyntheticLambda2.smali:1:.class public final synthetic Lcom/lrj/kpmr/MainActivity$$ExternalSyntheticLambda2;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/MainActivity$$ExternalSyntheticLambda2.smali:2:.super Ljava/lang/Object;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/MainActivity$$ExternalSyntheticLambda1.smali:1:.class public final synthetic Lcom/lrj/kpmr/MainActivity$$ExternalSyntheticLambda1;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/MainActivity$$ExternalSyntheticLambda1.smali:2:.super Ljava/lang/Object;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/MainActivity$$ExternalSyntheticLambda0.smali:1:.class public final synthetic Lcom/lrj/kpmr/MainActivity$$ExternalSyntheticLambda0;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/MainActivity$$ExternalSyntheticLambda0.smali:2:.super Ljava/lang/Object;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity.smali:1:.class public Lcom/lrj/kpmr/LoginActivity;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity.smali:2:.super Landroid/app/Activity;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity$1.smali:1:.class Lcom/lrj/kpmr/LoginActivity$1;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity$1.smali:2:.super Ljava/lang/Object;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity$$ExternalSyntheticLambda8.smali:1:.class public final synthetic Lcom/lrj/kpmr/LoginActivity$$ExternalSyntheticLambda8;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity$$ExternalSyntheticLambda8.smali:2:.super Ljava/lang/Object;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/MainActivity$2.smali:1:.class Lcom/lrj/kpmr/MainActivity$2;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/MainActivity$2.smali:2:.super Landroid/content/BroadcastReceiver;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/MainActivity$1.smali:1:.class Lcom/lrj/kpmr/MainActivity$1;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/MainActivity$1.smali:2:.super Landroid/content/BroadcastReceiver;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/MainActivity$$ExternalSyntheticLambda7.smali:1:.class public final synthetic Lcom/lrj/kpmr/MainActivity$$ExternalSyntheticLambda7;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/MainActivity$$ExternalSyntheticLambda7.smali:2:.super Ljava/lang/Object;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/MainActivity$$ExternalSyntheticLambda6.smali:1:.class public final synthetic Lcom/lrj/kpmr/MainActivity$$ExternalSyntheticLambda6;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/MainActivity$$ExternalSyntheticLambda6.smali:2:.super Ljava/lang/Object;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/MainActivity$$ExternalSyntheticLambda5.smali:1:.class public final synthetic Lcom/lrj/kpmr/MainActivity$$ExternalSyntheticLambda5;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/MainActivity$$ExternalSyntheticLambda5.smali:2:.super Ljava/lang/Object;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/MainActivity$$ExternalSyntheticLambda4.smali:1:.class public final synthetic Lcom/lrj/kpmr/MainActivity$$ExternalSyntheticLambda4;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/MainActivity$$ExternalSyntheticLambda4.smali:2:.super Ljava/lang/Object;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/R$layout.smali:1:.class public final Lcom/lrj/kpmr/R$layout;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/R$layout.smali:2:.super Ljava/lang/Object;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/R$id.smali:1:.class public final Lcom/lrj/kpmr/R$id;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/R$id.smali:2:.super Ljava/lang/Object;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/R$drawable.smali:1:.class public final Lcom/lrj/kpmr/R$drawable;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/R$drawable.smali:2:.super Ljava/lang/Object;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/R$color.smali:1:.class public final Lcom/lrj/kpmr/R$color;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/R$color.smali:2:.super Ljava/lang/Object;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/R$attr.smali:1:.class public final Lcom/lrj/kpmr/R$attr;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/R$attr.smali:2:.super Ljava/lang/Object;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/MainActivity.smali:1:.class public Lcom/lrj/kpmr/MainActivity;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/MainActivity.smali:2:.super Landroid/app/Activity;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/MainActivity$3.smali:1:.class Lcom/lrj/kpmr/MainActivity$3;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/MainActivity$3.smali:2:.super Landroid/view/ViewOutlineProvider;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/R.smali:1:.class public final Lcom/lrj/kpmr/R;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/R.smali:2:.super Ljava/lang/Object;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/R$styleable.smali:1:.class public final Lcom/lrj/kpmr/R$styleable;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/R$styleable.smali:2:.super Ljava/lang/Object;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/R$style.smali:1:.class public final Lcom/lrj/kpmr/R$style;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/R$style.smali:2:.super Ljava/lang/Object;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/R$string.smali:1:.class public final Lcom/lrj/kpmr/R$string;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/R$string.smali:2:.super Ljava/lang/Object;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/R$raw.smali:1:.class public final Lcom/lrj/kpmr/R$raw;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/R$raw.smali:2:.super Ljava/lang/Object;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/R$mipmap.smali:1:.class public final Lcom/lrj/kpmr/R$mipmap;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/R$mipmap.smali:2:.super Ljava/lang/Object;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/UserService.smali:1:.class public Lcom/lrj/kpmr/UserService;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/UserService.smali:2:.super Lcom/lrj/kpmr/IShellService$Stub;
+
+========== NATIVE METHODS ==========
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity.smali:207:.method public static native Check(Landroid/content/Context;Ljava/lang/String;)V
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity.smali:625:.method private native nativeNoticeAccept()Z
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity.smali:628:.method private native nativeNoticeArm()V
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity.smali:631:.method private native nativeNoticeLeft()I
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/MainActivity.smali:634:.method private native nativeBound(Landroid/os/IBinder;)V
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/MainActivity.smali:637:.method private native nativeClick(I)V
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/MainActivity.smali:640:.method private native nativeConsumeBack()Z
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/MainActivity.smali:643:.method private native nativeCreate()V
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/MainActivity.smali:646:.method private native nativePaint()V
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/MainActivity.smali:649:.method private native nativePermission(I)V
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/MainActivity.smali:652:.method private native nativeResume()V
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/UserService.smali:53:.method private static native nativeDeploy([B)I
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/UserService.smali:56:.method private static native nativeExit()V
+
+========== EXTERNAL ANDROID DEPENDENCIES ==========
+Landroid/animation/TimeInterpolator
+Landroid/animation/ValueAnimator
+Landroid/animation/ValueAnimator$AnimatorUpdateListener
+Landroid/app/Activity
+Landroid/app/Notification
+Landroid/app/Notification$Builder
+Landroid/app/NotificationChannel
+Landroid/app/NotificationManager
+Landroid/app/PendingIntent
+Landroid/content/BroadcastReceiver
+Landroid/content/ClipData
+Landroid/content/ClipData$Item
+Landroid/content/ClipboardManager
+Landroid/content/ComponentName
+Landroid/content/ContentProvider
+Landroid/content/ContentValues
+Landroid/content/Context
+Landroid/content/Intent
+Landroid/content/IntentFilter
+Landroid/content/IntentSender
+Landroid/content/ServiceConnection
+Landroid/content/SharedPreferences
+Landroid/content/SharedPreferences$Editor
+Landroid/content/pm/ApplicationInfo
+Landroid/content/pm/PackageInfo
+Landroid/content/pm/PackageInstaller
+Landroid/content/pm/PackageManager
+Landroid/content/pm/PackageManager$NameNotFoundException
+Landroid/content/res/Resources
+Landroid/content/res/Resources$Theme
+Landroid/content/res/TypedArray
+Landroid/database/Cursor
+Landroid/database/MatrixCursor
+Landroid/graphics/Canvas
+Landroid/graphics/Color
+Landroid/graphics/DashPathEffect
+Landroid/graphics/LinearGradient
+Landroid/graphics/Outline
+Landroid/graphics/Paint
+Landroid/graphics/Paint$Align
+Landroid/graphics/Paint$Cap
+Landroid/graphics/Paint$FontMetrics
+Landroid/graphics/Paint$Join
+Landroid/graphics/Paint$Style
+Landroid/graphics/Path
+Landroid/graphics/Path$Direction
+Landroid/graphics/PathEffect
+Landroid/graphics/PathMeasure
+Landroid/graphics/RadialGradient
+Landroid/graphics/RectF
+Landroid/graphics/Shader
+Landroid/graphics/Shader$TileMode
+Landroid/graphics/Typeface
+Landroid/net/Uri
+Landroid/os/Binder
+Landroid/os/Build$VERSION
+Landroid/os/Bundle
+Landroid/os/Handler
+Landroid/os/IBinder
+Landroid/os/IInterface
+Landroid/os/Looper
+Landroid/os/Parcel
+Landroid/os/ParcelFileDescriptor
+Landroid/os/Parcelable
+Landroid/os/RemoteException
+Landroid/os/VibrationEffect
+Landroid/os/Vibrator
+Landroid/text/Editable
+Landroid/util/AttributeSet
+Landroid/util/DisplayMetrics
+Landroid/view/View
+Landroid/view/View$OnClickListener
+Landroid/view/ViewGroup
+Landroid/view/ViewOutlineProvider
+Landroid/view/Window
+Landroid/view/animation/LinearInterpolator
+Landroid/widget/Button
+Landroid/widget/CheckBox
+Landroid/widget/CompoundButton
+Landroid/widget/CompoundButton$OnCheckedChangeListener
+Landroid/widget/EditText
+Landroid/widget/TextView
+Landroid/widget/Toast
+Lrikka/shizuku/Shizuku
+Lrikka/shizuku/Shizuku$OnBinderReceivedListener
+Lrikka/shizuku/Shizuku$OnRequestPermissionResultListener
+Lrikka/shizuku/Shizuku$UserServiceArgs
+
+========== APP PACKAGE COUNTS ==========
+55

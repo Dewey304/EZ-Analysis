@@ -1,0 +1,32 @@
+========== DEVICE ARCHITECTURE ==========
+Linux localhost 6.6.127-android15-8-gd489d4ad2a70-abogki573773666-4k #1 SMP PREEMPT Sun Oct  4 12:31:37 UTC 2026 aarch64 aarch64 aarch64 GNU/Linux
+-bash: getprop: command not found
+
+========== FILE TOOL ==========
+/usr/bin/file
+/opt/android_sdk/build-tools/29.0.3/aapt2: symbolic link to /usr/bin/aapt2
+
+========== SDK AAPT2 ==========
+lrwxrwxrwx. 1 test test 14 Dec  7 15:19 /opt/android_sdk/build-tools/29.0.3/aapt2 -> /usr/bin/aapt2
+Android Asset Packaging Tool (aapt) 2.19-261119010242
+
+========== SDK AAPT ==========
+/opt/android_sdk/build-tools/29.0.3/aapt: symbolic link to /usr/bin/aapt
+Android Asset Packaging Tool, v0.2-261119010242
+
+========== GRADLE AAPT2 BINARIES ==========
+/home/test/.gradle/caches/modules-2/files-2.1/com.android.tools.build/aapt2-proto/4.0.2-6197926/75cece3939c472253868c73023438337b51292e3/aapt2-proto-4.0.2-6197926.pom
+/home/test/.gradle/caches/modules-2/files-2.1/com.android.tools.build/aapt2-proto/4.0.2-6197926/d6e1477fb90ed11cf59bad5b3a580434cee152c3/aapt2-proto-4.0.2-6197926.jar
+/home/test/.gradle/caches/modules-2/files-2.1/com.android.tools.build/aapt2/4.0.2-6197926/1e6af72a9f11655263c7627443acd376688eed3c/aapt2-4.0.2-6197926.pom
+/home/test/.gradle/caches/modules-2/files-2.1/com.android.tools.build/aapt2/4.0.2-6197926/925c62f7069ac931fb0ba1993cd6e2e2e3dae0f3/aapt2-4.0.2-6197926-linux.jar
+/home/test/.gradle/caches/transforms-2/files-2.1/d2349cb58c10ad47fdf92a35fecfdf90/aapt2-4.0.2-6197926-linux/aapt2
+
+========== GRADLE AAPT2 DAEMON ==========
+/home/test/.gradle/caches/modules-2/files-2.1/com.android.tools.build/aapt2-proto/4.0.2-6197926/75cece3939c472253868c73023438337b51292e3/aapt2-proto-4.0.2-6197926.pom
+/home/test/.gradle/caches/modules-2/files-2.1/com.android.tools.build/aapt2-proto/4.0.2-6197926/d6e1477fb90ed11cf59bad5b3a580434cee152c3/aapt2-proto-4.0.2-6197926.jar
+/home/test/.gradle/caches/modules-2/files-2.1/com.android.tools.build/aapt2/4.0.2-6197926/1e6af72a9f11655263c7627443acd376688eed3c/aapt2-4.0.2-6197926.pom
+/home/test/.gradle/caches/modules-2/files-2.1/com.android.tools.build/aapt2/4.0.2-6197926/925c62f7069ac931fb0ba1993cd6e2e2e3dae0f3/aapt2-4.0.2-6197926-linux.jar
+/home/test/.gradle/caches/transforms-2/files-2.1/d2349cb58c10ad47fdf92a35fecfdf90/aapt2-4.0.2-6197926-linux/aapt2
+
+========== GRADLE CACHE SIZE ==========
+107M	/home/test/.gradle/caches

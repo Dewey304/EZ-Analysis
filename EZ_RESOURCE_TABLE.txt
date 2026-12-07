@@ -1,0 +1,11 @@
+========== ZIP CHECK ==========
+-rw-------. 1 test test 26M Dec  7 22:02 /storage/internal_new/EZ_INSPECT_ONLY.zip
+
+========== RESOURCE TABLE ==========
+ANDROID_DATA not set
+
+========== PACKAGE BADGING ==========
+ANDROID_DATA not set
+
+========== RESOURCE FILE COUNTS ==========
+51

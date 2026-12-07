@@ -1,0 +1,13 @@
+--2026-12-07 22:26:23--  https://dpaste.com/api/v2/
+Resolving dpaste.com (dpaste.com)... 35.173.69.207
+Connecting to dpaste.com (dpaste.com)|35.173.69.207|:443... connected.
+WARNING: cannot verify dpaste.com's certificate, issued by 'CN=YR1,O=Let\'s Encrypt,C=US':
+  Unable to locally verify the issuer's authority.
+HTTP request sent, awaiting response... 201 Created
+Length: 29 [text/html]
+Saving to: '/storage/internal_new/EZ_DPASTE_RESPONSE.txt'
+
+     0K                                                       100% 95.9K=0s
+
+2026-12-07 22:26:24 (95.9 KB/s) - '/storage/internal_new/EZ_DPASTE_RESPONSE.txt' saved [29/29]
+

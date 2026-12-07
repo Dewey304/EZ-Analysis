@@ -1,0 +1,19 @@
+===== JAVA TOOLS =====
+javap: /opt/java/jdk1.8.0_212/bin/javap
+jar: /opt/java/jdk1.8.0_212/bin/jar
+jadx: NOT FOUND
+d8: /opt/android_sdk/build-tools/29.0.3/d8
+smali: NOT FOUND
+baksmali: NOT FOUND
+aapt: /opt/android_sdk/build-tools/29.0.3/aapt
+
+===== JAVA =====
+java version "1.8.0_212"
+Java(TM) SE Runtime Environment (build 1.8.0_212-b10)
+Java HotSpot(TM) 64-Bit Server VM (build 25.212-b10, mixed mode)
+
+===== DEX =====
+-rw-------. 1 test test 502K Dec  7 15:20 /storage/internal_new/project/EZ_2.5/classes.dex
+
+===== NATIVE =====
+-rw-------. 1 test test 24M Dec  7 15:20 /storage/internal_new/project/EZ_2.5/lib/arm64-v8a/libdfhotfix.so

@@ -1,0 +1,146 @@
+========== MANIFEST FILE INFO ==========
+-rw-------. 1 test test 6.5K Dec  7 15:20 /storage/internal_new/project/EZ_2.5/AndroidManifest.xml
+2899bd4670a3eb11f1972142365216b62006ab60b3df5922d2f90696256108a8  /storage/internal_new/project/EZ_2.5/AndroidManifest.xml
+
+========== MANIFEST RAW STRINGS ==========
+
+========== DEX PACKAGE CLASSES ==========
+androidx/annotation
+com/android/apksig
+com/android/apksig/apk
+com/android/apksig/internal/apk
+com/android/apksig/internal/apk/stamp
+com/android/apksig/internal/apk/v1
+com/android/apksig/internal/apk/v2
+com/android/apksig/internal/apk/v3
+com/android/apksig/internal/apk/v4
+com/android/apksig/internal/asn1
+com/android/apksig/internal/asn1/ber
+com/android/apksig/internal/jar
+com/android/apksig/internal/oid
+com/android/apksig/internal/pkcs7
+com/android/apksig/internal/util
+com/android/apksig/internal/x509
+com/android/apksig/internal/zip
+com/android/apksig/kms
+com/android/apksig/util
+com/android/apksig/zip
+com/lrj/kpmr
+moe/shizuku/api
+moe/shizuku/server
+rikka/shizuku
+rikka/shizuku/aidl
+rikka/shizuku/api
+rikka/shizuku/provider
+rikka/shizuku/shared
+rikka/sui
+
+========== RESOURCE FILES ==========
+-rw-------. 1 test test 448 Dec  7 15:20 /storage/internal_new/project/EZ_2.5/res/0K.xml
+-rw-------. 1 test test 500 Dec  7 15:20 /storage/internal_new/project/EZ_2.5/res/0o.xml
+-rw-------. 1 test test 5.6K Dec  7 15:20 /storage/internal_new/project/EZ_2.5/res/1b.xml
+-rw-------. 1 test test 700 Dec  7 15:20 /storage/internal_new/project/EZ_2.5/res/3T.xml
+-rw-------. 1 test test 576 Dec  7 15:20 /storage/internal_new/project/EZ_2.5/res/3a.xml
+-rw-------. 1 test test 250K Dec  7 15:20 /storage/internal_new/project/EZ_2.5/res/4u.jpg
+-rw-------. 1 test test 708 Dec  7 15:20 /storage/internal_new/project/EZ_2.5/res/5N.xml
+-rw-------. 1 test test 500 Dec  7 15:20 /storage/internal_new/project/EZ_2.5/res/7Y.xml
+-rw-------. 1 test test 576 Dec  7 15:20 /storage/internal_new/project/EZ_2.5/res/7n.xml
+-rw-------. 1 test test 5.8K Dec  7 15:20 /storage/internal_new/project/EZ_2.5/res/8c.png
+-rw-------. 1 test test 3.2K Dec  7 15:20 /storage/internal_new/project/EZ_2.5/res/9w.png
+-rw-------. 1 test test 62K Dec  7 15:20 /storage/internal_new/project/EZ_2.5/res/AY.png
+-rw-------. 1 test test 448 Dec  7 15:20 /storage/internal_new/project/EZ_2.5/res/BW.xml
+-rw-------. 1 test test 576 Dec  7 15:20 /storage/internal_new/project/EZ_2.5/res/Cn.xml
+-rw-------. 1 test test 576 Dec  7 15:20 /storage/internal_new/project/EZ_2.5/res/Cw.xml
+-rw-------. 1 test test 576 Dec  7 15:20 /storage/internal_new/project/EZ_2.5/res/E3.xml
+-rw-------. 1 test test 9.1K Dec  7 15:20 /storage/internal_new/project/EZ_2.5/res/FS.png
+-rw-------. 1 test test 576 Dec  7 15:20 /storage/internal_new/project/EZ_2.5/res/GZ.xml
+-rw-------. 1 test test 26K Dec  7 15:20 /storage/internal_new/project/EZ_2.5/res/Gc.png
+-rw-------. 1 test test 952 Dec  7 15:20 /storage/internal_new/project/EZ_2.5/res/IR.xml
+-rw-------. 1 test test 194K Dec  7 15:20 /storage/internal_new/project/EZ_2.5/res/Jx.png
+-rw-------. 1 test test 1.4K Dec  7 15:20 /storage/internal_new/project/EZ_2.5/res/Ki.xml
+-rw-------. 1 test test 904 Dec  7 15:20 /storage/internal_new/project/EZ_2.5/res/MC.xml
+-rw-------. 1 test test 576 Dec  7 15:20 /storage/internal_new/project/EZ_2.5/res/M_.xml
+-rw-------. 1 test test 372 Dec  7 15:20 /storage/internal_new/project/EZ_2.5/res/OL.xml
+-rw-------. 1 test test 788 Dec  7 15:20 /storage/internal_new/project/EZ_2.5/res/Ox.xml
+-rw-------. 1 test test 17K Dec  7 15:20 /storage/internal_new/project/EZ_2.5/res/RJ.png
+-rw-------. 1 test test 372 Dec  7 15:20 /storage/internal_new/project/EZ_2.5/res/S8.xml
+-rw-------. 1 test test 1.3K Dec  7 15:20 /storage/internal_new/project/EZ_2.5/res/TC.xml
+-rw-------. 1 test test 348K Dec  7 15:20 /storage/internal_new/project/EZ_2.5/res/VS.jpg
+-rw-------. 1 test test 576 Dec  7 15:20 /storage/internal_new/project/EZ_2.5/res/WS.xml
+-rw-------. 1 test test 17K Dec  7 15:20 /storage/internal_new/project/EZ_2.5/res/fO.png
+-rw-------. 1 test test 576 Dec  7 15:20 /storage/internal_new/project/EZ_2.5/res/gK.xml
+-rw-------. 1 test test 2.4K Dec  7 15:20 /storage/internal_new/project/EZ_2.5/res/hZ.p12
+-rw-------. 1 test test 908 Dec  7 15:20 /storage/internal_new/project/EZ_2.5/res/j7.xml
+-rw-------. 1 test test 1.5K Dec  7 15:20 /storage/internal_new/project/EZ_2.5/res/jO.xml
+-rw-------. 1 test test 564 Dec  7 15:20 /storage/internal_new/project/EZ_2.5/res/lx.xml
+-rw-------. 1 test test 576 Dec  7 15:20 /storage/internal_new/project/EZ_2.5/res/n8.xml
+-rw-------. 1 test test 448 Dec  7 15:20 /storage/internal_new/project/EZ_2.5/res/nY.xml
+-rw-------. 1 test test 448 Dec  7 15:20 /storage/internal_new/project/EZ_2.5/res/nj.xml
+-rw-------. 1 test test 26K Dec  7 15:20 /storage/internal_new/project/EZ_2.5/res/o-.png
+-rw-------. 1 test test 43K Dec  7 15:20 /storage/internal_new/project/EZ_2.5/res/uY.jpg
+-rw-------. 1 test test 576 Dec  7 15:20 /storage/internal_new/project/EZ_2.5/res/v-.xml
+-rw-------. 1 test test 435K Dec  7 15:20 /storage/internal_new/project/EZ_2.5/res/v5.jpg
+-rw-------. 1 test test 20K Dec  7 15:20 /storage/internal_new/project/EZ_2.5/res/v9.xml
+-rw-------. 1 test test 500 Dec  7 15:20 /storage/internal_new/project/EZ_2.5/res/wL.xml
+-rw-------. 1 test test 9.1K Dec  7 15:20 /storage/internal_new/project/EZ_2.5/res/wb.png
+-rw-------. 1 test test 576 Dec  7 15:20 /storage/internal_new/project/EZ_2.5/res/yY.xml
+-rw-------. 1 test test 5.8K Dec  7 15:20 /storage/internal_new/project/EZ_2.5/res/yn.png
+-rw-------. 1 test test 3.2K Dec  7 15:20 /storage/internal_new/project/EZ_2.5/res/zR.png
+-rw-------. 1 test test 500 Dec  7 15:20 /storage/internal_new/project/EZ_2.5/res/zh.xml
+
+========== RESOURCE TYPES ==========
+      1 0K.xml
+      1 0o.xml
+      1 1b.xml
+      1 3T.xml
+      1 3a.xml
+      1 4u.jpg
+      1 5N.xml
+      1 7Y.xml
+      1 7n.xml
+      1 8c.png
+      1 9w.png
+      1 AY.png
+      1 BW.xml
+      1 Cn.xml
+      1 Cw.xml
+      1 E3.xml
+      1 FS.png
+      1 GZ.xml
+      1 Gc.png
+      1 IR.xml
+      1 Jx.png
+      1 Ki.xml
+      1 MC.xml
+      1 M_.xml
+      1 OL.xml
+      1 Ox.xml
+      1 RJ.png
+      1 S8.xml
+      1 TC.xml
+      1 VS.jpg
+      1 WS.xml
+      1 fO.png
+      1 gK.xml
+      1 hZ.p12
+      1 j7.xml
+      1 jO.xml
+      1 lx.xml
+      1 n8.xml
+      1 nY.xml
+      1 nj.xml
+      1 o-.png
+      1 uY.jpg
+      1 v-.xml
+      1 v5.jpg
+      1 v9.xml
+      1 wL.xml
+      1 wb.png
+      1 yY.xml
+      1 yn.png
+      1 zR.png
+      1 zh.xml
+
+========== MANIFEST RELATED CLASSES ==========
+
+========== EXISTING BUILD FILES ==========

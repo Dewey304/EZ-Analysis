@@ -1,0 +1,665 @@
+========== 1. ISHELLSERVICE ==========
+.class public interface abstract Lcom/lrj/kpmr/IShellService;
+.super Ljava/lang/Object;
+.source "IShellService.java"
+
+# interfaces
+.implements Landroid/os/IInterface;
+
+
+# annotations
+.annotation system Ldalvik/annotation/MemberClasses;
+    value = {
+        Lcom/lrj/kpmr/IShellService$Stub;,
+        Lcom/lrj/kpmr/IShellService$Default;
+    }
+.end annotation
+
+
+# static fields
+.field public static final DESCRIPTOR:Ljava/lang/String; = "com.aov.load.IShellService"
+
+
+# virtual methods
+.method public abstract deploy([B)I
+    .annotation system Ldalvik/annotation/Throws;
+        value = {
+            Landroid/os/RemoteException;
+        }
+    .end annotation
+.end method
+
+.method public abstract exitSelf()V
+    .annotation system Ldalvik/annotation/Throws;
+        value = {
+            Landroid/os/RemoteException;
+        }
+    .end annotation
+.end method
+
+========== 2. ISHELLSERVICE STUB ==========
+.class public abstract Lcom/lrj/kpmr/IShellService$Stub;
+.super Landroid/os/Binder;
+.source "IShellService.java"
+
+# interfaces
+.implements Lcom/lrj/kpmr/IShellService;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lcom/lrj/kpmr/IShellService;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x409
+    name = "Stub"
+.end annotation
+
+.annotation system Ldalvik/annotation/MemberClasses;
+    value = {
+        Lcom/lrj/kpmr/IShellService$Stub$Proxy;
+    }
+.end annotation
+
+
+# static fields
+.field static final TRANSACTION_deploy:I = 0x1
+
+.field static final TRANSACTION_exitSelf:I = 0x2
+
+
+# direct methods
+.method public constructor <init>()V
+    .registers 2
+
+    .line 27
+    invoke-direct {p0}, Landroid/os/Binder;-><init>()V
+
+    .line 28
+    const-string v0, "com.aov.load.IShellService"
+
+    invoke-virtual {p0, p0, v0}, Lcom/lrj/kpmr/IShellService$Stub;->attachInterface(Landroid/os/IInterface;Ljava/lang/String;)V
+
+    return-void
+.end method
+
+.method public static asInterface(Landroid/os/IBinder;)Lcom/lrj/kpmr/IShellService;
+    .registers 3
+
+    if-nez p0, :cond_4
+
+    const/4 p0, 0x0
+
+    return-object p0
+
+    .line 39
+    :cond_4
+    const-string v0, "com.aov.load.IShellService"
+
+    invoke-interface {p0, v0}, Landroid/os/IBinder;->queryLocalInterface(Ljava/lang/String;)Landroid/os/IInterface;
+
+    move-result-object v0
+
+    if-eqz v0, :cond_13
+
+    .line 40
+    instance-of v1, v0, Lcom/lrj/kpmr/IShellService;
+
+    if-eqz v1, :cond_13
+
+    .line 41
+    check-cast v0, Lcom/lrj/kpmr/IShellService;
+
+    return-object v0
+
+    .line 43
+    :cond_13
+    new-instance v0, Lcom/lrj/kpmr/IShellService$Stub$Proxy;
+
+    invoke-direct {v0, p0}, Lcom/lrj/kpmr/IShellService$Stub$Proxy;-><init>(Landroid/os/IBinder;)V
+
+    return-object v0
+.end method
+
+
+# virtual methods
+.method public asBinder()Landroid/os/IBinder;
+    .registers 1
+
+    return-object p0
+.end method
+
+.method public onTransact(ILandroid/os/Parcel;Landroid/os/Parcel;I)Z
+    .registers 8
+    .annotation system Ldalvik/annotation/Throws;
+        value = {
+            Landroid/os/RemoteException;
+        }
+    .end annotation
+
+    .line 52
+    const-string v0, "com.aov.load.IShellService"
+
+    const/4 v1, 0x1
+
+    if-lt p1, v1, :cond_d
+
+    const v2, 0xffffff
+
+    if-gt p1, v2, :cond_d
+
+    .line 53
+    invoke-virtual {p2, v0}, Landroid/os/Parcel;->enforceInterface(Ljava/lang/String;)V
+
+    :cond_d
+    const v2, 0x5f4e5446
+
+    if-eq p1, v2, :cond_32
+
+    if-eq p1, v1, :cond_23
+
+    const/4 v0, 0x2
+
+    if-eq p1, v0, :cond_1c
+
+    .line 82
+    invoke-super {p0, p1, p2, p3, p4}, Landroid/os/Binder;->onTransact(ILandroid/os/Parcel;Landroid/os/Parcel;I)Z
+
+    move-result p1
+
+    return p1
+
+    .line 76
+    :cond_1c
+    invoke-virtual {p0}, Lcom/lrj/kpmr/IShellService$Stub;->exitSelf()V
+
+    .line 77
+    invoke-virtual {p3}, Landroid/os/Parcel;->writeNoException()V
+
+    goto :goto_31
+
+    .line 68
+    :cond_23
+    invoke-virtual {p2}, Landroid/os/Parcel;->createByteArray()[B
+
+    move-result-object p1
+
+    .line 69
+    invoke-virtual {p0, p1}, Lcom/lrj/kpmr/IShellService$Stub;->deploy([B)I
+
+    move-result p1
+
+    .line 70
+    invoke-virtual {p3}, Landroid/os/Parcel;->writeNoException()V
+
+    .line 71
+    invoke-virtual {p3, p1}, Landroid/os/Parcel;->writeInt(I)V
+
+    :goto_31
+    return v1
+
+    .line 59
+    :cond_32
+    invoke-virtual {p3, v0}, Landroid/os/Parcel;->writeString(Ljava/lang/String;)V
+
+    return v1
+.end method
+
+========== 3. ALL DEPLOY CALLERS ==========
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/IShellService.smali-11-    value = {
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/IShellService.smali-12-        Lcom/lrj/kpmr/IShellService$Stub;,
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/IShellService.smali-13-        Lcom/lrj/kpmr/IShellService$Default;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/IShellService.smali-14-    }
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/IShellService.smali-15-.end annotation
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/IShellService.smali-16-
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/IShellService.smali-17-
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/IShellService.smali-18-# static fields
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/IShellService.smali-19-.field public static final DESCRIPTOR:Ljava/lang/String; = "com.aov.load.IShellService"
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/IShellService.smali-20-
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/IShellService.smali-21-
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/IShellService.smali-22-# virtual methods
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/IShellService.smali:23:.method public abstract deploy([B)I
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/IShellService.smali-24-    .annotation system Ldalvik/annotation/Throws;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/IShellService.smali-25-        value = {
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/IShellService.smali-26-            Landroid/os/RemoteException;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/IShellService.smali-27-        }
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/IShellService.smali-28-    .end annotation
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/IShellService.smali-29-.end method
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/IShellService.smali-30-
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/IShellService.smali:31:.method public abstract exitSelf()V
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/IShellService.smali-32-    .annotation system Ldalvik/annotation/Throws;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/IShellService.smali-33-        value = {
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/IShellService.smali-34-            Landroid/os/RemoteException;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/IShellService.smali-35-        }
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/IShellService.smali-36-    .end annotation
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/IShellService.smali-37-.end method
+--
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/IShellService$Stub.smali-123-
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/IShellService$Stub.smali-124-    if-eq p1, v0, :cond_1c
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/IShellService$Stub.smali-125-
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/IShellService$Stub.smali-126-    .line 82
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/IShellService$Stub.smali-127-    invoke-super {p0, p1, p2, p3, p4}, Landroid/os/Binder;->onTransact(ILandroid/os/Parcel;Landroid/os/Parcel;I)Z
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/IShellService$Stub.smali-128-
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/IShellService$Stub.smali-129-    move-result p1
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/IShellService$Stub.smali-130-
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/IShellService$Stub.smali-131-    return p1
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/IShellService$Stub.smali-132-
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/IShellService$Stub.smali-133-    .line 76
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/IShellService$Stub.smali-134-    :cond_1c
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/IShellService$Stub.smali:135:    invoke-virtual {p0}, Lcom/lrj/kpmr/IShellService$Stub;->exitSelf()V
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/IShellService$Stub.smali-136-
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/IShellService$Stub.smali-137-    .line 77
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/IShellService$Stub.smali-138-    invoke-virtual {p3}, Landroid/os/Parcel;->writeNoException()V
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/IShellService$Stub.smali-139-
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/IShellService$Stub.smali-140-    goto :goto_31
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/IShellService$Stub.smali-141-
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/IShellService$Stub.smali-142-    .line 68
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/IShellService$Stub.smali-143-    :cond_23
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/IShellService$Stub.smali-144-    invoke-virtual {p2}, Landroid/os/Parcel;->createByteArray()[B
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/IShellService$Stub.smali-145-
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/IShellService$Stub.smali-146-    move-result-object p1
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/IShellService$Stub.smali-147-
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/IShellService$Stub.smali-148-    .line 69
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/IShellService$Stub.smali:149:    invoke-virtual {p0, p1}, Lcom/lrj/kpmr/IShellService$Stub;->deploy([B)I
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/IShellService$Stub.smali-150-
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/IShellService$Stub.smali-151-    move-result p1
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/IShellService$Stub.smali-152-
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/IShellService$Stub.smali-153-    .line 70
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/IShellService$Stub.smali-154-    invoke-virtual {p3}, Landroid/os/Parcel;->writeNoException()V
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/IShellService$Stub.smali-155-
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/IShellService$Stub.smali-156-    .line 71
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/IShellService$Stub.smali-157-    invoke-virtual {p3, p1}, Landroid/os/Parcel;->writeInt(I)V
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/IShellService$Stub.smali-158-
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/IShellService$Stub.smali-159-    :goto_31
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/IShellService$Stub.smali-160-    return v1
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/IShellService$Stub.smali-161-
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/IShellService$Stub.smali-162-    .line 59
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/IShellService$Stub.smali-163-    :cond_32
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/IShellService$Stub.smali-164-    invoke-virtual {p3, v0}, Landroid/os/Parcel;->writeString(Ljava/lang/String;)V
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/IShellService$Stub.smali-165-
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/IShellService$Stub.smali-166-    return v1
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/IShellService$Stub.smali-167-.end method
+--
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/IShellService$Stub$Proxy.smali-36-
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/IShellService$Stub$Proxy.smali-37-
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/IShellService$Stub$Proxy.smali-38-# virtual methods
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/IShellService$Stub$Proxy.smali-39-.method public asBinder()Landroid/os/IBinder;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/IShellService$Stub$Proxy.smali-40-    .registers 2
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/IShellService$Stub$Proxy.smali-41-
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/IShellService$Stub$Proxy.smali-42-    .line 96
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/IShellService$Stub$Proxy.smali-43-    iget-object v0, p0, Lcom/lrj/kpmr/IShellService$Stub$Proxy;->mRemote:Landroid/os/IBinder;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/IShellService$Stub$Proxy.smali-44-
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/IShellService$Stub$Proxy.smali-45-    return-object v0
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/IShellService$Stub$Proxy.smali-46-.end method
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/IShellService$Stub$Proxy.smali-47-
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/IShellService$Stub$Proxy.smali:48:.method public deploy([B)I
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/IShellService$Stub$Proxy.smali-49-    .registers 6
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/IShellService$Stub$Proxy.smali-50-    .annotation system Ldalvik/annotation/Throws;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/IShellService$Stub$Proxy.smali-51-        value = {
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/IShellService$Stub$Proxy.smali-52-            Landroid/os/RemoteException;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/IShellService$Stub$Proxy.smali-53-        }
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/IShellService$Stub$Proxy.smali-54-    .end annotation
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/IShellService$Stub$Proxy.smali-55-
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/IShellService$Stub$Proxy.smali-56-    .line 104
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/IShellService$Stub$Proxy.smali-57-    invoke-static {}, Landroid/os/Parcel;->obtain()Landroid/os/Parcel;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/IShellService$Stub$Proxy.smali-58-
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/IShellService$Stub$Proxy.smali-59-    move-result-object v0
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/IShellService$Stub$Proxy.smali-60-
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/IShellService$Stub$Proxy.smali-61-    .line 105
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/IShellService$Stub$Proxy.smali-62-    invoke-static {}, Landroid/os/Parcel;->obtain()Landroid/os/Parcel;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/IShellService$Stub$Proxy.smali-63-
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/IShellService$Stub$Proxy.smali-64-    move-result-object v1
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/IShellService$Stub$Proxy.smali-65-
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/IShellService$Stub$Proxy.smali-66-    .line 108
+--
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/IShellService$Stub$Proxy.smali-103-    move-exception p1
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/IShellService$Stub$Proxy.smali-104-
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/IShellService$Stub$Proxy.smali-105-    .line 115
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/IShellService$Stub$Proxy.smali-106-    invoke-virtual {v1}, Landroid/os/Parcel;->recycle()V
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/IShellService$Stub$Proxy.smali-107-
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/IShellService$Stub$Proxy.smali-108-    .line 116
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/IShellService$Stub$Proxy.smali-109-    invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/IShellService$Stub$Proxy.smali-110-
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/IShellService$Stub$Proxy.smali-111-    .line 117
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/IShellService$Stub$Proxy.smali-112-    throw p1
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/IShellService$Stub$Proxy.smali-113-.end method
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/IShellService$Stub$Proxy.smali-114-
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/IShellService$Stub$Proxy.smali:115:.method public exitSelf()V
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/IShellService$Stub$Proxy.smali-116-    .registers 6
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/IShellService$Stub$Proxy.smali-117-    .annotation system Ldalvik/annotation/Throws;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/IShellService$Stub$Proxy.smali-118-        value = {
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/IShellService$Stub$Proxy.smali-119-            Landroid/os/RemoteException;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/IShellService$Stub$Proxy.smali-120-        }
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/IShellService$Stub$Proxy.smali-121-    .end annotation
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/IShellService$Stub$Proxy.smali-122-
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/IShellService$Stub$Proxy.smali-123-    .line 122
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/IShellService$Stub$Proxy.smali-124-    invoke-static {}, Landroid/os/Parcel;->obtain()Landroid/os/Parcel;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/IShellService$Stub$Proxy.smali-125-
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/IShellService$Stub$Proxy.smali-126-    move-result-object v0
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/IShellService$Stub$Proxy.smali-127-
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/IShellService$Stub$Proxy.smali-128-    .line 123
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/IShellService$Stub$Proxy.smali-129-    invoke-static {}, Landroid/os/Parcel;->obtain()Landroid/os/Parcel;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/IShellService$Stub$Proxy.smali-130-
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/IShellService$Stub$Proxy.smali-131-    move-result-object v1
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/IShellService$Stub$Proxy.smali-132-
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/IShellService$Stub$Proxy.smali-133-    .line 125
+--
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/IShellService$Default.smali-28-.end method
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/IShellService$Default.smali-29-
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/IShellService$Default.smali-30-
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/IShellService$Default.smali-31-# virtual methods
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/IShellService$Default.smali-32-.method public asBinder()Landroid/os/IBinder;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/IShellService$Default.smali-33-    .registers 2
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/IShellService$Default.smali-34-
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/IShellService$Default.smali-35-    const/4 v0, 0x0
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/IShellService$Default.smali-36-
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/IShellService$Default.smali-37-    return-object v0
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/IShellService$Default.smali-38-.end method
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/IShellService$Default.smali-39-
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/IShellService$Default.smali:40:.method public deploy([B)I
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/IShellService$Default.smali-41-    .registers 2
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/IShellService$Default.smali-42-    .annotation system Ldalvik/annotation/Throws;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/IShellService$Default.smali-43-        value = {
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/IShellService$Default.smali-44-            Landroid/os/RemoteException;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/IShellService$Default.smali-45-        }
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/IShellService$Default.smali-46-    .end annotation
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/IShellService$Default.smali-47-
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/IShellService$Default.smali-48-    const/4 p1, 0x0
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/IShellService$Default.smali-49-
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/IShellService$Default.smali-50-    return p1
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/IShellService$Default.smali-51-.end method
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/IShellService$Default.smali-52-
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/IShellService$Default.smali:53:.method public exitSelf()V
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/IShellService$Default.smali-54-    .registers 1
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/IShellService$Default.smali-55-    .annotation system Ldalvik/annotation/Throws;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/IShellService$Default.smali-56-        value = {
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/IShellService$Default.smali-57-            Landroid/os/RemoteException;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/IShellService$Default.smali-58-        }
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/IShellService$Default.smali-59-    .end annotation
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/IShellService$Default.smali-60-
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/IShellService$Default.smali-61-    return-void
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/IShellService$Default.smali-62-.end method
+--
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/UserService.smali-41-    const-string v0, "dfhotfix"
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/UserService.smali-42-
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/UserService.smali-43-    invoke-static {v0}, Ljava/lang/System;->loadLibrary(Ljava/lang/String;)V
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/UserService.smali-44-
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/UserService.smali-45-    const/4 v0, 0x1
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/UserService.smali-46-
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/UserService.smali-47-    .line 20
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/UserService.smali-48-    sput-boolean v0, Lcom/lrj/kpmr/UserService;->nativeReady:Z
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/UserService.smali-49-
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/UserService.smali-50-    return-void
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/UserService.smali-51-.end method
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/UserService.smali-52-
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/UserService.smali:53:.method private static native nativeDeploy([B)I
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/UserService.smali-54-.end method
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/UserService.smali-55-
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/UserService.smali-56-.method private static native nativeExit()V
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/UserService.smali-57-.end method
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/UserService.smali-58-
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/UserService.smali-59-
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/UserService.smali-60-# virtual methods
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/UserService.smali:61:.method public deploy([B)I
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/UserService.smali-62-    .registers 2
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/UserService.smali-63-
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/UserService.smali-64-    .line 25
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/UserService.smali-65-    invoke-static {}, Lcom/lrj/kpmr/UserService;->ensureNative()V
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/UserService.smali-66-
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/UserService.smali-67-    .line 26
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/UserService.smali:68:    invoke-static {p1}, Lcom/lrj/kpmr/UserService;->nativeDeploy([B)I
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/UserService.smali-69-
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/UserService.smali-70-    move-result p1
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/UserService.smali-71-
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/UserService.smali-72-    return p1
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/UserService.smali-73-.end method
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/UserService.smali-74-
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/UserService.smali:75:.method public exitSelf()V
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/UserService.smali-76-    .registers 1
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/UserService.smali-77-
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/UserService.smali-78-    .line 31
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/UserService.smali-79-    invoke-static {}, Lcom/lrj/kpmr/UserService;->ensureNative()V
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/UserService.smali-80-
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/UserService.smali-81-    .line 32
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/UserService.smali-82-    invoke-static {}, Lcom/lrj/kpmr/UserService;->nativeExit()V
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/UserService.smali-83-
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/UserService.smali-84-    return-void
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/UserService.smali-85-.end method
+
+========== 4. BINDER CONNECTION CALLBACK ==========
+79-    .registers 1
+80-
+81-    invoke-direct {p0}, Lcom/lrj/kpmr/MainActivity;->lambda$ezInstallUpdate$1()V
+82-
+83-    return-void
+84-.end method
+85-
+86-.method public static synthetic $r8$lambda$MJ49wVFrlKHe8gTGbcbGkP1hZIA(Lcom/lrj/kpmr/MainActivity;Landroid/os/IBinder;)V
+87-    .registers 2
+88-
+89:    invoke-direct {p0, p1}, Lcom/lrj/kpmr/MainActivity;->lambda$onServiceConnected$5(Landroid/os/IBinder;)V
+90-
+91-    return-void
+92-.end method
+93-
+94-.method public static synthetic $r8$lambda$eqOyC3XAGKrFjjU2LCN5WanSrE4(Lcom/lrj/kpmr/MainActivity;)V
+95-    .registers 1
+96-
+97-    invoke-direct {p0}, Lcom/lrj/kpmr/MainActivity;->lambda$toastExit$3()V
+98-
+99-    return-void
+100-.end method
+101-
+102-.method public static synthetic $r8$lambda$s7FaHzfKhwWf3FKQ-R2CgeG55mE(Lcom/lrj/kpmr/MainActivity;I)V
+103-    .registers 2
+104-
+105-    invoke-direct {p0, p1}, Lcom/lrj/kpmr/MainActivity;->lambda$onRequestPermissionResult$4(I)V
+106-
+107-    return-void
+108-.end method
+109-
+110-.method static bridge synthetic -$$Nest$mmarkFactoryGone(Lcom/lrj/kpmr/MainActivity;)V
+111-    .registers 1
+112-
+113-    invoke-direct {p0}, Lcom/lrj/kpmr/MainActivity;->markFactoryGone()V
+114-
+115-    return-void
+116-.end method
+117-
+118-.method static bridge synthetic -$$Nest$smlooksMissing(Ljava/lang/String;)Z
+119-    .registers 1
+120-
+121-    invoke-static {p0}, Lcom/lrj/kpmr/MainActivity;->looksMissing(Ljava/lang/String;)Z
+122-
+123-    move-result p0
+124-
+--
+398-    goto :goto_7
+399-
+400-    .line 456
+401-    :catchall_4
+402-    invoke-direct {p0}, Lcom/lrj/kpmr/MainActivity;->nativePaint()V
+403-
+404-    :goto_7
+405-    return-void
+406-.end method
+407-
+408:.method private synthetic lambda$onServiceConnected$5(Landroid/os/IBinder;)V
+409-    .registers 2
+410-
+411-    .line 469
+412-    invoke-direct {p0, p1}, Lcom/lrj/kpmr/MainActivity;->nativeBound(Landroid/os/IBinder;)V
+413-
+414-    return-void
+415-.end method
+416-
+417-.method private synthetic lambda$toastExit$3()V
+418-    .registers 5
+419-
+420-    .line 438
+421-    invoke-virtual {p0}, Lcom/lrj/kpmr/MainActivity;->getApplicationContext()Landroid/content/Context;
+422-
+423-    move-result-object v0
+424-
+425-    const-string v1, "H\u00e3y m\u1edf game v\u00e0 t\u1eadn h\u01b0\u1edfng"
+426-
+427-    const/4 v2, 0x1
+428-
+429-    invoke-static {v0, v1, v2}, Landroid/widget/Toast;->makeText(Landroid/content/Context;Ljava/lang/CharSequence;I)Landroid/widget/Toast;
+430-
+431-    move-result-object v0
+432-
+433-    const/16 v1, 0x11
+434-
+435-    const/4 v2, 0x0
+436-
+437-    .line 439
+438-    invoke-virtual {v0, v1, v2, v2}, Landroid/widget/Toast;->setGravity(III)V
+439-
+440-    .line 440
+441-    invoke-virtual {v0}, Landroid/widget/Toast;->show()V
+442-
+443-    .line 441
+--
+1924-
+1925-    return-void
+1926-
+1927-    .line 181
+1928-    :cond_d
+1929-    invoke-direct {p0}, Lcom/lrj/kpmr/MainActivity;->nativeResume()V
+1930-
+1931-    return-void
+1932-.end method
+1933-
+1934:.method public onServiceConnected(Landroid/content/ComponentName;Landroid/os/IBinder;)V
+1935-    .registers 3
+1936-
+1937-    .line 469
+1938-    new-instance p1, Lcom/lrj/kpmr/MainActivity$$ExternalSyntheticLambda3;
+1939-
+1940-    invoke-direct {p1, p0, p2}, Lcom/lrj/kpmr/MainActivity$$ExternalSyntheticLambda3;-><init>(Lcom/lrj/kpmr/MainActivity;Landroid/os/IBinder;)V
+1941-
+1942-    invoke-virtual {p0, p1}, Lcom/lrj/kpmr/MainActivity;->runOnUiThread(Ljava/lang/Runnable;)V
+1943-
+1944-    return-void
+1945-.end method
+1946-
+1947-.method public onServiceDisconnected(Landroid/content/ComponentName;)V
+1948-    .registers 2
+1949-
+1950-    return-void
+1951-.end method
+1952-
+1953-.method public run()V
+1954-    .registers 1
+1955-
+1956-    .line 414
+1957-    invoke-direct {p0}, Lcom/lrj/kpmr/MainActivity;->nativePaint()V
+1958-
+1959-    return-void
+1960-.end method
+1961-
+1962-.method public toastExit()V
+1963-    .registers 2
+1964-
+1965-    .line 437
+1966-    new-instance v0, Lcom/lrj/kpmr/MainActivity$$ExternalSyntheticLambda4;
+1967-
+1968-    invoke-direct {v0, p0}, Lcom/lrj/kpmr/MainActivity$$ExternalSyntheticLambda4;-><init>(Lcom/lrj/kpmr/MainActivity;)V
+1969-
+
+========== 5. ALL SERVICE TRANSACTIONS ==========
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/IShellService$Stub.smali:27:.field static final TRANSACTION_deploy:I = 0x1
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/IShellService$Stub.smali:29:.field static final TRANSACTION_exitSelf:I = 0x2
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/IShellService$Stub.smali:93:.method public onTransact(ILandroid/os/Parcel;Landroid/os/Parcel;I)Z
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/IShellService$Stub.smali:127:    invoke-super {p0, p1, p2, p3, p4}, Landroid/os/Binder;->onTransact(ILandroid/os/Parcel;Landroid/os/Parcel;I)Z
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/IShellService$Stub$Proxy.smali:82:    invoke-interface {p1, v2, v0, v1, v3}, Landroid/os/IBinder;->transact(ILandroid/os/Parcel;Landroid/os/Parcel;I)Z
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/IShellService$Stub$Proxy.smali:146:    invoke-interface {v2, v3, v0, v1, v4}, Landroid/os/IBinder;->transact(ILandroid/os/Parcel;Landroid/os/Parcel;I)Z
+
+========== 6. NATIVE SERVICE METHODS ==========
+.class public Lcom/lrj/kpmr/UserService;
+.super Lcom/lrj/kpmr/IShellService$Stub;
+.source "UserService.java"
+
+
+# static fields
+.field private static nativeReady:Z
+
+
+# direct methods
+.method public constructor <init>()V
+    .registers 1
+
+    .line 8
+    invoke-direct {p0}, Lcom/lrj/kpmr/IShellService$Stub;-><init>()V
+
+    return-void
+.end method
+
+.method public constructor <init>(Landroid/content/Context;)V
+    .registers 2
+
+    .line 12
+    invoke-direct {p0}, Lcom/lrj/kpmr/UserService;-><init>()V
+
+    return-void
+.end method
+
+.method private static ensureNative()V
+    .registers 1
+
+    .line 16
+    sget-boolean v0, Lcom/lrj/kpmr/UserService;->nativeReady:Z
+
+    if-eqz v0, :cond_5
+
+    return-void
+
+    .line 19
+    :cond_5
+    const-string v0, "dfhotfix"
+
+    invoke-static {v0}, Ljava/lang/System;->loadLibrary(Ljava/lang/String;)V
+
+    const/4 v0, 0x1
+
+    .line 20
+    sput-boolean v0, Lcom/lrj/kpmr/UserService;->nativeReady:Z
+
+    return-void
+.end method
+
+.method private static native nativeDeploy([B)I
+.end method
+
+.method private static native nativeExit()V
+.end method
+
+
+# virtual methods
+.method public deploy([B)I
+    .registers 2
+
+    .line 25
+    invoke-static {}, Lcom/lrj/kpmr/UserService;->ensureNative()V
+
+    .line 26
+    invoke-static {p1}, Lcom/lrj/kpmr/UserService;->nativeDeploy([B)I
+
+    move-result p1
+
+    return p1
+.end method
+
+.method public exitSelf()V
+    .registers 1
+
+    .line 31
+    invoke-static {}, Lcom/lrj/kpmr/UserService;->ensureNative()V
+
+    .line 32
+    invoke-static {}, Lcom/lrj/kpmr/UserService;->nativeExit()V
+
+    return-void
+.end method

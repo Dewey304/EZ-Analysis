@@ -1,0 +1,27 @@
+========== GRADLE USER HOME ==========
+/home/test/.gradle
+
+========== ANDROID GRADLE PLUGINS ==========
+
+========== ANDROID BUILD TOOLS ==========
+lrwxrwxrwx. 1 test test   13 Dec  7 15:19 /opt/android_sdk/build-tools/29.0.3/aapt -> /usr/bin/aapt
+lrwxrwxrwx. 1 test test   14 Dec  7 15:19 /opt/android_sdk/build-tools/29.0.3/aapt2 -> /usr/bin/aapt2
+-rwx--x--x. 1 test test 2.6K Oct 14  2020 /opt/android_sdk/build-tools/29.0.3/apksigner
+-rwx--x--x. 1 test test 2.6K Oct 14  2020 /opt/android_sdk/build-tools/29.0.3/d8
+-rwx--x--x. 1 test test 245K Oct 14  2020 /opt/android_sdk/build-tools/29.0.3/zipalign
+
+========== ANDROID PLATFORM ==========
+-rw-------. 1 test test 21M Oct 14  2020 /opt/android_sdk/platforms/android-29/android.jar
+
+========== CACHED ANDROID LIBRARIES ==========
+----- com.android.support -----
+----- androidx.appcompat -----
+----- androidx.constraintlayout -----
+----- dev.rikka.shizuku -----
+----- moe.shizuku -----
+
+========== SMALI TOOL ==========
+-rw-------. 1 test test 3.8M Dec  7  2021 /storage/internal_new/baksmali-2.5.2-fat.jar
+
+========== PROJECT BACKUP ==========
+3f265c75fd3f9aa46f1c4a8cb7c61e32e99c202a088d06a7be65e96cfcbf8dfd  /storage/internal_new/project/EZ_2.5_BACKUP.tar.gz

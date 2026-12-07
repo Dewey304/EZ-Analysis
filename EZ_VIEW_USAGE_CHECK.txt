@@ -1,0 +1,232 @@
+========== ALL DEX REFERENCES ==========
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/CyberHeaderView$$ExternalSyntheticLambda0.smali:1:.class public final synthetic Lcom/lrj/kpmr/CyberHeaderView$$ExternalSyntheticLambda0;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/CyberHeaderView$$ExternalSyntheticLambda0.smali:10:.field public final synthetic f$0:Lcom/lrj/kpmr/CyberHeaderView;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/CyberHeaderView$$ExternalSyntheticLambda0.smali:14:.method public synthetic constructor <init>(Lcom/lrj/kpmr/CyberHeaderView;)V
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/CyberHeaderView$$ExternalSyntheticLambda0.smali:20:    iput-object p1, p0, Lcom/lrj/kpmr/CyberHeaderView$$ExternalSyntheticLambda0;->f$0:Lcom/lrj/kpmr/CyberHeaderView;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/CyberHeaderView$$ExternalSyntheticLambda0.smali:31:    iget-object v0, p0, Lcom/lrj/kpmr/CyberHeaderView$$ExternalSyntheticLambda0;->f$0:Lcom/lrj/kpmr/CyberHeaderView;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/CyberHeaderView$$ExternalSyntheticLambda0.smali:33:    invoke-static {v0, p1}, Lcom/lrj/kpmr/CyberHeaderView;->$r8$lambda$BABdOC08WQ7EDw-HvAQEba8VVnM(Lcom/lrj/kpmr/CyberHeaderView;Landroid/animation/ValueAnimator;)V
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/EzLogoView.smali:1:.class public Lcom/lrj/kpmr/EzLogoView;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/EzLogoView.smali:3:.source "EzLogoView.java"
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/EzLogoView.smali:21:    invoke-direct {p0, p1, v0}, Lcom/lrj/kpmr/EzLogoView;-><init>(Landroid/content/Context;Landroid/util/AttributeSet;)V
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/EzLogoView.smali:39:    iput-object p1, p0, Lcom/lrj/kpmr/EzLogoView;->ring:Landroid/graphics/Paint;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/EzLogoView.smali:46:    iput-object v0, p0, Lcom/lrj/kpmr/EzLogoView;->text:Landroid/graphics/Paint;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/EzLogoView.smali:53:    iput-object p2, p0, Lcom/lrj/kpmr/EzLogoView;->oval:Landroid/graphics/RectF;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/EzLogoView.smali:97:    invoke-virtual/range {p0 .. p0}, Lcom/lrj/kpmr/EzLogoView;->getWidth()I
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/EzLogoView.smali:104:    invoke-virtual/range {p0 .. p0}, Lcom/lrj/kpmr/EzLogoView;->getHeight()I
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/EzLogoView.smali:126:    iget-object v3, v0, Lcom/lrj/kpmr/EzLogoView;->oval:Landroid/graphics/RectF;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/EzLogoView.smali:135:    iget-object v3, v0, Lcom/lrj/kpmr/EzLogoView;->ring:Landroid/graphics/Paint;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/EzLogoView.smali:154:    iget-object v11, v0, Lcom/lrj/kpmr/EzLogoView;->ring:Landroid/graphics/Paint;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/EzLogoView.smali:183:    iget-object v14, v0, Lcom/lrj/kpmr/EzLogoView;->oval:Landroid/graphics/RectF;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/EzLogoView.smali:187:    iget-object v3, v0, Lcom/lrj/kpmr/EzLogoView;->ring:Landroid/graphics/Paint;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/EzLogoView.smali:200:    iget-object v3, v0, Lcom/lrj/kpmr/EzLogoView;->text:Landroid/graphics/Paint;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/EzLogoView.smali:213:    iget-object v3, v0, Lcom/lrj/kpmr/EzLogoView;->text:Landroid/graphics/Paint;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/EzLogoView.smali:237:    iget-object v3, v0, Lcom/lrj/kpmr/EzLogoView;->text:Landroid/graphics/Paint;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/EzBackgroundView.smali:1:.class public Lcom/lrj/kpmr/EzBackgroundView;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/EzBackgroundView.smali:3:.source "EzBackgroundView.java"
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/EzBackgroundView.smali:17:    invoke-direct {p0, p1, v0}, Lcom/lrj/kpmr/EzBackgroundView;-><init>(Landroid/content/Context;Landroid/util/AttributeSet;)V
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/EzBackgroundView.smali:35:    iput-object p1, p0, Lcom/lrj/kpmr/EzBackgroundView;->paint:Landroid/graphics/Paint;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/EzBackgroundView.smali:40:    invoke-virtual {p0, p1}, Lcom/lrj/kpmr/EzBackgroundView;->setWillNotDraw(Z)V
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/EzBackgroundView.smali:49:    invoke-virtual {p0}, Lcom/lrj/kpmr/EzBackgroundView;->getResources()Landroid/content/res/Resources;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/EzBackgroundView.smali:74:    invoke-virtual/range {p0 .. p0}, Lcom/lrj/kpmr/EzBackgroundView;->getWidth()I
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/EzBackgroundView.smali:81:    invoke-virtual/range {p0 .. p0}, Lcom/lrj/kpmr/EzBackgroundView;->getHeight()I
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/EzBackgroundView.smali:88:    iget-object v1, v0, Lcom/lrj/kpmr/EzBackgroundView;->paint:Landroid/graphics/Paint;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/EzBackgroundView.smali:95:    iget-object v1, v0, Lcom/lrj/kpmr/EzBackgroundView;->paint:Landroid/graphics/Paint;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/EzBackgroundView.smali:134:    iget-object v8, v0, Lcom/lrj/kpmr/EzBackgroundView;->paint:Landroid/graphics/Paint;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/EzBackgroundView.smali:151:    iget-object v1, v0, Lcom/lrj/kpmr/EzBackgroundView;->paint:Landroid/graphics/Paint;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/EzBackgroundView.smali:190:    iget-object v6, v0, Lcom/lrj/kpmr/EzBackgroundView;->paint:Landroid/graphics/Paint;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/EzBackgroundView.smali:201:    iget-object v1, v0, Lcom/lrj/kpmr/EzBackgroundView;->paint:Landroid/graphics/Paint;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/EzBackgroundView.smali:208:    iget-object v1, v0, Lcom/lrj/kpmr/EzBackgroundView;->paint:Landroid/graphics/Paint;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/EzBackgroundView.smali:215:    iget-object v1, v0, Lcom/lrj/kpmr/EzBackgroundView;->paint:Landroid/graphics/Paint;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/EzBackgroundView.smali:222:    iget-object v1, v0, Lcom/lrj/kpmr/EzBackgroundView;->paint:Landroid/graphics/Paint;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/EzBackgroundView.smali:226:    invoke-direct {v0, v2}, Lcom/lrj/kpmr/EzBackgroundView;->dp(F)F
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/EzBackgroundView.smali:233:    iget-object v1, v0, Lcom/lrj/kpmr/EzBackgroundView;->paint:Landroid/graphics/Paint;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/EzBackgroundView.smali:254:    iget-object v4, v0, Lcom/lrj/kpmr/EzBackgroundView;->paint:Landroid/graphics/Paint;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/EzBackgroundView.smali:259:    iget-object v4, v0, Lcom/lrj/kpmr/EzBackgroundView;->paint:Landroid/graphics/Paint;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/EzBackgroundView.smali:263:    invoke-direct {v0, v5}, Lcom/lrj/kpmr/EzBackgroundView;->dp(F)F
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/EzBackgroundView.smali:270:    iget-object v4, v0, Lcom/lrj/kpmr/EzBackgroundView;->paint:Landroid/graphics/Paint;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/EzBackgroundView.smali:281:    iget-object v4, v0, Lcom/lrj/kpmr/EzBackgroundView;->paint:Landroid/graphics/Paint;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/EzBackgroundView.smali:286:    iget-object v1, v0, Lcom/lrj/kpmr/EzBackgroundView;->paint:Landroid/graphics/Paint;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/EzBackgroundView.smali:290:    invoke-direct {v0, v3}, Lcom/lrj/kpmr/EzBackgroundView;->dp(F)F
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/EzBackgroundView.smali:297:    iget-object v1, v0, Lcom/lrj/kpmr/EzBackgroundView;->paint:Landroid/graphics/Paint;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/EzBackgroundView.smali:314:    iget-object v3, v0, Lcom/lrj/kpmr/EzBackgroundView;->paint:Landroid/graphics/Paint;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/EzBackgroundView.smali:319:    iget-object v2, v0, Lcom/lrj/kpmr/EzBackgroundView;->paint:Landroid/graphics/Paint;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/EzBackgroundView.smali:323:    invoke-direct {v0, v3}, Lcom/lrj/kpmr/EzBackgroundView;->dp(F)F
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/EzBackgroundView.smali:330:    iget-object v2, v0, Lcom/lrj/kpmr/EzBackgroundView;->paint:Landroid/graphics/Paint;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/EzBackgroundView.smali:341:    iget-object v3, v0, Lcom/lrj/kpmr/EzBackgroundView;->paint:Landroid/graphics/Paint;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/EzBackgroundView.smali:346:    iget-object v2, v0, Lcom/lrj/kpmr/EzBackgroundView;->paint:Landroid/graphics/Paint;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/EzBackgroundView.smali:353:    iget-object v2, v0, Lcom/lrj/kpmr/EzBackgroundView;->paint:Landroid/graphics/Paint;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/EzBackgroundView.smali:390:    iget-object v2, v0, Lcom/lrj/kpmr/EzBackgroundView;->paint:Landroid/graphics/Paint;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/CyberHeaderView.smali:1:.class public Lcom/lrj/kpmr/CyberHeaderView;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/CyberHeaderView.smali:3:.source "CyberHeaderView.java"
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/CyberHeaderView.smali:23:.method public static synthetic $r8$lambda$BABdOC08WQ7EDw-HvAQEba8VVnM(Lcom/lrj/kpmr/CyberHeaderView;Landroid/animation/ValueAnimator;)V
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/CyberHeaderView.smali:26:    invoke-direct {p0, p1}, Lcom/lrj/kpmr/CyberHeaderView;->lambda$onAttachedToWindow$0(Landroid/animation/ValueAnimator;)V
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/CyberHeaderView.smali:37:    invoke-direct {p0, p1, v0}, Lcom/lrj/kpmr/CyberHeaderView;-><init>(Landroid/content/Context;Landroid/util/AttributeSet;)V
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/CyberHeaderView.smali:55:    iput-object p1, p0, Lcom/lrj/kpmr/CyberHeaderView;->fill:Landroid/graphics/Paint;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/CyberHeaderView.smali:62:    iput-object p1, p0, Lcom/lrj/kpmr/CyberHeaderView;->grid:Landroid/graphics/Paint;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/CyberHeaderView.smali:69:    iput-object v0, p0, Lcom/lrj/kpmr/CyberHeaderView;->beam:Landroid/graphics/Paint;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/CyberHeaderView.smali:76:    iput-object v1, p0, Lcom/lrj/kpmr/CyberHeaderView;->glow:Landroid/graphics/Paint;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/CyberHeaderView.smali:83:    iput-object p2, p0, Lcom/lrj/kpmr/CyberHeaderView;->path:Landroid/graphics/Path;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/CyberHeaderView.smali:88:    invoke-virtual {p0, p2}, Lcom/lrj/kpmr/CyberHeaderView;->setWillNotDraw(Z)V
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/CyberHeaderView.smali:98:    invoke-direct {p0, p2}, Lcom/lrj/kpmr/CyberHeaderView;->dp(F)F
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/CyberHeaderView.smali:117:    invoke-direct {p0, p1}, Lcom/lrj/kpmr/CyberHeaderView;->dp(F)F
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/CyberHeaderView.smali:141:    invoke-direct {p0, p1}, Lcom/lrj/kpmr/CyberHeaderView;->dp(F)F
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/CyberHeaderView.smali:164:    invoke-virtual {p0}, Lcom/lrj/kpmr/CyberHeaderView;->getResources()Landroid/content/res/Resources;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/CyberHeaderView.smali:193:    iput p1, p0, Lcom/lrj/kpmr/CyberHeaderView;->phase:F
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/CyberHeaderView.smali:196:    invoke-virtual {p0}, Lcom/lrj/kpmr/CyberHeaderView;->invalidate()V
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/CyberHeaderView.smali:220:    iput-object v1, p0, Lcom/lrj/kpmr/CyberHeaderView;->animator:Landroid/animation/ValueAnimator;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/CyberHeaderView.smali:228:    iget-object v1, p0, Lcom/lrj/kpmr/CyberHeaderView;->animator:Landroid/animation/ValueAnimator;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/CyberHeaderView.smali:235:    iget-object v1, p0, Lcom/lrj/kpmr/CyberHeaderView;->animator:Landroid/animation/ValueAnimator;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/CyberHeaderView.smali:240:    iget-object v0, p0, Lcom/lrj/kpmr/CyberHeaderView;->animator:Landroid/animation/ValueAnimator;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/CyberHeaderView.smali:249:    iget-object v0, p0, Lcom/lrj/kpmr/CyberHeaderView;->animator:Landroid/animation/ValueAnimator;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/CyberHeaderView.smali:251:    new-instance v1, Lcom/lrj/kpmr/CyberHeaderView$$ExternalSyntheticLambda0;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/CyberHeaderView.smali:253:    invoke-direct {v1, p0}, Lcom/lrj/kpmr/CyberHeaderView$$ExternalSyntheticLambda0;-><init>(Lcom/lrj/kpmr/CyberHeaderView;)V
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/CyberHeaderView.smali:258:    iget-object v0, p0, Lcom/lrj/kpmr/CyberHeaderView;->animator:Landroid/animation/ValueAnimator;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/CyberHeaderView.smali:277:    iget-object v0, p0, Lcom/lrj/kpmr/CyberHeaderView;->animator:Landroid/animation/ValueAnimator;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/CyberHeaderView.smali:295:    invoke-virtual {p0}, Lcom/lrj/kpmr/CyberHeaderView;->getWidth()I
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/CyberHeaderView.smali:302:    invoke-virtual {p0}, Lcom/lrj/kpmr/CyberHeaderView;->getHeight()I
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/CyberHeaderView.smali:309:    iget-object v1, p0, Lcom/lrj/kpmr/CyberHeaderView;->fill:Landroid/graphics/Paint;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/CyberHeaderView.smali:348:    iget-object v6, p0, Lcom/lrj/kpmr/CyberHeaderView;->fill:Landroid/graphics/Paint;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/CyberHeaderView.smali:361:    iget-object v1, p0, Lcom/lrj/kpmr/CyberHeaderView;->fill:Landroid/graphics/Paint;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/CyberHeaderView.smali:365:    iget v2, p0, Lcom/lrj/kpmr/CyberHeaderView;->phase:F
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/CyberHeaderView.smali:410:    iget-object v6, p0, Lcom/lrj/kpmr/CyberHeaderView;->fill:Landroid/graphics/Paint;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/CyberHeaderView.smali:425:    invoke-direct {p0, v1}, Lcom/lrj/kpmr/CyberHeaderView;->dp(F)F
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/CyberHeaderView.smali:441:    iget v2, p0, Lcom/lrj/kpmr/CyberHeaderView;->phase:F
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/CyberHeaderView.smali:457:    iget-object v7, p0, Lcom/lrj/kpmr/CyberHeaderView;->grid:Landroid/graphics/Paint;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/CyberHeaderView.smali:475:    invoke-direct {p0, v1}, Lcom/lrj/kpmr/CyberHeaderView;->dp(F)F
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/CyberHeaderView.smali:489:    iget-object v6, p0, Lcom/lrj/kpmr/CyberHeaderView;->grid:Landroid/graphics/Paint;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/CyberHeaderView.smali:504:    invoke-direct {p0, v1}, Lcom/lrj/kpmr/CyberHeaderView;->dp(F)F
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/CyberHeaderView.smali:514:    iget-object v1, p0, Lcom/lrj/kpmr/CyberHeaderView;->path:Landroid/graphics/Path;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/CyberHeaderView.smali:519:    iget-object v1, p0, Lcom/lrj/kpmr/CyberHeaderView;->path:Landroid/graphics/Path;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/CyberHeaderView.smali:530:    iget-object v1, p0, Lcom/lrj/kpmr/CyberHeaderView;->path:Landroid/graphics/Path;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/CyberHeaderView.smali:539:    iget-object v1, p0, Lcom/lrj/kpmr/CyberHeaderView;->path:Landroid/graphics/Path;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/CyberHeaderView.smali:552:    iget-object v1, p0, Lcom/lrj/kpmr/CyberHeaderView;->path:Landroid/graphics/Path;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/CyberHeaderView.smali:561:    iget-object v1, p0, Lcom/lrj/kpmr/CyberHeaderView;->path:Landroid/graphics/Path;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/CyberHeaderView.smali:574:    iget-object v1, p0, Lcom/lrj/kpmr/CyberHeaderView;->path:Landroid/graphics/Path;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/CyberHeaderView.smali:579:    iget-object v1, p0, Lcom/lrj/kpmr/CyberHeaderView;->path:Landroid/graphics/Path;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/CyberHeaderView.smali:581:    iget-object v2, p0, Lcom/lrj/kpmr/CyberHeaderView;->glow:Landroid/graphics/Paint;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/CyberHeaderView.smali:586:    iget-object v1, p0, Lcom/lrj/kpmr/CyberHeaderView;->path:Landroid/graphics/Path;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/CyberHeaderView.smali:588:    iget-object v2, p0, Lcom/lrj/kpmr/CyberHeaderView;->beam:Landroid/graphics/Paint;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/CyberHeaderView.smali:593:    iget-object v1, p0, Lcom/lrj/kpmr/CyberHeaderView;->path:Landroid/graphics/Path;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/CyberHeaderView.smali:598:    iget-object v1, p0, Lcom/lrj/kpmr/CyberHeaderView;->path:Landroid/graphics/Path;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/CyberHeaderView.smali:603:    iget-object v1, p0, Lcom/lrj/kpmr/CyberHeaderView;->path:Landroid/graphics/Path;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/CyberHeaderView.smali:616:    iget-object v1, p0, Lcom/lrj/kpmr/CyberHeaderView;->path:Landroid/graphics/Path;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/CyberHeaderView.smali:621:    iget-object v1, p0, Lcom/lrj/kpmr/CyberHeaderView;->path:Landroid/graphics/Path;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/CyberHeaderView.smali:623:    iget-object v2, p0, Lcom/lrj/kpmr/CyberHeaderView;->grid:Landroid/graphics/Paint;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/CyberHeaderView.smali:628:    iget-object v1, p0, Lcom/lrj/kpmr/CyberHeaderView;->path:Landroid/graphics/Path;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/CyberHeaderView.smali:633:    iget-object v1, p0, Lcom/lrj/kpmr/CyberHeaderView;->path:Landroid/graphics/Path;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/CyberHeaderView.smali:642:    iget-object v1, p0, Lcom/lrj/kpmr/CyberHeaderView;->path:Landroid/graphics/Path;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/CyberHeaderView.smali:651:    iget-object v1, p0, Lcom/lrj/kpmr/CyberHeaderView;->path:Landroid/graphics/Path;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/CyberHeaderView.smali:662:    iget-object v1, p0, Lcom/lrj/kpmr/CyberHeaderView;->path:Landroid/graphics/Path;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/CyberHeaderView.smali:671:    iget-object v1, p0, Lcom/lrj/kpmr/CyberHeaderView;->path:Landroid/graphics/Path;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/CyberHeaderView.smali:680:    iget-object v0, p0, Lcom/lrj/kpmr/CyberHeaderView;->path:Landroid/graphics/Path;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/CyberHeaderView.smali:682:    iget-object v1, p0, Lcom/lrj/kpmr/CyberHeaderView;->glow:Landroid/graphics/Paint;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/CyberHeaderView.smali:687:    iget-object v0, p0, Lcom/lrj/kpmr/CyberHeaderView;->path:Landroid/graphics/Path;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/CyberHeaderView.smali:689:    iget-object v1, p0, Lcom/lrj/kpmr/CyberHeaderView;->beam:Landroid/graphics/Paint;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LedBorderView$$ExternalSyntheticLambda0.smali:1:.class public final synthetic Lcom/lrj/kpmr/LedBorderView$$ExternalSyntheticLambda0;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LedBorderView$$ExternalSyntheticLambda0.smali:10:.field public final synthetic f$0:Lcom/lrj/kpmr/LedBorderView;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LedBorderView$$ExternalSyntheticLambda0.smali:14:.method public synthetic constructor <init>(Lcom/lrj/kpmr/LedBorderView;)V
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LedBorderView$$ExternalSyntheticLambda0.smali:20:    iput-object p1, p0, Lcom/lrj/kpmr/LedBorderView$$ExternalSyntheticLambda0;->f$0:Lcom/lrj/kpmr/LedBorderView;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LedBorderView$$ExternalSyntheticLambda0.smali:31:    iget-object v0, p0, Lcom/lrj/kpmr/LedBorderView$$ExternalSyntheticLambda0;->f$0:Lcom/lrj/kpmr/LedBorderView;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LedBorderView$$ExternalSyntheticLambda0.smali:33:    invoke-static {v0, p1}, Lcom/lrj/kpmr/LedBorderView;->$r8$lambda$oh3Tjmro2j5rf83VC-8VaQreXcU(Lcom/lrj/kpmr/LedBorderView;Landroid/animation/ValueAnimator;)V
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LedBorderView.smali:1:.class public Lcom/lrj/kpmr/LedBorderView;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LedBorderView.smali:3:.source "LedBorderView.java"
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LedBorderView.smali:35:.method public static synthetic $r8$lambda$oh3Tjmro2j5rf83VC-8VaQreXcU(Lcom/lrj/kpmr/LedBorderView;Landroid/animation/ValueAnimator;)V
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LedBorderView.smali:38:    invoke-direct {p0, p1}, Lcom/lrj/kpmr/LedBorderView;->lambda$onAttachedToWindow$0(Landroid/animation/ValueAnimator;)V
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LedBorderView.smali:49:    invoke-direct {p0, p1, v0}, Lcom/lrj/kpmr/LedBorderView;-><init>(Landroid/content/Context;Landroid/util/AttributeSet;)V
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LedBorderView.smali:60:    invoke-direct {p0, p1, p2, v0}, Lcom/lrj/kpmr/LedBorderView;-><init>(Landroid/content/Context;Landroid/util/AttributeSet;I)V
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LedBorderView.smali:78:    iput-object v0, p0, Lcom/lrj/kpmr/LedBorderView;->base:Landroid/graphics/Paint;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LedBorderView.smali:85:    iput-object v2, p0, Lcom/lrj/kpmr/LedBorderView;->glow:Landroid/graphics/Paint;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LedBorderView.smali:92:    iput-object v3, p0, Lcom/lrj/kpmr/LedBorderView;->core:Landroid/graphics/Paint;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LedBorderView.smali:99:    iput-object v4, p0, Lcom/lrj/kpmr/LedBorderView;->path:Landroid/graphics/Path;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LedBorderView.smali:106:    iput-object v4, p0, Lcom/lrj/kpmr/LedBorderView;->bounds:Landroid/graphics/RectF;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LedBorderView.smali:113:    iput-object v4, p0, Lcom/lrj/kpmr/LedBorderView;->measure:Landroid/graphics/PathMeasure;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LedBorderView.smali:116:    invoke-virtual {p0}, Lcom/lrj/kpmr/LedBorderView;->getResources()Landroid/content/res/Resources;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LedBorderView.smali:127:    sget-object v5, Lcom/lrj/kpmr/R$styleable;->LedBorderView:[I
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LedBorderView.smali:136:    sget p2, Lcom/lrj/kpmr/R$styleable;->LedBorderView_ledColor:I
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LedBorderView.smali:144:    iput p2, p0, Lcom/lrj/kpmr/LedBorderView;->color:I
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LedBorderView.smali:147:    sget p2, Lcom/lrj/kpmr/R$styleable;->LedBorderView_ledStroke:I
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LedBorderView.smali:157:    iput p2, p0, Lcom/lrj/kpmr/LedBorderView;->stroke:F
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LedBorderView.smali:160:    sget p2, Lcom/lrj/kpmr/R$styleable;->LedBorderView_ledRadius:I
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LedBorderView.smali:170:    iput p2, p0, Lcom/lrj/kpmr/LedBorderView;->radius:F
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LedBorderView.smali:173:    sget p2, Lcom/lrj/kpmr/R$styleable;->LedBorderView_ledCount:I
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LedBorderView.smali:185:    iput p2, p0, Lcom/lrj/kpmr/LedBorderView;->count:I
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LedBorderView.smali:191:    invoke-virtual {p0, v6}, Lcom/lrj/kpmr/LedBorderView;->setWillNotDraw(Z)V
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LedBorderView.smali:194:    invoke-virtual {p0, v6}, Lcom/lrj/kpmr/LedBorderView;->setClickable(Z)V
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LedBorderView.smali:197:    invoke-virtual {p0, v6}, Lcom/lrj/kpmr/LedBorderView;->setFocusable(Z)V
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LedBorderView.smali:205:    iget p1, p0, Lcom/lrj/kpmr/LedBorderView;->stroke:F
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LedBorderView.smali:215:    iget p1, p0, Lcom/lrj/kpmr/LedBorderView;->stroke:F
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LedBorderView.smali:239:    iget p1, p0, Lcom/lrj/kpmr/LedBorderView;->stroke:F
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LedBorderView.smali:254:    invoke-direct {p0}, Lcom/lrj/kpmr/LedBorderView;->applyColor()V
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LedBorderView.smali:263:    iget v0, p0, Lcom/lrj/kpmr/LedBorderView;->color:I
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LedBorderView.smali:270:    iget v1, p0, Lcom/lrj/kpmr/LedBorderView;->color:I
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LedBorderView.smali:277:    iget v2, p0, Lcom/lrj/kpmr/LedBorderView;->color:I
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LedBorderView.smali:284:    iget-object v3, p0, Lcom/lrj/kpmr/LedBorderView;->base:Landroid/graphics/Paint;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LedBorderView.smali:295:    iget-object v3, p0, Lcom/lrj/kpmr/LedBorderView;->glow:Landroid/graphics/Paint;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LedBorderView.smali:306:    iget-object v3, p0, Lcom/lrj/kpmr/LedBorderView;->core:Landroid/graphics/Paint;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LedBorderView.smali:341:    iget v0, p0, Lcom/lrj/kpmr/LedBorderView;->pathLen:F
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LedBorderView.smali:363:    iget v0, p0, Lcom/lrj/kpmr/LedBorderView;->pathLen:F
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LedBorderView.smali:367:    iput p1, p0, Lcom/lrj/kpmr/LedBorderView;->phase:F
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LedBorderView.smali:370:    invoke-direct {p0}, Lcom/lrj/kpmr/LedBorderView;->updateDash()V
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LedBorderView.smali:373:    invoke-virtual {p0}, Lcom/lrj/kpmr/LedBorderView;->invalidate()V
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LedBorderView.smali:382:    iget v0, p0, Lcom/lrj/kpmr/LedBorderView;->pathLen:F
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LedBorderView.smali:394:    iget v1, p0, Lcom/lrj/kpmr/LedBorderView;->count:I
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LedBorderView.smali:404:    iget v1, p0, Lcom/lrj/kpmr/LedBorderView;->stroke:F
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LedBorderView.smali:415:    iget v1, p0, Lcom/lrj/kpmr/LedBorderView;->stroke:F
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LedBorderView.smali:421:    iget v2, p0, Lcom/lrj/kpmr/LedBorderView;->pathLen:F
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LedBorderView.smali:423:    iget v3, p0, Lcom/lrj/kpmr/LedBorderView;->count:I
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LedBorderView.smali:450:    iget v0, p0, Lcom/lrj/kpmr/LedBorderView;->phase:F
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LedBorderView.smali:455:    iget-object v0, p0, Lcom/lrj/kpmr/LedBorderView;->glow:Landroid/graphics/Paint;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LedBorderView.smali:460:    iget-object v0, p0, Lcom/lrj/kpmr/LedBorderView;->core:Landroid/graphics/Paint;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LedBorderView.smali:476:    iget-object v0, p0, Lcom/lrj/kpmr/LedBorderView;->anim:Landroid/animation/ValueAnimator;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LedBorderView.smali:491:    iput-object v0, p0, Lcom/lrj/kpmr/LedBorderView;->anim:Landroid/animation/ValueAnimator;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LedBorderView.smali:499:    iget-object v0, p0, Lcom/lrj/kpmr/LedBorderView;->anim:Landroid/animation/ValueAnimator;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LedBorderView.smali:506:    iget-object v0, p0, Lcom/lrj/kpmr/LedBorderView;->anim:Landroid/animation/ValueAnimator;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LedBorderView.smali:515:    iget-object v0, p0, Lcom/lrj/kpmr/LedBorderView;->anim:Landroid/animation/ValueAnimator;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LedBorderView.smali:517:    new-instance v1, Lcom/lrj/kpmr/LedBorderView$$ExternalSyntheticLambda0;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LedBorderView.smali:519:    invoke-direct {v1, p0}, Lcom/lrj/kpmr/LedBorderView$$ExternalSyntheticLambda0;-><init>(Lcom/lrj/kpmr/LedBorderView;)V
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LedBorderView.smali:525:    iget-object v0, p0, Lcom/lrj/kpmr/LedBorderView;->anim:Landroid/animation/ValueAnimator;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LedBorderView.smali:534:    iget-object v0, p0, Lcom/lrj/kpmr/LedBorderView;->anim:Landroid/animation/ValueAnimator;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LedBorderView.smali:552:    iget-object v0, p0, Lcom/lrj/kpmr/LedBorderView;->anim:Landroid/animation/ValueAnimator;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LedBorderView.smali:570:    iget v0, p0, Lcom/lrj/kpmr/LedBorderView;->pathLen:F
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LedBorderView.smali:582:    iget-object v0, p0, Lcom/lrj/kpmr/LedBorderView;->path:Landroid/graphics/Path;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LedBorderView.smali:584:    iget-object v1, p0, Lcom/lrj/kpmr/LedBorderView;->base:Landroid/graphics/Paint;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LedBorderView.smali:589:    iget-object v0, p0, Lcom/lrj/kpmr/LedBorderView;->path:Landroid/graphics/Path;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LedBorderView.smali:591:    iget-object v1, p0, Lcom/lrj/kpmr/LedBorderView;->glow:Landroid/graphics/Paint;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LedBorderView.smali:596:    iget-object v0, p0, Lcom/lrj/kpmr/LedBorderView;->path:Landroid/graphics/Path;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LedBorderView.smali:598:    iget-object v1, p0, Lcom/lrj/kpmr/LedBorderView;->core:Landroid/graphics/Paint;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LedBorderView.smali:612:    iget-object p3, p0, Lcom/lrj/kpmr/LedBorderView;->glow:Landroid/graphics/Paint;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LedBorderView.smali:623:    iget-object p4, p0, Lcom/lrj/kpmr/LedBorderView;->bounds:Landroid/graphics/RectF;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LedBorderView.smali:636:    iget p1, p0, Lcom/lrj/kpmr/LedBorderView;->radius:F
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LedBorderView.smali:647:    iget-object p2, p0, Lcom/lrj/kpmr/LedBorderView;->path:Landroid/graphics/Path;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LedBorderView.smali:652:    iget-object p2, p0, Lcom/lrj/kpmr/LedBorderView;->path:Landroid/graphics/Path;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LedBorderView.smali:654:    iget-object p3, p0, Lcom/lrj/kpmr/LedBorderView;->bounds:Landroid/graphics/RectF;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LedBorderView.smali:661:    iget-object p1, p0, Lcom/lrj/kpmr/LedBorderView;->measure:Landroid/graphics/PathMeasure;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LedBorderView.smali:663:    iget-object p2, p0, Lcom/lrj/kpmr/LedBorderView;->path:Landroid/graphics/Path;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LedBorderView.smali:670:    iget-object p1, p0, Lcom/lrj/kpmr/LedBorderView;->measure:Landroid/graphics/PathMeasure;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LedBorderView.smali:676:    iput p1, p0, Lcom/lrj/kpmr/LedBorderView;->pathLen:F
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LedBorderView.smali:679:    invoke-direct {p0}, Lcom/lrj/kpmr/LedBorderView;->updateDash()V
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/R$styleable.smali:17:.field public static LedBorderView:[I = null
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/R$styleable.smali:19:.field public static LedBorderView_ledColor:I = 0x0
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/R$styleable.smali:21:.field public static LedBorderView_ledCount:I = 0x1
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/R$styleable.smali:23:.field public static LedBorderView_ledRadius:I = 0x2
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/R$styleable.smali:25:.field public static LedBorderView_ledStroke:I = 0x3
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/R$styleable.smali:44:    sput-object v0, Lcom/lrj/kpmr/R$styleable;->LedBorderView:[I
+
+========== LOGIN XML REFERENCES ==========
+7:    E: com.lrj.kpmr.EzBackgroundView (line=10)
+19:      E: com.lrj.kpmr.EzLogoView (line=23)
+195:      E: com.lrj.kpmr.EzBackgroundView (line=12)
+217:            E: com.lrj.kpmr.EzLogoView (line=37)
+380:          E: com.lrj.kpmr.LedBorderView (line=238)
+456:          E: com.lrj.kpmr.LedBorderView (line=327)
+526:          E: com.lrj.kpmr.LedBorderView (line=409)
+
+========== LAYOUT FILE REFERENCES ==========
+
+========== VIEW CLASS COUNTS ==========
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/CyberHeaderView$$ExternalSyntheticLambda0.smali
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/CyberHeaderView.smali
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/EzBackgroundView.smali
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/EzLogoView.smali
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LedBorderView$$ExternalSyntheticLambda0.smali
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LedBorderView.smali

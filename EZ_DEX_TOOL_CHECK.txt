@@ -1,0 +1,14 @@
+===== AVAILABLE DEX TOOLS =====
+--- dexdump ---
+/opt/android_sdk/build-tools/29.0.3/dexdump
+--- baksmali ---
+--- smali ---
+--- jadx ---
+--- apktool ---
+--- d8 ---
+/opt/android_sdk/build-tools/29.0.3/d8
+--- javap ---
+/opt/java/jdk1.8.0_212/bin/javap
+
+===== SDK DEXDUMP CANDIDATES =====
+/opt/android_sdk/build-tools/29.0.3/dexdump

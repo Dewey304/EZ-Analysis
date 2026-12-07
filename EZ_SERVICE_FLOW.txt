@@ -1,0 +1,433 @@
+========== MAIN ACTIVITY: SERVICE SETUP ==========
+    .line 361
+    invoke-virtual {v0, v1}, Landroid/widget/TextView;->setVisibility(I)V
+
+    .line 362
+    iget-object v0, p0, Lcom/lrj/kpmr/MainActivity;->updateStatus:Landroid/widget/TextView;
+
+    if-nez p1, :cond_e
+
+    const-string p1, ""
+
+    :cond_e
+    invoke-virtual {v0, p1}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
+
+    .line 364
+    :cond_11
+    iget-object p1, p0, Lcom/lrj/kpmr/MainActivity;->updateBtn:Landroid/widget/Button;
+
+    if-eqz p1, :cond_18
+
+    .line 365
+    invoke-virtual {p1, p2}, Landroid/widget/Button;->setEnabled(Z)V
+
+    :cond_18
+    return-void
+.end method
+
+.method private toastUpdate(Ljava/lang/String;)V
+    .registers 3
+
+    if-nez p1, :cond_4
+
+    .line 370
+    const-string p1, ""
+
+    :cond_4
+    const/4 v0, 0x1
+
+    invoke-static {p0, p1, v0}, Landroid/widget/Toast;->makeText(Landroid/content/Context;Ljava/lang/CharSequence;I)Landroid/widget/Toast;
+
+    move-result-object p1
+
+    invoke-virtual {p1}, Landroid/widget/Toast;->show()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public bindShell()V
+    .registers 4
+
+    .line 418
+    iget-object v0, p0, Lcom/lrj/kpmr/MainActivity;->shellArgs:Lrikka/shizuku/Shizuku$UserServiceArgs;
+
+    if-nez v0, :cond_28
+
+    .line 419
+    new-instance v0, Lrikka/shizuku/Shizuku$UserServiceArgs;
+
+    new-instance v1, Landroid/content/ComponentName;
+
+    const-class v2, Lcom/lrj/kpmr/UserService;
+
+    invoke-direct {v1, p0, v2}, Landroid/content/ComponentName;-><init>(Landroid/content/Context;Ljava/lang/Class;)V
+
+    invoke-direct {v0, v1}, Lrikka/shizuku/Shizuku$UserServiceArgs;-><init>(Landroid/content/ComponentName;)V
+
+    const/4 v1, 0x1
+
+    .line 420
+    invoke-virtual {v0, v1}, Lrikka/shizuku/Shizuku$UserServiceArgs;->daemon(Z)Lrikka/shizuku/Shizuku$UserServiceArgs;
+
+    move-result-object v0
+
+    const-string v1, "svc"
+
+    .line 421
+    invoke-virtual {v0, v1}, Lrikka/shizuku/Shizuku$UserServiceArgs;->processNameSuffix(Ljava/lang/String;)Lrikka/shizuku/Shizuku$UserServiceArgs;
+
+    move-result-object v0
+
+    const/4 v1, 0x0
+
+    .line 422
+    invoke-virtual {v0, v1}, Lrikka/shizuku/Shizuku$UserServiceArgs;->debuggable(Z)Lrikka/shizuku/Shizuku$UserServiceArgs;
+
+    move-result-object v0
+
+    const/16 v1, 0xa
+
+    .line 423
+    invoke-virtual {v0, v1}, Lrikka/shizuku/Shizuku$UserServiceArgs;->version(I)Lrikka/shizuku/Shizuku$UserServiceArgs;
+
+    move-result-object v0
+
+    iput-object v0, p0, Lcom/lrj/kpmr/MainActivity;->shellArgs:Lrikka/shizuku/Shizuku$UserServiceArgs;
+
+    .line 425
+    :cond_28
+    iget-object v0, p0, Lcom/lrj/kpmr/MainActivity;->shellArgs:Lrikka/shizuku/Shizuku$UserServiceArgs;
+
+    invoke-static {v0, p0}, Lrikka/shizuku/Shizuku;->bindUserService(Lrikka/shizuku/Shizuku$UserServiceArgs;Landroid/content/ServiceConnection;)V
+
+    .line 427
+    :try_start_2d
+    invoke-virtual {p0}, Lcom/lrj/kpmr/MainActivity;->getPackageManager()Landroid/content/pm/PackageManager;
+
+    move-result-object v0
+
+    const-string v1, "moe.shizuku.privileged.api"
+
+
+========== MAIN ACTIVITY: CLONE FLOW ==========
+    and-int/lit8 p1, p1, 0x2
+
+    const/4 v0, 0x1
+
+    const/4 v1, 0x0
+
+    if-eqz p1, :cond_11
+
+    move p1, v0
+
+    goto :goto_12
+
+    :cond_11
+    move p1, v1
+
+    :goto_12
+    if-nez p1, :cond_21
+
+    .line 64
+    const-string v2, "com.aov.load"
+
+    invoke-virtual {p0}, Lcom/lrj/kpmr/MainActivity;->getPackageName()Ljava/lang/String;
+
+    move-result-object v3
+
+    invoke-virtual {v2, v3}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v2
+
+    if-eqz v2, :cond_21
+
+    goto :goto_22
+
+    :cond_21
+    move v0, v1
+
+    :goto_22
+    iput-boolean v0, p0, Lcom/lrj/kpmr/MainActivity;->factory:Z
+
+    if-eqz v0, :cond_31
+
+    .line 66
+    new-instance p1, Lcom/lrj/kpmr/Clone;
+
+    invoke-direct {p1, p0}, Lcom/lrj/kpmr/Clone;-><init>(Landroid/app/Activity;)V
+
+    iput-object p1, p0, Lcom/lrj/kpmr/MainActivity;->clone:Lcom/lrj/kpmr/Clone;
+
+    .line 67
+    invoke-virtual {p1}, Lcom/lrj/kpmr/Clone;->open()V
+
+    return-void
+
+    .line 70
+    :cond_31
+    sget-boolean v0, Lcom/lrj/kpmr/LoginActivity;->ISLOGIN:Z
+
+    if-nez v0, :cond_43
+
+    .line 71
+    new-instance p1, Landroid/content/Intent;
+
+    const-class v0, Lcom/lrj/kpmr/LoginActivity;
+
+    invoke-direct {p1, p0, v0}, Landroid/content/Intent;-><init>(Landroid/content/Context;Ljava/lang/Class;)V
+
+    invoke-virtual {p0, p1}, Lcom/lrj/kpmr/MainActivity;->startActivity(Landroid/content/Intent;)V
+
+    .line 72
+    invoke-virtual {p0}, Lcom/lrj/kpmr/MainActivity;->finish()V
+
+    return-void
+
+    :cond_43
+    const/4 v0, 0x0
+
+    .line 75
+    invoke-virtual {p0, v0}, Lcom/lrj/kpmr/MainActivity;->getExternalFilesDir(Ljava/lang/String;)Ljava/io/File;
+
+    .line 76
+    invoke-direct {p0}, Lcom/lrj/kpmr/MainActivity;->nativeCreate()V
+
+    if-nez p1, :cond_4f
+
+    .line 78
+    invoke-direct {p0}, Lcom/lrj/kpmr/MainActivity;->askRemoveFactory()V
+
+    :cond_4f
+    return-void
+.end method
+
+.method protected onDestroy()V
+    .registers 3
+
+    .line 478
+    iget-object v0, p0, Lcom/lrj/kpmr/MainActivity;->clone:Lcom/lrj/kpmr/Clone;
+
+    if-eqz v0, :cond_7
+
+    .line 479
+    invoke-virtual {v0}, Lcom/lrj/kpmr/Clone;->close()V
+
+    .line 481
+    :cond_7
+    iget-object v0, p0, Lcom/lrj/kpmr/MainActivity;->uninstallStatus:Landroid/content/BroadcastReceiver;
+
+    const/4 v1, 0x0
+
+    if-eqz v0, :cond_11
+
+    .line 483
+    :try_start_c
+    invoke-virtual {p0, v0}, Lcom/lrj/kpmr/MainActivity;->unregisterReceiver(Landroid/content/BroadcastReceiver;)V
+    :try_end_f
+    .catchall {:try_start_c .. :try_end_f} :catchall_f
+
+    .line 486
+    :catchall_f
+    iput-object v1, p0, Lcom/lrj/kpmr/MainActivity;->uninstallStatus:Landroid/content/BroadcastReceiver;
+
+    .line 488
+    :cond_11
+    iget-object v0, p0, Lcom/lrj/kpmr/MainActivity;->packageRemoved:Landroid/content/BroadcastReceiver;
+
+    if-eqz v0, :cond_1a
+
+    .line 490
+    :try_start_15
+    invoke-virtual {p0, v0}, Lcom/lrj/kpmr/MainActivity;->unregisterReceiver(Landroid/content/BroadcastReceiver;)V
+    :try_end_18
+    .catchall {:try_start_15 .. :try_end_18} :catchall_18
+
+    .line 493
+    :catchall_18
+    iput-object v1, p0, Lcom/lrj/kpmr/MainActivity;->packageRemoved:Landroid/content/BroadcastReceiver;
+
+    .line 495
+    :cond_1a
+    invoke-super {p0}, Landroid/app/Activity;->onDestroy()V
+
+    return-void
+.end method
+
+.method public onRequestPermissionResult(II)V
+    .registers 3
+
+    .line 452
+    new-instance p1, Lcom/lrj/kpmr/MainActivity$$ExternalSyntheticLambda5;
+
+    invoke-direct {p1, p0, p2}, Lcom/lrj/kpmr/MainActivity$$ExternalSyntheticLambda5;-><init>(Lcom/lrj/kpmr/MainActivity;I)V
+
+    invoke-virtual {p0, p1}, Lcom/lrj/kpmr/MainActivity;->runOnUiThread(Ljava/lang/Runnable;)V
+
+    return-void
+.end method
+
+.method public onRequestPermissionsResult(I[Ljava/lang/String;[I)V
+    .registers 4
+
+    .line 447
+    new-instance p1, Lcom/lrj/kpmr/MainActivity$$ExternalSyntheticLambda6;
+
+    invoke-direct {p1, p0}, Lcom/lrj/kpmr/MainActivity$$ExternalSyntheticLambda6;-><init>(Lcom/lrj/kpmr/MainActivity;)V
+
+    invoke-virtual {p0, p1}, Lcom/lrj/kpmr/MainActivity;->runOnUiThread(Ljava/lang/Runnable;)V
+
+    return-void
+.end method
+
+.method protected onResume()V
+    .registers 2
+
+    .line 176
+    invoke-super {p0}, Landroid/app/Activity;->onResume()V
+
+    .line 177
+    iget-boolean v0, p0, Lcom/lrj/kpmr/MainActivity;->factory:Z
+
+    if-eqz v0, :cond_d
+
+    .line 178
+    iget-object v0, p0, Lcom/lrj/kpmr/MainActivity;->clone:Lcom/lrj/kpmr/Clone;
+
+    invoke-virtual {v0}, Lcom/lrj/kpmr/Clone;->resume()V
+
+    return-void
+
+    .line 181
+    :cond_d
+    invoke-direct {p0}, Lcom/lrj/kpmr/MainActivity;->nativeResume()V
+
+    return-void
+.end method
+
+.method public onServiceConnected(Landroid/content/ComponentName;Landroid/os/IBinder;)V
+    .registers 3
+
+    .line 469
+    new-instance p1, Lcom/lrj/kpmr/MainActivity$$ExternalSyntheticLambda3;
+
+    invoke-direct {p1, p0, p2}, Lcom/lrj/kpmr/MainActivity$$ExternalSyntheticLambda3;-><init>(Lcom/lrj/kpmr/MainActivity;Landroid/os/IBinder;)V
+
+    invoke-virtual {p0, p1}, Lcom/lrj/kpmr/MainActivity;->runOnUiThread(Ljava/lang/Runnable;)V
+
+    return-void
+.end method
+
+========== USER SERVICE FULL ==========
+.class public Lcom/lrj/kpmr/UserService;
+.super Lcom/lrj/kpmr/IShellService$Stub;
+.source "UserService.java"
+
+
+# static fields
+.field private static nativeReady:Z
+
+
+# direct methods
+.method public constructor <init>()V
+    .registers 1
+
+    .line 8
+    invoke-direct {p0}, Lcom/lrj/kpmr/IShellService$Stub;-><init>()V
+
+    return-void
+.end method
+
+.method public constructor <init>(Landroid/content/Context;)V
+    .registers 2
+
+    .line 12
+    invoke-direct {p0}, Lcom/lrj/kpmr/UserService;-><init>()V
+
+    return-void
+.end method
+
+.method private static ensureNative()V
+    .registers 1
+
+    .line 16
+    sget-boolean v0, Lcom/lrj/kpmr/UserService;->nativeReady:Z
+
+    if-eqz v0, :cond_5
+
+    return-void
+
+    .line 19
+    :cond_5
+    const-string v0, "dfhotfix"
+
+    invoke-static {v0}, Ljava/lang/System;->loadLibrary(Ljava/lang/String;)V
+
+    const/4 v0, 0x1
+
+    .line 20
+    sput-boolean v0, Lcom/lrj/kpmr/UserService;->nativeReady:Z
+
+    return-void
+.end method
+
+.method private static native nativeDeploy([B)I
+.end method
+
+.method private static native nativeExit()V
+.end method
+
+
+# virtual methods
+.method public deploy([B)I
+    .registers 2
+
+    .line 25
+    invoke-static {}, Lcom/lrj/kpmr/UserService;->ensureNative()V
+
+    .line 26
+    invoke-static {p1}, Lcom/lrj/kpmr/UserService;->nativeDeploy([B)I
+
+    move-result p1
+
+    return p1
+.end method
+
+.method public exitSelf()V
+    .registers 1
+
+    .line 31
+    invoke-static {}, Lcom/lrj/kpmr/UserService;->ensureNative()V
+
+    .line 32
+    invoke-static {}, Lcom/lrj/kpmr/UserService;->nativeExit()V
+
+    return-void
+.end method
+
+========== SERVICE BINDING REFERENCES ==========
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/MainActivity.smali:32:.field private shellArgs:Lrikka/shizuku/Shizuku$UserServiceArgs;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/MainActivity.smali:732:    iget-object v0, p0, Lcom/lrj/kpmr/MainActivity;->shellArgs:Lrikka/shizuku/Shizuku$UserServiceArgs;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/MainActivity.smali:737:    new-instance v0, Lrikka/shizuku/Shizuku$UserServiceArgs;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/MainActivity.smali:741:    const-class v2, Lcom/lrj/kpmr/UserService;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/MainActivity.smali:745:    invoke-direct {v0, v1}, Lrikka/shizuku/Shizuku$UserServiceArgs;-><init>(Landroid/content/ComponentName;)V
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/MainActivity.smali:750:    invoke-virtual {v0, v1}, Lrikka/shizuku/Shizuku$UserServiceArgs;->daemon(Z)Lrikka/shizuku/Shizuku$UserServiceArgs;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/MainActivity.smali:757:    invoke-virtual {v0, v1}, Lrikka/shizuku/Shizuku$UserServiceArgs;->processNameSuffix(Ljava/lang/String;)Lrikka/shizuku/Shizuku$UserServiceArgs;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/MainActivity.smali:764:    invoke-virtual {v0, v1}, Lrikka/shizuku/Shizuku$UserServiceArgs;->debuggable(Z)Lrikka/shizuku/Shizuku$UserServiceArgs;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/MainActivity.smali:771:    invoke-virtual {v0, v1}, Lrikka/shizuku/Shizuku$UserServiceArgs;->version(I)Lrikka/shizuku/Shizuku$UserServiceArgs;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/MainActivity.smali:775:    iput-object v0, p0, Lcom/lrj/kpmr/MainActivity;->shellArgs:Lrikka/shizuku/Shizuku$UserServiceArgs;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/MainActivity.smali:779:    iget-object v0, p0, Lcom/lrj/kpmr/MainActivity;->shellArgs:Lrikka/shizuku/Shizuku$UserServiceArgs;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/MainActivity.smali:781:    invoke-static {v0, p0}, Lrikka/shizuku/Shizuku;->bindUserService(Lrikka/shizuku/Shizuku$UserServiceArgs;Landroid/content/ServiceConnection;)V
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/MainActivity.smali:890:    invoke-virtual {p0, v2, v0}, Lcom/lrj/kpmr/MainActivity;->requestPermissions([Ljava/lang/String;I)V
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/MainActivity.smali:966:    invoke-virtual {p0, v2, v0}, Lcom/lrj/kpmr/MainActivity;->requestPermissions([Ljava/lang/String;I)V
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/MainActivity.smali:1481:    invoke-virtual {p0, p2, p1}, Lcom/lrj/kpmr/MainActivity;->requestPermissions([Ljava/lang/String;I)V
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/UserService.smali:1:.class public Lcom/lrj/kpmr/UserService;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/UserService.smali:3:.source "UserService.java"
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/UserService.smali:24:    invoke-direct {p0}, Lcom/lrj/kpmr/UserService;-><init>()V
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/UserService.smali:33:    sget-boolean v0, Lcom/lrj/kpmr/UserService;->nativeReady:Z
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/UserService.smali:48:    sput-boolean v0, Lcom/lrj/kpmr/UserService;->nativeReady:Z
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/UserService.smali:65:    invoke-static {}, Lcom/lrj/kpmr/UserService;->ensureNative()V
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/UserService.smali:68:    invoke-static {p1}, Lcom/lrj/kpmr/UserService;->nativeDeploy([B)I
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/UserService.smali:79:    invoke-static {}, Lcom/lrj/kpmr/UserService;->ensureNative()V
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/UserService.smali:82:    invoke-static {}, Lcom/lrj/kpmr/UserService;->nativeExit()V

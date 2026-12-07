@@ -1,0 +1,720 @@
+===== DEX MATCHES =====
+, signature using public key from certificate
+2 when parsing SourceStampCertificateLineage object
+0 when parsing V3SigningCertificateLineage object
+4 when verifying SourceStampCertificateLineage object
+2 when verifying V3SigningCertificateLineage object
+%1$s not protected by signature. Unauthorized modifications to this JAR entry will not be detected. Delete or move the entry outside of META-INF/.
+.%1$s signature over signed-data did not verify
+,) not found in the SigningCertificateLineage
+-$$Nest$mnativeNoticeLeft
+-----BEGIN CERTIFICATE-----
+-----END CERTIFICATE-----
+,.  All signing certificates should be unique
+RA non-null apk and zip sections must be specified to verify an APK's v3 signatures
+^A source stamp signature block was found without a corresponding certificate digest in the APK
+RAPK integrity check failed. %1$s digest mismatch. Expected: <%2$s>, actual: <%3$s>
+pAPK signing certificate differs from the associated certificate found in the signer's SigningCertificateLineage.
+AUTO_LOGIN
+XAlgorithm associated with first signing certificate invalid on desired platform versions
+EAn unexpected exception was caught when verifying the signature: %1$s
+OCan't pass null SignerConfigs when constructing a new SigningCertificateLineage
+Cannot generate SourceStamp. APK contains an existing entry with the name: %s, and it is different than the provided source stamp certificate
+aCannot spawn descendant signing certificate on an empty SigningCertificateLineage: no parent node
+Certificate (
+qCertificate mismatch between SourceStamp block in APK signing block and SourceStamp file in APK: <%1$s> vs <%2$s>
+2Certificate not found in SigningCertificateLineage
+Certificate.java
+Check
+CheckResult.java
+ChecksSdkIntAtLeast.java
+DelegatingX509Certificate.java
+XEncoded SigningCertificateLineage has a version different than any of which we are aware
+KEncountered duplicate entries in SigningCertificateLineage at certificate #
+)Failed to create X.509 CertificateFactory
+Failed to decode certificate #
+8Failed to encode V3SigningCertificateLineage certificate
+Failed to encode certificates
+)Failed to encode source stamp certificate
+)Failed to obtain X.509 CertificateFactory
+4Failed to parse SourceStampCertificateLineage object
+2Failed to parse V3SigningCertificateLineage object
+Failed to parse certificate
+Failed to parse certificate #
+Failed to parse certificates
+Failed to parse the SigningCertificateLineage structure in the APK Signature Scheme v3 signature's additional attributes section.
+_Failed to parse the SigningCertificateLineage structure in the source stamp attributes section.
+%Failed to verify %1$s signature: %2$s
+6Failed to verify JAR signature %1$s against %2$s: %3$s
+Failed to verify generated 
+=Failed to verify signature over signed data for certificate #
+)GuaranteedEncodedFormX509Certificate.java
+ISLOGIN
+AImproper SigningCertificateLineage format: MAGIC header mismatch.
+HImproper SigningCertificateLineage format: insufficient data for header.
+@Improper SigningCertificateLineage format: unrecognized version.
+.JAR signature %1$s did not verify against %2$s
+JAR_SIG_DID_NOT_VERIFY
+JAR_SIG_MALFORMED_CERTIFICATE
+3JAR_SIG_MANIFEST_MAIN_SECTION_DIGEST_DID_NOT_VERIFY
+.JAR_SIG_MANIFEST_SECTION_DIGEST_DID_NOT_VERIFY
+JAR_SIG_VERIFY_EXCEPTION
+'JAR_SIG_ZIP_ENTRY_DIGEST_DID_NOT_VERIFY
+Landroid/widget/CheckBox;
+7Landroid/widget/CompoundButton$OnCheckedChangeListener;
+!Landroidx/annotation/CheckResult;
+)Landroidx/annotation/ChecksSdkIntAtLeast;
+0Lcom/android/apksig/SigningCertificateLineage$1;
+6Lcom/android/apksig/SigningCertificateLineage$Builder;
+ILcom/android/apksig/SigningCertificateLineage$SignerCapabilities$Builder;
+ALcom/android/apksig/SigningCertificateLineage$SignerCapabilities;
+ULcom/android/apksig/SigningCertificateLineage$SignerConfig$$ExternalSyntheticLambda0;
+ULcom/android/apksig/SigningCertificateLineage$SignerConfig$$ExternalSyntheticLambda1;
+CLcom/android/apksig/SigningCertificateLineage$SignerConfig$Builder;
+;Lcom/android/apksig/SigningCertificateLineage$SignerConfig;
+.Lcom/android/apksig/SigningCertificateLineage;
+\Lcom/android/apksig/internal/apk/stamp/SourceStampCertificateLineage$SigningCertificateNode;
+ELcom/android/apksig/internal/apk/stamp/SourceStampCertificateLineage;
+WLcom/android/apksig/internal/apk/v3/V3SigningCertificateLineage$SigningCertificateNode;
+@Lcom/android/apksig/internal/apk/v3/V3SigningCertificateLineage;
+<Lcom/android/apksig/internal/util/DelegatingX509Certificate;
+GLcom/android/apksig/internal/util/GuaranteedEncodedFormX509Certificate;
+7Lcom/android/apksig/internal/util/X509CertificateUtils;
+.Lcom/android/apksig/internal/x509/Certificate;
+1Lcom/android/apksig/internal/x509/TBSCertificate;
+6Lcom/lrj/kpmr/LoginActivity$$ExternalSyntheticLambda0;
+6Lcom/lrj/kpmr/LoginActivity$$ExternalSyntheticLambda1;
+6Lcom/lrj/kpmr/LoginActivity$$ExternalSyntheticLambda2;
+6Lcom/lrj/kpmr/LoginActivity$$ExternalSyntheticLambda3;
+6Lcom/lrj/kpmr/LoginActivity$$ExternalSyntheticLambda4;
+6Lcom/lrj/kpmr/LoginActivity$$ExternalSyntheticLambda5;
+6Lcom/lrj/kpmr/LoginActivity$$ExternalSyntheticLambda6;
+6Lcom/lrj/kpmr/LoginActivity$$ExternalSyntheticLambda7;
+6Lcom/lrj/kpmr/LoginActivity$$ExternalSyntheticLambda8;
+Lcom/lrj/kpmr/LoginActivity$1;
+Lcom/lrj/kpmr/LoginActivity;
+ Ljava/security/cert/Certificate;
+1Ljava/security/cert/CertificateEncodingException;
+)Ljava/security/cert/CertificateException;
+0Ljava/security/cert/CertificateExpiredException;
+'Ljava/security/cert/CertificateFactory;
+4Ljava/security/cert/CertificateNotYetValidException;
+0Ljava/security/cert/CertificateParsingException;
+$Ljava/security/cert/X509Certificate;
+Ljava/util/StringTokenizer;
+(Ljavax/security/auth/x500/X500Principal;
+LoginActivity.java
+!Malformed certificate #%2$d: %3$s
+1Malformed certificate in JAR signature %1$s: %2$s
+Malformed certificate: %1$s
+}Multiple signing certificates provided for use with APK Signature Scheme v3 without an accompanying SigningCertificateLineage
+_Neither the source stamp certificate digest file nor the signature block are present in the APK
+No certificates
+%No certificates configured for signer
+$No certificates configured for stamp
+OID_RSA_ENCRYPTION
+PAST_CERT_AUTH
+wProvided multiple signers which are part of the SigningCertificateLineage, but not signing with APK Signature Scheme v3
+KProvided signer configs do not match the provided SigningCertificateLineage
+NPublic key mismatch between certificate and signature record: <%1$s> vs <%2$s>
+;Retrieving the encoded form of the stamp certificate failed
+,SOURCE_STAMP_CERTIFICATE_HASH_ZIP_ENTRY_NAME
+ASOURCE_STAMP_CERTIFICATE_MISMATCH_BETWEEN_SIGNATURE_BLOCK_AND_APK
+SOURCE_STAMP_DID_NOT_VERIFY
+"SOURCE_STAMP_MALFORMED_CERTIFICATE
+SOURCE_STAMP_POR_DID_NOT_VERIFY
+SOURCE_STAMP_VERIFY_EXCEPTION
+ Should only have one certificate
+Signature did not verify
+SignerConfig Certificate containing private key to sign the new SigningCertificateLineage record does not match the existing most recent record
+MSignerConfigs supplied which are not present in the SigningCertificateLineage
+/Signing algorithm ID mismatch for certificate #
+7Signing certificate has unsupported critical extensions
+Signing certificate not authorized for use in digital signatures: keyUsage extension missing digitalSignature and nonRepudiation
+DSigning certificate referenced in SignerInfo not found in SignedData
+4SigningCertificateLineage already has its first node
+nSigningCertificateLineage attribute containd a proof-of-rotation record with signature(s) that did not verify.
+SigningCertificateLineage.java
+SigningCertificateLineages targeting different platform versions using APK Signature Scheme v3 are not all a part of the same overall lineage.
+SigningCertificateNode
+{Source stamp SigningCertificateLineage attribute contains a proof-of-rotation record with signature(s) that did not verify.
+"SourceStampCertificateLineage.java
+TBSCertificate.java
+TRANSACTION_checkPermission
+TRANSACTION_checkSelfPermission
+$The certificateBuffer cannot be null
+jThe provided input contains the PEM certificate header but does not contain sufficient data for the footer
+YThe provided input contains the PEM certificate header without a valid certificate footer
+?The provided lineage does not contain the signing certificate, 
+^The source stamp certificate digest in the APK, %1$s, does not match the expected digest, %2$s
+USER_SERVICE_ARG_TOKEN
+<Unable to create a SignerConfig for signer from certificate 
+MUnable to read list of signing certificate nodes in SigningCertificateLineage
++Unable to verify signature of certificate #
+ V2_SIG_APK_DIGEST_DID_NOT_VERIFY
+V2_SIG_DID_NOT_VERIFY
+V2_SIG_MALFORMED_CERTIFICATE
+V2_SIG_NO_CERTIFICATES
+DV2_SIG_PUBLIC_KEY_MISMATCH_BETWEEN_CERTIFICATE_AND_SIGNATURES_RECORD
+V2_SIG_VERIFY_EXCEPTION
+ V3SigningCertificateLineage.java
+ V3_SIG_APK_DIGEST_DID_NOT_VERIFY
+V3_SIG_DID_NOT_VERIFY
+V3_SIG_MALFORMED_CERTIFICATE
+V3_SIG_NO_CERTIFICATES
+V3_SIG_POR_DID_NOT_VERIFY
+DV3_SIG_PUBLIC_KEY_MISMATCH_BETWEEN_CERTIFICATE_AND_SIGNATURES_RECORD
+V3_SIG_VERIFY_EXCEPTION
+=V4 signature and V2/V3 signature have mismatched certificates
+&V4 signature has malformed certificate
+GV4 signature has mismatched certificate and signature: <%1$s> vs <%2$s>
+V4 signature has no certificate
+V4_SIG_APK_ROOT_DID_NOT_VERIFY
+V4_SIG_APK_TREE_DID_NOT_VERIFY
+V4_SIG_DID_NOT_VERIFY
+V4_SIG_MALFORMED_CERTIFICATE
+V4_SIG_NO_CERTIFICATE
+DV4_SIG_PUBLIC_KEY_MISMATCH_BETWEEN_CERTIFICATE_AND_SIGNATURES_RECORD
+V4_SIG_VERIFY_EXCEPTION
+X509CertificateUtils.java
+![Ljava/security/cert/Certificate;
+activity_login
+addSignerCertificate
+bg_login_btn
+bg_login_ghost
+bg_login_input
+certificate
+certificateBuffer
+certificateLineage
+certificateSerialNumber
+certificates
+checkByteOrderLittleEndian
+checkChunkValid
+checkEntryNameValid
+checkForDuplicateEntries
+checkForStrippedApkSignatures
+checkInitializedWithoutEngine
+checkLineagesCompatibility
+checkNotClosed
+checkNotDone
+5checkOutputApkNotDebuggableIfDebuggableMustBeRejected
+checkPermission
+checkRemotePermission
+checkSelfPermission
+checkSigningBlockDoneIfEnabled
+checkV1SigningDoneIfEnabled
+checkV4Certificate
+checkV4Signer
+checkValidity
+checking
+contentDigestsToVerify
+encodeCertificates
+encodeSigningCertificateLineage
+encodeSigningCertificateNode
+encodedCertificates
+ensureNative
+findCertificate
+generateCertificate
+generateCertificates
+$generateSourceStampCertificateDigest
+getCertificate
+getCertificateChain
+getCertificates
+getCertificatesInLineage
+getDigestsToVerify
+getIssuerAlternativeNames
+!getNextDEREncodedCertificateBlock
+getSignaturesToVerify
+getSignerCertificates
+getSigningCertificate
+getSigningCertificateLineage
+getSubjectAlternativeNames
+getTBSCertificate
+hasAuth
+hasMoreTokens
+ic_check
+initVerify
+isCertificateInLineage
+isCertificateLatestInLineage
+isChecked
+lambda$getSignaturesToVerify$0
+lambda$verify$0
+login_auto
+login_busy
+login_clip_empty
+login_empty
+login_go
+login_hint
+login_paste
+login_pasted
+login_save
+login_sub
+login_title
+mCertificate
+mCertificateLineage
+mCertificates
+mContentDigestsToVerify
+mSigningCertificate
+mSigningCertificateLineage
+%mSourceStampSigningCertificateLineage
+nativeBound
+nativeClick
+nativeConsumeBack
+nativeCreate
+nativeDeploy
+nativeExit
+nativeNoticeAccept
+nativeNoticeArm
+nativeNoticeLeft
+nativePaint
+nativePermission
+nativeReady
+nativeResume
+nextToken
+onCheckedChanged
+parseAndVerifySignatureBlock
+parseCertificates
+readSigningCertificateLineage
+readStampCertificateLineage
+setAuth
+setChecked
+setContentDigestsToVerify
+setMaxCheckedPlatformVersion
+setMinCheckedPlatformVersion
+setOnCheckedChangeListener
+setSigningCertificate
+setSigningCertificateLineage
+'setSourceStampSigningCertificateLineage
+shizuku:user-service-arg-token
+signedDataCertificates
+signingCertificate
+signingCertificateLineage
+sourceStampCertificate
+sourceStampCertificateDigest
+$sourceStampSigningCertificateLineage
+stampCertificate
+v1 signing enabled but the oldest signer in the SigningCertificateLineage is missing.  Please provide the oldest signer to enable v1 signing
+v2 signing enabled but the oldest signer in the SigningCertificateLineage is missing.  Please provide the oldest signer to enable v2 signing.
+Ov3 signer differs from v1/v2 signer without proper signing certificate lineage.
+verify
+verifyAndGetMinSdkVersion
+verifyIntegrity
+)verifyJarEntriesAgainstManifestAndSigners
+verifyManifestDigest
+%verifyManifestIndividualSectionDigest
+verifyManifestMainSectionDigest
+verifyRootHashAndTree
+verifySigBlockAgainstSigFile
+verifySigFileAgainstManifest
+verifySignerInfoAgainstSigFile
+verifySourceStamp
+verifySourceStampCertificate
+verifySourceStampSignature
+verifyV1SourceStamp
+verifyV2SourceStamp
+writeInterfaceToken
+x509Certificate
+x509Certificate == null
+h~~D8{"backend":"dex","compilation-mode":"release","has-checksums":false,"min-api":24,"version":"8.7.18"}
+
+===== NATIVE MATCHES =====
+.ezkey
+nativeNoticeAccept
+nativeNoticeLeft
+Check
+nativeNoticeArm
+unknown token
+ez.modblaze.key.v1
+%sAuthorization: NTLM %s
+auth=Bearer %s
+missing rsa certificate
+tls12_check_peer_sigalg
+tls_process_server_certificate
+CMS_EncryptedContentInfo
+encryption
+ec_GFp_simple_group_check_discriminant
+cms_RecipientInfo_ktri_decrypt
+documentAuthor
+setct-AuthRevResTBS
+setCext-TokenType
+unauthorized
+CERTIFICATE REQUEST
+PKCS7_ENCRYPT
+unauth_attr
+RSA_padding_check_PKCS1_OAEP
+unable to get local issuer certificate
+Authorization:
+AUTH %s
+could not load PKCS12 client certificate, OpenSSL error %s
+not supported file type '%s' for certificate
+d.authenticatedData
+contentEncryptionAlgorithm
+EVP_PKEY_decrypt
+EVP_PKEY_verify_recover
+certificate already present
+CMS_decrypt
+auth-gost01
+encryption ctrl failure
+AUTHORITY_INFO_ACCESS
+v2i_AUTHORITY_INFO_ACCESS
+cannot add certificate to certificate chain
+SSL: certificate subject name '%s' does not match target host name '%s'
+VerifyCAPath
+x509 certificate routines
+CMS_EncryptedData_decrypt
+CMS_verify
+clientAuth
+id-regCtrl-authenticator
+setct-PANToken
+sha512WithRSAEncryption
+certificateIssuer
+userCertificate
+ocsp_check_ids
+ENCRYPTED
+d.encrypted
+ts_verify_cert
+unable to decrypt CRL's signature
+unknown certificate verification error
+Certificate Sign
+i2v_AUTHORITY_INFO_ACCESS
+private key from PKCS12 file '%s' does not match certificate in same file
+SSL: Certificate issuer check failed (%s)
+ssl_check_serverhello_tlsext
+SSL_CTX_check_private_key
+SSL_use_certificate_ASN1
+tls_construct_client_verify
+VerifyCAFile
+verify_result
+d.encryptedData
+EVP_EncryptFinal_ex
+unsupported key encryption algorithm
+id-smime-ct-authData
+setct-CapTokenTBEX
+cACertificate
+AuthRSA
+AuthECDSA
+RSA_padding_check_none
+RSA_padding_check_PKCS1_type_2
+RSA_verify_PKCS1_PSS_mgf1
+%*sOnly CA Certificates
+no issuer certificate
+VerifyMode
+CMS_OtherCertificateFormat
+bad decrypt
+EC_GROUP_check
+not encrypted data
+cms_RecipientInfo_kekri_decrypt
+dsaEncryption-old
+id-smime-aa-timeStampToken
+setct-AuthRevReqBaggage
+auth-rsa
+AuthGOST01
+certificate chain too long
+could not load ASN1 client certificate, OpenSSL error %s, (no key found, wrong pass phrase, or wrong file format?)
+no certificate assigned
+tls_prepare_client_certificate
+CMS_AuthenticatedData
+ECDSA_do_verify
+signer certificate not found
+cms_RecipientInfo_ktri_encrypt
+setct-CapTokenData
+ICC or token signature
+auth-gost12
+AuthSRP
+TS_VERIFY_CTX_new
+%*sOnly User Certificates
+SSL: couldn't get peer certificate!
+certificate verify failed
+no certificates returned
+SSL_CTX_use_certificate_ASN1
+SSL_use_certificate
+verifyCAfile
+decrypt error
+type not encrypted data
+CMS_RecipientInfo_decrypt
+authorityInfoAccess
+setct-AuthResTBE
+setct-AuthTokenTBE
+setAttr-GenCryptgrm
+sha384WithRSAEncryption
+auth-psk
+RSA_null_public_encrypt
+TS_RESP_verify_signature
+TS_VERIFY
+check_policy
+%sAuthorization: Basic %s
+AUTHENTICATE
+crypto engine not set, can't load certificate
+sslv3 alert certificate revoked
+wrong certificate type
+dtls1_check_timeout_num
+dtls_construct_hello_verify_request
+certificates
+cms_Receipt_verify
+authorityKeyIdentifier
+dsaEncryption
+setct-AuthRevReqTBE
+CT Precertificate Poison
+RSA_null_public_decrypt
+unspecified certificate verification error
+invalid CA certificate
+AUTHENTICATE %s %s
+ssl engine does not support loading certificates
+tlsv1 alert decryption failed
+check_suiteb_cipher_list
+SSL_CTX_use_certificate
+NO_VCHECK
+sdsiCertificate
+setct-AuthRevReqTBS
+OCSP_check_validity
+not encrypted
+rsa_item_verify
+X509_REQ_check_private_key
+Issuer certificate lookup error
+assertion failed: ctx == NULL || ctx->verify_cb != NULL
+MAIL FROM:%s AUTH=%s SIZE=%s
+SSL: unable to obtain common name from peer certificate
+dane tlsa bad certificate
+signature for non signing certificate
+unknown certificate type
+ossl_ecdsa_verify_sig
+CMS_SignerInfo_verify
+OCSP_request_verify
+PKCS7_add_certificate
+rsa_ossl_public_decrypt
+SSL certificate problem: %s
+Peer haven't sent GOST certificate, required for selected ciphersuite
+ssl_check_srvr_ecc_cert_and_alg
+tls_process_cert_verify
+tls_process_client_certificate
+unauthAttrs
+certificate extensions
+authorityRevocationList
+auth-srp
+PKCS7_verify
+RSA_verify_ASN1_OCTET_STRING
+cannot load certificate
+format error in certificate's notBefore field
+auth-conf
+decryption failed
+tlsv1 bad certificate hash value
+DSA_do_verify
+invalid encrypted key length
+noCheck
+setct-AuthResTBS
+auth-dss
+PKCS7_ATTR_VERIFY
+RSA_padding_check_SSLv23
+invalid or inconsistent certificate extension
+Proxy-authorization:
+WWW-Authenticate:
+AUTH %s %s
+encryptedContent
+EVP_PKEY_verify_recover_init
+CMS_decrypt_set1_key
+Microsoft Encrypted File System
+setct-AuthResTBSX
+setct-CapTokenTBE
+%*sCertificate ID:
+encrypt error
+no recipient matches certificate
+salt length check failed
+unable to decrypt certificate's signature
+unable to verify the first certificate
+CERTIFICATEPOLICIES
+%*sOnly Attribute Certificates
+/usr/bin/ntlm_auth
+Certificate Status
+SSL certificate verification failed
+unable to set client certificate
+SCT_CTX_verify
+md5WithRSAEncryption
+X509v3 Certificate Policies
+setext-genCrypt
+CT Precertificate SCTs
+auth-ecdsa
+error setting encrypted data type
+PKCS12_unpack_authsafes
+PKCS12_verify_mac
+RSA_null_private_decrypt
+Verifying - %s
+self signed certificate
+unsupported parameter to CURLOPT_FTPSSLAUTH: %d
+AUTHENTICATE %s
+Unsupported SASL authentication mechanism
+Certificate
+bad rsa encrypt
+d.extendedCertificate
+EC_GROUP_check_discriminant
+CMS_RecipientInfo_encrypt
+setAttr-Token-B0Prime
+AuthDSS
+AuthNULL
+ts_check_signing_certs
+Certificate:
+authority and issuer serial number mismatch
+auth-int
+auth=Bearer %s
+ssl_verify_cert_chain
+asn1_check_tlen
+Netscape Certificate Extension
+merchant initiated auth
+RSA_check_key
+rsa_ossl_public_encrypt
+ess signing certificate error
+UI_dup_verify_string
+decryption failed or bad record mac
+tls_construct_client_certificate
+CMS_EncryptedData
+d.certificate
+EVP_PKEY_encrypt_old
+ecdh_cms_decrypt
+setct-AuthReqTBS
+setct-AuthRevResTBEB
+sha256WithRSAEncryption
+ocsp_check_delegated
+rsa_ossl_private_decrypt
+RSA_verify
+no time stamp token
+crl verify failure
+authority and subject key identifier mismatch
+EE certificate key too weak
+%sAuthorization: Digest %s
+CMS_RecipientEncryptedKey
+Netscape Certificate Sequence
+setCext-TokenIdentifier
+CT Precertificate Signer
+pkInitClientAuth
+X509 CERTIFICATE
+RSA_padding_check_X931
+certificate revoked
+Invalid certificate verification context
+Certificate Hold
+Private key does not match the certificate public key
+SSL certificate revocation reason: %s (%d)
+authAttrs
+EVP_PKEY_decrypt_init
+EVP_PKEY_encrypt_init
+ECDSA_verify
+CMS_digest_verify
+certificatePolicies
+X509v3 Certificate Issuer
+AuthPSK
+rsa_cms_decrypt
+token not present
+int_ts_RESP_verify_token
+self signed certificate in certificate chain
+invalid non-CA certificate (has CA markings)
+SSL for verify callback
+digest check failed
+EVP_PKEY_verify_init
+CMS_decrypt_set1_pkey
+CMS_EncryptedData_encrypt
+pkcs7-encryptedData
+X509v3 Authority Key Identifier
+TLS Web Client Authentication
+id-smime-aa-smimeEncryptCerts
+setct-AuthRevResTBE
+encrypted track 2
+crossCertificatePair
+PKINIT Client Auth
+rsa_ossl_private_encrypt
+ts_check_policy
+Authentication failed: %d
+SSL certificate verify result: %s (%ld)
+no verify cookie callback
+SSL_use_certificate_file
+dh_cms_decrypt
+EVP_PKEY_verify
+ASN1_item_verify
+EC_KEY_check_key
+cms_signerinfo_verify_cert
+id-smime-aa-signingCertificate
+id-aca-authenticationInfo
+setct-AuthRevResBaggage
+rsaOAEPEncryptionSET
+ENCRYPTED PRIVATE KEY
+TRUSTED CERTIFICATE
+PKCS12_item_decrypt_d2i
+token present
+check_name_constraints
+AUTHORITY_KEYID
+smimeencrypt
+peer did not return a certificate
+content verify error
+CMS_decrypt_set1_password
+shaWithRSAEncryption
+AuthGOST12
+OCSP_basic_verify
+crypto/asn1/a_verify.c
+check_bitlen_rsa
+PKCS12_item_i2d_encrypt
+encryption not supported for this key type
+unable to find certificate
+pkcs7_decrypt_rinfo
+RSA_check_key_ex
+RSA_padding_check_PKCS1_type_1
+ts_check_nonces
+X509_check_private_key
+certificate not trusted
+Certificate Transparency required, but no valid SCTs found
+%*sSigned Certificate Timestamp:
+could not parse PKCS12 file, check password, OpenSSL error %s
+SSL: no alternative certificate subject name matches target host name '%s'
+sslv3 alert bad certificate
+Specifies to continue even if version checking fails (boolean)
+cms_RecipientInfo_kekri_encrypt
+extendedCertificateAttributes
+setct-AuthResBaggage
+setct-AuthRevResData
+RSA_null_private_encrypt
+X509_verify_cert
+invalid or inconsistent certificate policy extension
+MAIL FROM:%s AUTH=%s
+%sAuthorization: %s
+keyEncryptionAlgorithm
+recipientEncryptedKeys
+ec_key_simple_check_key
+cms_RecipientInfo_kari_encrypt
+serverAuth
+id-smime-ct-authEnvelopedData
+ocsp_check_issuer
+mac verify failure
+PKCS7_dataVerify
+int_rsa_verify
+pkey_rsa_verifyrecover
+RSA_padding_check_PKCS1_OAEP_mgf1
+ts_check_imprints
+certificate is not yet valid
+AUTH=
+Authentication cancelled
+Could not access ntlm_auth: %s errno %d: %s
+auth=Bearer %s
+dtls_process_hello_verify
+tls1_check_duplicate_extensions
+tls_construct_certificate_request
+v_check
+certificate has no keyid
+setAttr-TokenType
+check_padding_md
+v2i_AUTHORITY_KEYID
+AUTH 
+CERT verify
+ssl engine didn't initialized the certificate properly.
+crypto/evp/p_verify.c
+EVP_PKEY_encrypt
+EVP_VerifyFinal
+ec_GF2m_simple_group_check_discriminant
+id-cmc-encryptedPOP
+setct-CapTokenSeq
+CERTIFICATE
+authsafes
+PKCS7_decrypt
+invalid signer certificate purpose
+ts_check_status_info
+cant check dh key
+SOCKS5 GSSAPI per-message authentication is not supported.
+No authentication method was acceptable. (It is quite likely that the SOCKS5 server wanted a username/password, since none was supplied to the server on this connection.)
+auth
+missing rsa encrypting cert
+no certificate set

@@ -1,0 +1,348 @@
+Binary APK
+Package name=com.lrj.kpmr id=7f
+  type attr id=01 entryCount=4
+    resource 0x7f010000 attr/ledColor
+      () (attr) type=color
+    resource 0x7f010001 attr/ledCount
+      () (attr) type=integer
+    resource 0x7f010002 attr/ledRadius
+      () (attr) type=dimension
+    resource 0x7f010003 attr/ledStroke
+      () (attr) type=dimension
+  type color id=02 entryCount=12
+    resource 0x7f020000 color/ez_amber
+      () #ffffb86b
+    resource 0x7f020001 color/ez_badge
+      () #ffff3b5c
+    resource 0x7f020002 color/ez_bg
+      () #ff05080d
+    resource 0x7f020003 color/ez_card
+      () #e6101614
+    resource 0x7f020004 color/ez_dim
+      () #cc05070a
+    resource 0x7f020005 color/ez_gold
+      () #ffffd24a
+    resource 0x7f020006 color/ez_mint
+      () #ff37eaef
+    resource 0x7f020007 color/ez_mint_dim
+      () #8037eaef
+    resource 0x7f020008 color/ez_muted
+      () #ff8994a3
+    resource 0x7f020009 color/ez_panel
+      () #f2101618
+    resource 0x7f02000a color/ez_text
+      () #fff4f7fb
+    resource 0x7f02000b color/ic_launcher_bg
+      () #ff05080d
+  type drawable id=03 entryCount=35
+    resource 0x7f030000 drawable/$ic_launcher_fg__0
+      () (file) res/Ox.xml type=XML
+    resource 0x7f030001 drawable/art_aov
+      (xxhdpi) (file) res/v5.jpg
+    resource 0x7f030002 drawable/art_cfl
+      (xxhdpi) (file) res/VS.jpg
+    resource 0x7f030003 drawable/bg_badge
+      () (file) res/OL.xml type=XML
+    resource 0x7f030004 drawable/bg_card_aov
+      () (file) res/v-.xml type=XML
+    resource 0x7f030005 drawable/bg_card_cfl
+      () (file) res/M_.xml type=XML
+    resource 0x7f030006 drawable/bg_card_lmht
+      () (file) res/7n.xml type=XML
+    resource 0x7f030007 drawable/bg_chevron_aov
+      () (file) res/Cn.xml type=XML
+    resource 0x7f030008 drawable/bg_chevron_cfl
+      () (file) res/gK.xml type=XML
+    resource 0x7f030009 drawable/bg_chevron_lmht
+      () (file) res/3a.xml type=XML
+    resource 0x7f03000a drawable/bg_hero
+      (nodpi) (file) res/4u.jpg
+    resource 0x7f03000b drawable/bg_icon_btn
+      () (file) res/WS.xml type=XML
+    resource 0x7f03000c drawable/bg_icon_round
+      () (file) res/nY.xml type=XML
+    resource 0x7f03000d drawable/bg_login_btn
+      () (file) res/lx.xml type=XML
+    resource 0x7f03000e drawable/bg_login_ghost
+      () (file) res/yY.xml type=XML
+    resource 0x7f03000f drawable/bg_login_input
+      () (file) res/n8.xml type=XML
+    resource 0x7f030010 drawable/bg_logo
+      () (file) res/0o.xml type=XML
+    resource 0x7f030011 drawable/bg_panel
+      () (file) res/E3.xml type=XML
+    resource 0x7f030012 drawable/bg_permit
+      () (file) res/nj.xml type=XML
+    resource 0x7f030013 drawable/bg_stroke_aov
+      () (file) res/Cw.xml type=XML
+    resource 0x7f030014 drawable/bg_stroke_cfl
+      () (file) res/GZ.xml type=XML
+    resource 0x7f030015 drawable/fade_aov
+      () (file) res/wL.xml type=XML
+    resource 0x7f030016 drawable/fade_cfl
+      () (file) res/zh.xml type=XML
+    resource 0x7f030017 drawable/fade_lmht
+      () (file) res/7Y.xml type=XML
+    resource 0x7f030018 drawable/ic_bell
+      () (file) res/IR.xml type=XML
+    resource 0x7f030019 drawable/ic_check
+      () (file) res/j7.xml type=XML
+    resource 0x7f03001a drawable/ic_close
+      () (file) res/3T.xml type=XML
+    resource 0x7f03001b drawable/ic_crown
+      () (file) res/5N.xml type=XML
+    resource 0x7f03001c drawable/ic_gear
+      () (file) res/jO.xml type=XML
+    resource 0x7f03001d drawable/ic_launcher_art
+      (nodpi) (file) res/Jx.png type=PNG
+    resource 0x7f03001e drawable/ic_launcher_bg
+      () (file) res/S8.xml type=XML
+    resource 0x7f03001f drawable/ic_launcher_fg
+      () (file) res/Ki.xml type=XML
+    resource 0x7f030020 drawable/ic_pad
+      () (file) res/MC.xml type=XML
+    resource 0x7f030021 drawable/img_aov
+      (xxhdpi) (file) res/uY.jpg
+    resource 0x7f030022 drawable/img_cfl
+      (xxhdpi) (file) res/AY.png type=PNG
+  type id id=04 entryCount=46
+    resource 0x7f040000 id/auto
+      () (id)
+    resource 0x7f040001 id/bell_badge
+      () (id)
+    resource 0x7f040002 id/btn_bell
+      () (id)
+    resource 0x7f040003 id/btn_close_notify
+      () (id)
+    resource 0x7f040004 id/btn_close_settings
+      () (id)
+    resource 0x7f040005 id/btn_close_update
+      () (id)
+    resource 0x7f040006 id/btn_download_update
+      () (id)
+    resource 0x7f040007 id/btn_gear
+      () (id)
+    resource 0x7f040008 id/btn_permit
+      () (id)
+    resource 0x7f040009 id/btn_send_feedback
+      () (id)
+    resource 0x7f04000a id/busy
+      () (id)
+    resource 0x7f04000b id/card_aov
+      () (id)
+    resource 0x7f04000c id/card_cfl
+      () (id)
+    resource 0x7f04000d id/card_lmht
+      () (id)
+    resource 0x7f04000e id/feedback_input
+      () (id)
+    resource 0x7f04000f id/go
+      () (id)
+    resource 0x7f040010 id/key
+      () (id)
+    resource 0x7f040011 id/logo
+      () (id)
+    resource 0x7f040012 id/notice_body
+      () (id)
+    resource 0x7f040013 id/notice_go
+      () (id)
+    resource 0x7f040014 id/notice_meta
+      () (id)
+    resource 0x7f040015 id/notice_title
+      () (id)
+    resource 0x7f040016 id/notify_empty
+      () (id)
+    resource 0x7f040017 id/notify_list
+      () (id)
+    resource 0x7f040018 id/panel_notice
+      () (id)
+    resource 0x7f040019 id/panel_notify
+      () (id)
+    resource 0x7f04001a id/panel_settings
+      () (id)
+    resource 0x7f04001b id/panel_update
+      () (id)
+    resource 0x7f04001c id/paste
+      () (id)
+    resource 0x7f04001d id/row_auto
+      () (id)
+    resource 0x7f04001e id/row_notify
+      () (id)
+    resource 0x7f04001f id/row_secure
+      () (id)
+    resource 0x7f040020 id/row_vibrate
+      () (id)
+    resource 0x7f040021 id/save
+      () (id)
+    resource 0x7f040022 id/spin
+      () (id)
+    resource 0x7f040023 id/status
+      () (id)
+    resource 0x7f040024 id/sw_auto
+      () (id)
+    resource 0x7f040025 id/sw_notify
+      () (id)
+    resource 0x7f040026 id/sw_secure
+      () (id)
+    resource 0x7f040027 id/sw_vibrate
+      () (id)
+    resource 0x7f040028 id/title_aov
+      () (id)
+    resource 0x7f040029 id/title_cfl
+      () (id)
+    resource 0x7f04002a id/title_lmht
+      () (id)
+    resource 0x7f04002b id/update_body
+      () (id)
+    resource 0x7f04002c id/update_status
+      () (id)
+    resource 0x7f04002d id/update_title
+      () (id)
+  type layout id=05 entryCount=3
+    resource 0x7f050000 layout/activity_login
+      () (file) res/1b.xml type=XML
+    resource 0x7f050001 layout/activity_main
+      () (file) res/v9.xml type=XML
+    resource 0x7f050002 layout/item_notice
+      () (file) res/TC.xml type=XML
+  type mipmap id=06 entryCount=2
+    resource 0x7f060000 mipmap/ic_launcher
+      (mdpi) (file) res/9w.png type=PNG
+      (hdpi) (file) res/yn.png type=PNG
+      (xhdpi) (file) res/FS.png type=PNG
+      (xxhdpi) (file) res/RJ.png type=PNG
+      (xxxhdpi) (file) res/o-.png type=PNG
+      (anydpi-v26) (file) res/BW.xml type=XML
+    resource 0x7f060001 mipmap/ic_launcher_round
+      (mdpi) (file) res/zR.png type=PNG
+      (hdpi) (file) res/8c.png type=PNG
+      (xhdpi) (file) res/wb.png type=PNG
+      (xxhdpi) (file) res/fO.png type=PNG
+      (xxxhdpi) (file) res/Gc.png type=PNG
+      (anydpi-v26) (file) res/0K.xml type=XML
+  type raw id=07 entryCount=1
+    resource 0x7f070000 raw/clone
+      () (file) res/hZ.p12
+  type string id=08 entryCount=52
+    resource 0x7f080000 string/about
+      () "EZ 2.0"
+    resource 0x7f080001 string/app_name
+      () "EZ"
+    resource 0x7f080002 string/app_tag
+      () "Trạm tiêm"
+    resource 0x7f080003 string/ask_perm
+      () "Xin quyền"
+    resource 0x7f080004 string/channel_name
+      () "EZ"
+    resource 0x7f080005 string/checking
+      () "Đang kiểm tra…"
+    resource 0x7f080006 string/close
+      () "Đóng"
+    resource 0x7f080007 string/feedback_dup
+      () "Nội dung trùng, đổi rồi gửi lại"
+    resource 0x7f080008 string/feedback_empty
+      () "Nhập nội dung trước"
+    resource 0x7f080009 string/feedback_fail
+      () "Gửi thất bại. Thử lại."
+    resource 0x7f08000a string/feedback_hint
+      () "Nhập phản hồi / lỗi…"
+    resource 0x7f08000b string/feedback_limit
+      () "Gửi quá nhiều, thử lại sau"
+    resource 0x7f08000c string/feedback_max
+      () "Tối đa 500 ký tự"
+    resource 0x7f08000d string/feedback_ok
+      () "Đã gửi phản hồi"
+    resource 0x7f08000e string/feedback_send
+      () "Gửi"
+    resource 0x7f08000f string/game_aov
+      () "Liên Quân"
+    resource 0x7f080010 string/game_cfl
+      () "CrossFire"
+    resource 0x7f080011 string/game_lmht
+      () "Tốc Chiến"
+    resource 0x7f080012 string/login_auto
+      () "Tự đăng nhập"
+    resource 0x7f080013 string/login_busy
+      () "Đang kiểm tra key…"
+    resource 0x7f080014 string/login_clip_empty
+      () "Clipboard trống"
+    resource 0x7f080015 string/login_empty
+      () "Key trống"
+    resource 0x7f080016 string/login_go
+      () "Đăng nhập"
+    resource 0x7f080017 string/login_hint
+      () "Nhập key…"
+    resource 0x7f080018 string/login_paste
+      () "Dán key"
+    resource 0x7f080019 string/login_pasted
+      () "Đã dán key"
+    resource 0x7f08001a string/login_save
+      () "Lưu key"
+    resource 0x7f08001b string/login_sub
+      () "Nhập key để mở trạm tiêm EZ"
+    resource 0x7f08001c string/login_title
+      () "Đăng nhập key"
+    resource 0x7f08001d string/notice_body
+      () "Đây là công cụ hỗ trợ chơi game.
+
+      Khi sử dụng, hãy chơi an toàn nhất có thể. Cơ chế ATC / AI của game hay ban bừa — nhiều trường hợp ảo vẫn có thể bị khóa tài khoản.
+
+      Hãy là người chơi thông minh.
+      Xin cảm ơn."
+    resource 0x7f08001e string/notice_go
+      () "Tiếp tục"
+    resource 0x7f08001f string/notice_title
+      () "Lưu ý cần đọc"
+    resource 0x7f080020 string/notice_wait
+      () "Tiếp tục (%ds)"
+    resource 0x7f080021 string/notify_empty
+      () "Chưa có thông báo"
+    resource 0x7f080022 string/notify_title
+      () "Thông báo"
+    resource 0x7f080023 string/set_auto
+      () "Tự mở game"
+    resource 0x7f080024 string/set_auto_sub
+      () "Mở game ngay sau khi tiêm xong"
+    resource 0x7f080025 string/set_notify
+      () "Thông báo hệ thống"
+    resource 0x7f080026 string/set_notify_sub
+      () "Hiện kết quả tiêm trên thanh thông báo"
+    resource 0x7f080027 string/set_secure
+      () "Ẩn khi chụp màn hình"
+    resource 0x7f080028 string/set_secure_sub
+      () "Che nội dung EZ khỏi screenshot và quay màn"
+    resource 0x7f080029 string/set_vibrate
+      () "Rung khi tiêm xong"
+    resource 0x7f08002a string/set_vibrate_sub
+      () "Rung máy khi tiêm thành công hoặc lỗi"
+    resource 0x7f08002b string/settings_title
+      () "Cài đặt"
+    resource 0x7f08002c string/tap_inject
+      () "Chạm để tiêm"
+    resource 0x7f08002d string/update_body
+      () "Có bản APK mới. Tải xuống để cập nhật."
+    resource 0x7f08002e string/update_download
+      () "Tải xuống"
+    resource 0x7f08002f string/update_downloading
+      () "Đang tải…"
+    resource 0x7f080030 string/update_fail
+      () "Tải thất bại. Thử lại."
+    resource 0x7f080031 string/update_install
+      () "Mở trình cài…"
+    resource 0x7f080032 string/update_need_unknown
+      () "Bật quyền cài app ngoài CH Play rồi tải lại."
+    resource 0x7f080033 string/update_title
+      () "Cập nhật"
+  type style id=09 entryCount=1
+    resource 0x7f090000 style/AppTheme
+      () (style) size=10 parent=0x01030129
+        0x01010031=@color/ez_bg
+        0x01010036=@color/ez_text
+        0x01010038=@color/ez_muted
+        0x01010054=@color/ez_bg
+        0x01010435=@color/ez_mint
+        0x01010451=@0x0106000d
+        0x01010452=@color/ez_bg
+        0x010104e0=false
+        0x0101056c=false
+        0x0101069a=true

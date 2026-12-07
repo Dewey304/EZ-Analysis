@@ -1,0 +1,1205 @@
+========== FILE CHECK ==========
+-rw-------. 1 test test 33 Dec  7 22:22 /storage/internal_new/EZ_ACTIVITY_RECONSTRUCT.txt
+
+========== LOGIN ACTIVITY ==========
+.class public Lcom/lrj/kpmr/LoginActivity;
+.super Landroid/app/Activity;
+.source "LoginActivity.java"
+
+
+# static fields
+.field public static EXPTIME:Ljava/lang/String; = null
+
+.field public static ISLOGIN:Z = false
+
+.field public static KEY:Ljava/lang/String; = null
+
+.field public static MENU_AOV:Ljava/lang/String; = null
+
+.field public static MENU_CFL:Ljava/lang/String; = null
+
+.field private static final PREFS:Ljava/lang/String; = "ez_key"
+
+.field private static final PREF_AUTO:Ljava/lang/String; = "AUTO_LOGIN"
+
+.field private static final PREF_KEY:Ljava/lang/String; = "KEY"
+
+.field private static final PREF_SAVE:Ljava/lang/String; = "SAVE_KEY"
+
+.field public static TITLE:Ljava/lang/String;
+
+.field private static g:Lcom/lrj/kpmr/LoginActivity;
+
+
+# instance fields
+.field private autoBox:Landroid/widget/CheckBox;
+
+.field private busy:Landroid/view/View;
+
+.field private keyBox:Landroid/widget/EditText;
+
+.field private volatile logging:Z
+
+.field private notice:Landroid/view/View;
+
+.field private noticeGo:Landroid/widget/TextView;
+
+.field private final noticeH:Landroid/os/Handler;
+
+.field private noticeOk:Z
+
+.field private final noticeTick:Ljava/lang/Runnable;
+
+.field private pendingAuto:Z
+
+.field private saveBox:Landroid/widget/CheckBox;
+
+.field private status:Landroid/widget/TextView;
+
+
+# direct methods
+.method public static synthetic $r8$lambda$0uRa0b4QPi5Mq8lGKEgzyGDdzf4(Lcom/lrj/kpmr/LoginActivity;Landroid/content/SharedPreferences;Landroid/widget/CompoundButton;Z)V
+    .registers 4
+
+    invoke-direct {p0, p1, p2, p3}, Lcom/lrj/kpmr/LoginActivity;->lambda$onCreate$0(Landroid/content/SharedPreferences;Landroid/widget/CompoundButton;Z)V
+
+    return-void
+.end method
+
+.method public static synthetic $r8$lambda$0w5Yzk2PuGk4xMSFTyvqTvSuRWk(Lcom/lrj/kpmr/LoginActivity;Z)V
+    .registers 2
+
+    invoke-direct {p0, p1}, Lcom/lrj/kpmr/LoginActivity;->lambda$setBusy$6(Z)V
+
+    return-void
+.end method
+
+.method public static synthetic $r8$lambda$2p2V1Jk5QC58VLuiDaKdj2TjVAo(Lcom/lrj/kpmr/LoginActivity;Landroid/content/SharedPreferences;Landroid/widget/CompoundButton;Z)V
+    .registers 4
+
+    invoke-direct {p0, p1, p2, p3}, Lcom/lrj/kpmr/LoginActivity;->lambda$onCreate$1(Landroid/content/SharedPreferences;Landroid/widget/CompoundButton;Z)V
+
+    return-void
+.end method
+
+.method public static synthetic $r8$lambda$Dv_SP8jRwiUwzhWxhBYn7Z-EHAE(Lcom/lrj/kpmr/LoginActivity;Landroid/view/View;)V
+    .registers 2
+
+    invoke-direct {p0, p1}, Lcom/lrj/kpmr/LoginActivity;->lambda$onCreate$3(Landroid/view/View;)V
+
+    return-void
+.end method
+
+.method public static synthetic $r8$lambda$K9jwUet4uqdaonJzDCJBBc47PUo(Lcom/lrj/kpmr/LoginActivity;Landroid/view/View;)V
+    .registers 2
+
+    invoke-direct {p0, p1}, Lcom/lrj/kpmr/LoginActivity;->lambda$onCreate$4(Landroid/view/View;)V
+
+    return-void
+.end method
+
+.method public static synthetic $r8$lambda$TVkuE-H8NmygP6__0iLc7ythiEw(Lcom/lrj/kpmr/LoginActivity;Landroid/view/View;)V
+    .registers 2
+
+    invoke-direct {p0, p1}, Lcom/lrj/kpmr/LoginActivity;->lambda$onCreate$2(Landroid/view/View;)V
+
+    return-void
+.end method
+
+.method public static synthetic $r8$lambda$cYZfmygDp3-COBu_BlOGQr5UtbI(Lcom/lrj/kpmr/LoginActivity;Landroid/content/Context;Ljava/lang/String;)V
+    .registers 3
+
+    invoke-direct {p0, p1, p2}, Lcom/lrj/kpmr/LoginActivity;->lambda$submit$5(Landroid/content/Context;Ljava/lang/String;)V
+
+    return-void
+.end method
+
+.method static bridge synthetic -$$Nest$fgetnoticeH(Lcom/lrj/kpmr/LoginActivity;)Landroid/os/Handler;
+    .registers 1
+
+    iget-object p0, p0, Lcom/lrj/kpmr/LoginActivity;->noticeH:Landroid/os/Handler;
+
+    return-object p0
+.end method
+
+.method static bridge synthetic -$$Nest$fgetnoticeOk(Lcom/lrj/kpmr/LoginActivity;)Z
+    .registers 1
+
+    iget-boolean p0, p0, Lcom/lrj/kpmr/LoginActivity;->noticeOk:Z
+
+    return p0
+.end method
+
+.method static bridge synthetic -$$Nest$mnativeNoticeLeft(Lcom/lrj/kpmr/LoginActivity;)I
+    .registers 1
+
+    invoke-direct {p0}, Lcom/lrj/kpmr/LoginActivity;->nativeNoticeLeft()I
+
+    move-result p0
+
+    return p0
+.end method
+
+.method static bridge synthetic -$$Nest$mpaintNoticeBtn(Lcom/lrj/kpmr/LoginActivity;)V
+    .registers 1
+
+    invoke-direct {p0}, Lcom/lrj/kpmr/LoginActivity;->paintNoticeBtn()V
+
+    return-void
+.end method
+
+.method static constructor <clinit>()V
+    .registers 1
+
+    .line 21
+    const-string v0, "dfhotfix"
+
+    invoke-static {v0}, Ljava/lang/System;->loadLibrary(Ljava/lang/String;)V
+
+    .line 24
+    const-string v0, ""
+
+    sput-object v0, Lcom/lrj/kpmr/LoginActivity;->KEY:Ljava/lang/String;
+
+    .line 25
+    sput-object v0, Lcom/lrj/kpmr/LoginActivity;->EXPTIME:Ljava/lang/String;
+
+    .line 26
+    sput-object v0, Lcom/lrj/kpmr/LoginActivity;->TITLE:Ljava/lang/String;
+
+    .line 27
+    sput-object v0, Lcom/lrj/kpmr/LoginActivity;->MENU_AOV:Ljava/lang/String;
+
+    .line 28
+    sput-object v0, Lcom/lrj/kpmr/LoginActivity;->MENU_CFL:Ljava/lang/String;
+
+    const/4 v0, 0x0
+
+    .line 29
+    sput-boolean v0, Lcom/lrj/kpmr/LoginActivity;->ISLOGIN:Z
+
+    return-void
+.end method
+
+.method public constructor <init>()V
+    .registers 3
+
+    .line 19
+    invoke-direct {p0}, Landroid/app/Activity;-><init>()V
+
+    .line 45
+    new-instance v0, Landroid/os/Handler;
+
+    invoke-static {}, Landroid/os/Looper;->getMainLooper()Landroid/os/Looper;
+
+    move-result-object v1
+
+    invoke-direct {v0, v1}, Landroid/os/Handler;-><init>(Landroid/os/Looper;)V
+
+    iput-object v0, p0, Lcom/lrj/kpmr/LoginActivity;->noticeH:Landroid/os/Handler;
+
+    .line 112
+    new-instance v0, Lcom/lrj/kpmr/LoginActivity$1;
+
+    invoke-direct {v0, p0}, Lcom/lrj/kpmr/LoginActivity$1;-><init>(Lcom/lrj/kpmr/LoginActivity;)V
+
+    iput-object v0, p0, Lcom/lrj/kpmr/LoginActivity;->noticeTick:Ljava/lang/Runnable;
+
+    return-void
+.end method
+
+.method public static native Check(Landroid/content/Context;Ljava/lang/String;)V
+.end method
+
+.method public static ShowDialog(Ljava/lang/String;I)V
+    .registers 4
+
+    .line 232
+    sget-object v0, Lcom/lrj/kpmr/LoginActivity;->g:Lcom/lrj/kpmr/LoginActivity;
+
+    if-nez v0, :cond_5
+
+    return-void
+
+    .line 236
+    :cond_5
+    new-instance v1, Lcom/lrj/kpmr/LoginActivity$$ExternalSyntheticLambda6;
+
+    invoke-direct {v1, v0, p0, p1}, Lcom/lrj/kpmr/LoginActivity$$ExternalSyntheticLambda6;-><init>(Lcom/lrj/kpmr/LoginActivity;Ljava/lang/String;I)V
+
+    invoke-virtual {v0, v1}, Lcom/lrj/kpmr/LoginActivity;->runOnUiThread(Ljava/lang/Runnable;)V
+
+    return-void
+.end method
+
+.method public static ShowMenu()V
+    .registers 2
+
+    .line 221
+    sget-object v0, Lcom/lrj/kpmr/LoginActivity;->g:Lcom/lrj/kpmr/LoginActivity;
+
+    if-nez v0, :cond_5
+
+    return-void
+
+    .line 225
+    :cond_5
+    new-instance v1, Lcom/lrj/kpmr/LoginActivity$$ExternalSyntheticLambda5;
+
+    invoke-direct {v1, v0}, Lcom/lrj/kpmr/LoginActivity$$ExternalSyntheticLambda5;-><init>(Lcom/lrj/kpmr/LoginActivity;)V
+
+    invoke-virtual {v0, v1}, Lcom/lrj/kpmr/LoginActivity;->runOnUiThread(Ljava/lang/Runnable;)V
+
+    return-void
+.end method
+
+.method private acceptNotice()V
+    .registers 3
+
+    .line 135
+    iget-boolean v0, p0, Lcom/lrj/kpmr/LoginActivity;->noticeOk:Z
+
+    if-eqz v0, :cond_5
+
+    return-void
+
+    .line 138
+    :cond_5
+    invoke-direct {p0}, Lcom/lrj/kpmr/LoginActivity;->nativeNoticeAccept()Z
+
+    move-result v0
+
+    const/4 v1, 0x1
+
+    if-nez v0, :cond_29
+
+    .line 139
+    invoke-direct {p0}, Lcom/lrj/kpmr/LoginActivity;->paintNoticeBtn()V
+
+    .line 140
+    invoke-direct {p0}, Lcom/lrj/kpmr/LoginActivity;->nativeNoticeLeft()I
+
+    move-result v0
+
+    invoke-static {v1, v0}, Ljava/lang/Math;->max(II)I
+
+    move-result v0
+
+    .line 141
+    sget v1, Lcom/lrj/kpmr/R$string;->notice_wait:I
+
+    invoke-static {v0}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    move-result-object v0
+
+    filled-new-array {v0}, [Ljava/lang/Object;
+
+    move-result-object v0
+
+    invoke-virtual {p0, v1, v0}, Lcom/lrj/kpmr/LoginActivity;->getString(I[Ljava/lang/Object;)Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-direct {p0, v0}, Lcom/lrj/kpmr/LoginActivity;->toast(Ljava/lang/String;)V
+
+    return-void
+
+    .line 144
+    :cond_29
+    iput-boolean v1, p0, Lcom/lrj/kpmr/LoginActivity;->noticeOk:Z
+
+    .line 145
+    iget-object v0, p0, Lcom/lrj/kpmr/LoginActivity;->noticeH:Landroid/os/Handler;
+
+    iget-object v1, p0, Lcom/lrj/kpmr/LoginActivity;->noticeTick:Ljava/lang/Runnable;
+
+    invoke-virtual {v0, v1}, Landroid/os/Handler;->removeCallbacks(Ljava/lang/Runnable;)V
+
+    .line 146
+    iget-object v0, p0, Lcom/lrj/kpmr/LoginActivity;->notice:Landroid/view/View;
+
+    const/16 v1, 0x8
+
+    invoke-virtual {v0, v1}, Landroid/view/View;->setVisibility(I)V
+
+    .line 147
+    iget-boolean v0, p0, Lcom/lrj/kpmr/LoginActivity;->pendingAuto:Z
+
+    if-eqz v0, :cond_43
+
+    const/4 v0, 0x0
+
+    .line 148
+    iput-boolean v0, p0, Lcom/lrj/kpmr/LoginActivity;->pendingAuto:Z
+
+    .line 149
+    invoke-direct {p0}, Lcom/lrj/kpmr/LoginActivity;->submit()V
+
+    :cond_43
+    return-void
+.end method
+
+.method static synthetic lambda$ShowDialog$8(Lcom/lrj/kpmr/LoginActivity;Ljava/lang/String;I)V
+    .registers 8
+
+    const/4 v0, 0x0
+
+    .line 237
+    invoke-direct {p0, v0}, Lcom/lrj/kpmr/LoginActivity;->setBusy(Z)V
+
+    .line 238
+    iget-object v0, p0, Lcom/lrj/kpmr/LoginActivity;->status:Landroid/widget/TextView;
+
+    const-string v1, ""
+
+    if-nez p1, :cond_c
+
+    move-object v2, v1
+
+    goto :goto_d
+
+    :cond_c
+    move-object v2, p1
+
+    :goto_d
+    invoke-virtual {v0, v2}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
+
+    .line 239
+    iget-object v0, p0, Lcom/lrj/kpmr/LoginActivity;->status:Landroid/widget/TextView;
+
+    invoke-virtual {p0}, Lcom/lrj/kpmr/LoginActivity;->getResources()Landroid/content/res/Resources;
+
+    move-result-object v2
+
+    const/4 v3, 0x1
+
+    if-ne p2, v3, :cond_1d
+
+    const p2, 0x1060016
+
+    goto :goto_1f
+
+    :cond_1d
+    sget p2, Lcom/lrj/kpmr/R$color;->ez_mint:I
+
+    :goto_1f
+    invoke-virtual {p0}, Lcom/lrj/kpmr/LoginActivity;->getTheme()Landroid/content/res/Resources$Theme;
+
+    move-result-object v4
+
+    invoke-virtual {v2, p2, v4}, Landroid/content/res/Resources;->getColor(ILandroid/content/res/Resources$Theme;)I
+
+    move-result p2
+
+    invoke-virtual {v0, p2}, Landroid/widget/TextView;->setTextColor(I)V
+
+    if-nez p1, :cond_2d
+
+    move-object p1, v1
+
+    .line 240
+    :cond_2d
+    invoke-static {p0, p1, v3}, Landroid/widget/Toast;->makeText(Landroid/content/Context;Ljava/lang/CharSequence;I)Landroid/widget/Toast;
+
+    move-result-object p0
+
+    invoke-virtual {p0}, Landroid/widget/Toast;->show()V
+
+    return-void
+.end method
+
+.method static synthetic lambda$ShowMenu$7(Lcom/lrj/kpmr/LoginActivity;)V
+    .registers 2
+
+    const/4 v0, 0x0
+
+    .line 226
+    invoke-direct {p0, v0}, Lcom/lrj/kpmr/LoginActivity;->setBusy(Z)V
+
+    .line 227
+    invoke-direct {p0}, Lcom/lrj/kpmr/LoginActivity;->openMain()V
+
+    return-void
+.end method
+
+.method private synthetic lambda$onCreate$0(Landroid/content/SharedPreferences;Landroid/widget/CompoundButton;Z)V
+    .registers 4
+
+    .line 82
+    invoke-interface {p1}, Landroid/content/SharedPreferences;->edit()Landroid/content/SharedPreferences$Editor;
+
+    move-result-object p1
+
+    const-string p2, "SAVE_KEY"
+
+    invoke-interface {p1, p2, p3}, Landroid/content/SharedPreferences$Editor;->putBoolean(Ljava/lang/String;Z)Landroid/content/SharedPreferences$Editor;
+
+    move-result-object p1
+
+    invoke-interface {p1}, Landroid/content/SharedPreferences$Editor;->apply()V
+
+    if-nez p3, :cond_1d
+
+    .line 83
+    iget-object p1, p0, Lcom/lrj/kpmr/LoginActivity;->autoBox:Landroid/widget/CheckBox;
+
+    invoke-virtual {p1}, Landroid/widget/CheckBox;->isChecked()Z
+
+    move-result p1
+
+    if-eqz p1, :cond_1d
+
+    .line 84
+    iget-object p1, p0, Lcom/lrj/kpmr/LoginActivity;->autoBox:Landroid/widget/CheckBox;
+
+    const/4 p2, 0x0
+
+    invoke-virtual {p1, p2}, Landroid/widget/CheckBox;->setChecked(Z)V
+
+    :cond_1d
+    return-void
+.end method
+
+.method private synthetic lambda$onCreate$1(Landroid/content/SharedPreferences;Landroid/widget/CompoundButton;Z)V
+    .registers 4
+
+    .line 88
+    invoke-interface {p1}, Landroid/content/SharedPreferences;->edit()Landroid/content/SharedPreferences$Editor;
+
+    move-result-object p1
+
+    const-string p2, "AUTO_LOGIN"
+
+    invoke-interface {p1, p2, p3}, Landroid/content/SharedPreferences$Editor;->putBoolean(Ljava/lang/String;Z)Landroid/content/SharedPreferences$Editor;
+
+    move-result-object p1
+
+    invoke-interface {p1}, Landroid/content/SharedPreferences$Editor;->apply()V
+
+    if-eqz p3, :cond_1d
+
+    .line 89
+    iget-object p1, p0, Lcom/lrj/kpmr/LoginActivity;->saveBox:Landroid/widget/CheckBox;
+
+    invoke-virtual {p1}, Landroid/widget/CheckBox;->isChecked()Z
+
+    move-result p1
+
+    if-nez p1, :cond_1d
+
+    .line 90
+    iget-object p1, p0, Lcom/lrj/kpmr/LoginActivity;->saveBox:Landroid/widget/CheckBox;
+
+    const/4 p2, 0x1
+
+    invoke-virtual {p1, p2}, Landroid/widget/CheckBox;->setChecked(Z)V
+
+    :cond_1d
+    return-void
+.end method
+
+.method private synthetic lambda$onCreate$2(Landroid/view/View;)V
+    .registers 2
+
+    .line 93
+    invoke-direct {p0}, Lcom/lrj/kpmr/LoginActivity;->paste()V
+
+    return-void
+.end method
+
+.method private synthetic lambda$onCreate$3(Landroid/view/View;)V
+    .registers 2
+
+    .line 94
+    invoke-direct {p0}, Lcom/lrj/kpmr/LoginActivity;->submit()V
+
+    return-void
+.end method
+
+.method private synthetic lambda$onCreate$4(Landroid/view/View;)V
+    .registers 2
+
+    .line 95
+    invoke-direct {p0}, Lcom/lrj/kpmr/LoginActivity;->acceptNotice()V
+
+    return-void
+.end method
+
+.method private synthetic lambda$setBusy$6(Z)V
+    .registers 4
+
+    .line 215
+    iget-object v0, p0, Lcom/lrj/kpmr/LoginActivity;->busy:Landroid/view/View;
+
+    if-eqz p1, :cond_6
+
+    const/4 v1, 0x0
+
+    goto :goto_8
+
+    :cond_6
+    const/16 v1, 0x8
+
+    :goto_8
+    invoke-virtual {v0, v1}, Landroid/view/View;->setVisibility(I)V
+
+    .line 216
+    iget-object v0, p0, Lcom/lrj/kpmr/LoginActivity;->status:Landroid/widget/TextView;
+
+    if-eqz p1, :cond_16
+
+    sget p1, Lcom/lrj/kpmr/R$string;->login_busy:I
+
+    invoke-virtual {p0, p1}, Lcom/lrj/kpmr/LoginActivity;->getString(I)Ljava/lang/String;
+
+    move-result-object p1
+
+    goto :goto_18
+
+    :cond_16
+    const-string p1, ""
+
+    :goto_18
+    invoke-virtual {v0, p1}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
+
+    return-void
+.end method
+
+.method private synthetic lambda$submit$5(Landroid/content/Context;Ljava/lang/String;)V
+    .registers 5
+
+    const-string v0, "L\u1ed7i \u0111\u0103ng nh\u1eadp: "
+
+    const/4 v1, 0x0
+
+    .line 204
+    :try_start_3
+    invoke-static {p1, p2}, Lcom/lrj/kpmr/LoginActivity;->Check(Landroid/content/Context;Ljava/lang/String;)V
+    :try_end_6
+    .catchall {:try_start_3 .. :try_end_6} :catchall_9
+
+    .line 208
+    :goto_6
+    iput-boolean v1, p0, Lcom/lrj/kpmr/LoginActivity;->logging:Z
+
+    goto :goto_20
+
+    :catchall_9
+    move-exception p1
+
+    .line 206
+    :try_start_a
+    new-instance p2, Ljava/lang/StringBuilder;
+
+    invoke-direct {p2, v0}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {p1}, Ljava/lang/Throwable;->getMessage()Ljava/lang/String;
+
+    move-result-object p1
+
+    invoke-virtual {p2, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    move-result-object p1
+
+    invoke-virtual {p1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p1
+
+    const/4 p2, 0x1
+
+    invoke-static {p1, p2}, Lcom/lrj/kpmr/LoginActivity;->ShowDialog(Ljava/lang/String;I)V
+    :try_end_1f
+    .catchall {:try_start_a .. :try_end_1f} :catchall_21
+
+    goto :goto_6
+
+    :goto_20
+    return-void
+
+    :catchall_21
+    move-exception p1
+
+    .line 208
+    iput-boolean v1, p0, Lcom/lrj/kpmr/LoginActivity;->logging:Z
+
+    .line 209
+    throw p1
+.end method
+
+.method private native nativeNoticeAccept()Z
+.end method
+
+.method private native nativeNoticeArm()V
+.end method
+
+.method private native nativeNoticeLeft()I
+.end method
+
+.method private openMain()V
+    .registers 3
+
+    .line 245
+    new-instance v0, Landroid/content/Intent;
+
+    const-class v1, Lcom/lrj/kpmr/MainActivity;
+
+    invoke-direct {v0, p0, v1}, Landroid/content/Intent;-><init>(Landroid/content/Context;Ljava/lang/Class;)V
+
+    const/high16 v1, 0x14000000
+
+    .line 246
+    invoke-virtual {v0, v1}, Landroid/content/Intent;->addFlags(I)Landroid/content/Intent;
+
+    .line 247
+    invoke-virtual {p0, v0}, Lcom/lrj/kpmr/LoginActivity;->startActivity(Landroid/content/Intent;)V
+
+    .line 248
+    invoke-virtual {p0}, Lcom/lrj/kpmr/LoginActivity;->finish()V
+
+    return-void
+.end method
+
+.method private paintNoticeBtn()V
+    .registers 5
+
+    .line 126
+    invoke-direct {p0}, Lcom/lrj/kpmr/LoginActivity;->nativeNoticeLeft()I
+
+    move-result v0
+
+    if-gtz v0, :cond_8
+
+    const/4 v1, 0x1
+
+    goto :goto_9
+
+    :cond_8
+    const/4 v1, 0x0
+
+    .line 128
+    :goto_9
+    iget-object v2, p0, Lcom/lrj/kpmr/LoginActivity;->noticeGo:Landroid/widget/TextView;
+
+    invoke-virtual {v2, v1}, Landroid/widget/TextView;->setEnabled(Z)V
+
+    .line 129
+    iget-object v2, p0, Lcom/lrj/kpmr/LoginActivity;->noticeGo:Landroid/widget/TextView;
+
+    invoke-virtual {v2, v1}, Landroid/widget/TextView;->setClickable(Z)V
+
+    .line 130
+    iget-object v2, p0, Lcom/lrj/kpmr/LoginActivity;->noticeGo:Landroid/widget/TextView;
+
+    if-eqz v1, :cond_1a
+
+    const/high16 v3, 0x3f800000    # 1.0f
+
+    goto :goto_1d
+
+    :cond_1a
+    const v3, 0x3ee66666    # 0.45f
+
+    :goto_1d
+    invoke-virtual {v2, v3}, Landroid/widget/TextView;->setAlpha(F)V
+
+    .line 131
+    iget-object v2, p0, Lcom/lrj/kpmr/LoginActivity;->noticeGo:Landroid/widget/TextView;
+
+    if-eqz v1, :cond_2b
+
+    sget v0, Lcom/lrj/kpmr/R$string;->notice_go:I
+
+    invoke-virtual {p0, v0}, Lcom/lrj/kpmr/LoginActivity;->getString(I)Ljava/lang/String;
+
+    move-result-object v0
+
+    goto :goto_39
+
+    :cond_2b
+    sget v1, Lcom/lrj/kpmr/R$string;->notice_wait:I
+
+    invoke-static {v0}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    move-result-object v0
+
+    filled-new-array {v0}, [Ljava/lang/Object;
+
+    move-result-object v0
+
+    invoke-virtual {p0, v1, v0}, Lcom/lrj/kpmr/LoginActivity;->getString(I[Ljava/lang/Object;)Ljava/lang/String;
+
+    move-result-object v0
+
+    :goto_39
+    invoke-virtual {v2, v0}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
+
+    return-void
+.end method
+
+.method private paste()V
+    .registers 4
+
+    .line 158
+    const-string v0, "clipboard"
+
+    invoke-virtual {p0, v0}, Lcom/lrj/kpmr/LoginActivity;->getSystemService(Ljava/lang/String;)Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, Landroid/content/ClipboardManager;
+
+    if-eqz v0, :cond_6b
+
+    .line 159
+    invoke-virtual {v0}, Landroid/content/ClipboardManager;->hasPrimaryClip()Z
+
+    move-result v1
+
+    if-nez v1, :cond_11
+
+    goto :goto_6b
+
+    .line 163
+    :cond_11
+    invoke-virtual {v0}, Landroid/content/ClipboardManager;->getPrimaryClip()Landroid/content/ClipData;
+
+    move-result-object v0
+
+    if-eqz v0, :cond_61
+
+    .line 164
+    invoke-virtual {v0}, Landroid/content/ClipData;->getItemCount()I
+
+    move-result v1
+
+    if-eqz v1, :cond_61
+
+    const/4 v1, 0x0
+
+    invoke-virtual {v0, v1}, Landroid/content/ClipData;->getItemAt(I)Landroid/content/ClipData$Item;
+
+    move-result-object v2
+
+    invoke-virtual {v2}, Landroid/content/ClipData$Item;->getText()Ljava/lang/CharSequence;
+
+    move-result-object v2
+
+    if-nez v2, :cond_29
+
+    goto :goto_61
+
+    .line 168
+    :cond_29
+    invoke-virtual {v0, v1}, Landroid/content/ClipData;->getItemAt(I)Landroid/content/ClipData$Item;
+
+    move-result-object v0
+
+    invoke-virtual {v0}, Landroid/content/ClipData$Item;->getText()Ljava/lang/CharSequence;
+
+    move-result-object v0
+
+    invoke-virtual {v0}, Ljava/lang/Object;->toString()Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-virtual {v0}, Ljava/lang/String;->trim()Ljava/lang/String;
+
+    move-result-object v0
+
+    .line 169
+    invoke-virtual {v0}, Ljava/lang/String;->isEmpty()Z
+
+    move-result v1
+
+    if-eqz v1, :cond_49
+
+    .line 170
+    sget v0, Lcom/lrj/kpmr/R$string;->login_clip_empty:I
+
+    invoke-virtual {p0, v0}, Lcom/lrj/kpmr/LoginActivity;->getString(I)Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-direct {p0, v0}, Lcom/lrj/kpmr/LoginActivity;->toast(Ljava/lang/String;)V
+
+    return-void
+
+    .line 173
+    :cond_49
+    iget-object v1, p0, Lcom/lrj/kpmr/LoginActivity;->keyBox:Landroid/widget/EditText;
+
+    invoke-virtual {v1, v0}, Landroid/widget/EditText;->setText(Ljava/lang/CharSequence;)V
+
+    .line 174
+    iget-object v1, p0, Lcom/lrj/kpmr/LoginActivity;->keyBox:Landroid/widget/EditText;
+
+    invoke-virtual {v0}, Ljava/lang/String;->length()I
+
+    move-result v0
+
+    invoke-virtual {v1, v0}, Landroid/widget/EditText;->setSelection(I)V
+
+    .line 175
+    sget v0, Lcom/lrj/kpmr/R$string;->login_pasted:I
+
+    invoke-virtual {p0, v0}, Lcom/lrj/kpmr/LoginActivity;->getString(I)Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-direct {p0, v0}, Lcom/lrj/kpmr/LoginActivity;->toast(Ljava/lang/String;)V
+
+    return-void
+
+    .line 165
+    :cond_61
+    :goto_61
+    sget v0, Lcom/lrj/kpmr/R$string;->login_clip_empty:I
+
+    invoke-virtual {p0, v0}, Lcom/lrj/kpmr/LoginActivity;->getString(I)Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-direct {p0, v0}, Lcom/lrj/kpmr/LoginActivity;->toast(Ljava/lang/String;)V
+
+    return-void
+
+    .line 160
+    :cond_6b
+    :goto_6b
+    sget v0, Lcom/lrj/kpmr/R$string;->login_clip_empty:I
+
+    invoke-virtual {p0, v0}, Lcom/lrj/kpmr/LoginActivity;->getString(I)Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-direct {p0, v0}, Lcom/lrj/kpmr/LoginActivity;->toast(Ljava/lang/String;)V
+
+    return-void
+.end method
+
+.method private prefs()Landroid/content/SharedPreferences;
+    .registers 3
+
+    .line 154
+    const-string v0, "ez_key"
+
+    const/4 v1, 0x0
+
+    invoke-virtual {p0, v0, v1}, Lcom/lrj/kpmr/LoginActivity;->getSharedPreferences(Ljava/lang/String;I)Landroid/content/SharedPreferences;
+
+    move-result-object v0
+
+    return-object v0
+.end method
+
+.method private setBusy(Z)V
+    .registers 3
+
+    .line 214
+    new-instance v0, Lcom/lrj/kpmr/LoginActivity$$ExternalSyntheticLambda7;
+
+    invoke-direct {v0, p0, p1}, Lcom/lrj/kpmr/LoginActivity$$ExternalSyntheticLambda7;-><init>(Lcom/lrj/kpmr/LoginActivity;Z)V
+
+    invoke-virtual {p0, v0}, Lcom/lrj/kpmr/LoginActivity;->runOnUiThread(Ljava/lang/Runnable;)V
+
+    return-void
+.end method
+
+.method private startNotice()V
+    .registers 5
+
+    const/4 v0, 0x0
+
+    .line 104
+    iput-boolean v0, p0, Lcom/lrj/kpmr/LoginActivity;->noticeOk:Z
+
+    .line 105
+    invoke-direct {p0}, Lcom/lrj/kpmr/LoginActivity;->nativeNoticeArm()V
+
+    .line 106
+    iget-object v1, p0, Lcom/lrj/kpmr/LoginActivity;->notice:Landroid/view/View;
+
+    invoke-virtual {v1, v0}, Landroid/view/View;->setVisibility(I)V
+
+    .line 107
+    invoke-direct {p0}, Lcom/lrj/kpmr/LoginActivity;->paintNoticeBtn()V
+
+    .line 108
+    iget-object v0, p0, Lcom/lrj/kpmr/LoginActivity;->noticeH:Landroid/os/Handler;
+
+    iget-object v1, p0, Lcom/lrj/kpmr/LoginActivity;->noticeTick:Ljava/lang/Runnable;
+
+    invoke-virtual {v0, v1}, Landroid/os/Handler;->removeCallbacks(Ljava/lang/Runnable;)V
+
+    .line 109
+    iget-object v0, p0, Lcom/lrj/kpmr/LoginActivity;->noticeH:Landroid/os/Handler;
+
+    iget-object v1, p0, Lcom/lrj/kpmr/LoginActivity;->noticeTick:Ljava/lang/Runnable;
+
+    const-wide/16 v2, 0xfa
+
+    invoke-virtual {v0, v1, v2, v3}, Landroid/os/Handler;->postDelayed(Ljava/lang/Runnable;J)Z
+
+    return-void
+.end method
+
+.method private submit()V
+    .registers 6
+
+    .line 179
+    iget-boolean v0, p0, Lcom/lrj/kpmr/LoginActivity;->noticeOk:Z
+
+    if-eqz v0, :cond_73
+
+    invoke-direct {p0}, Lcom/lrj/kpmr/LoginActivity;->nativeNoticeAccept()Z
+
+    move-result v0
+
+    if-nez v0, :cond_b
+
+    goto :goto_73
+
+    .line 182
+    :cond_b
+    iget-object v0, p0, Lcom/lrj/kpmr/LoginActivity;->keyBox:Landroid/widget/EditText;
+
+    invoke-virtual {v0}, Landroid/widget/EditText;->getText()Landroid/text/Editable;
+
+    move-result-object v0
+
+    invoke-virtual {v0}, Ljava/lang/Object;->toString()Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-virtual {v0}, Ljava/lang/String;->trim()Ljava/lang/String;
+
+    move-result-object v0
+
+    .line 183
+    invoke-virtual {v0}, Ljava/lang/String;->isEmpty()Z
+
+    move-result v1
+
+    const/4 v2, 0x1
+
+    if-eqz v1, :cond_2a
+
+    .line 184
+    sget v0, Lcom/lrj/kpmr/R$string;->login_empty:I
+
+    invoke-virtual {p0, v0}, Lcom/lrj/kpmr/LoginActivity;->getString(I)Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-static {v0, v2}, Lcom/lrj/kpmr/LoginActivity;->ShowDialog(Ljava/lang/String;I)V
+
+    return-void
+
+    .line 187
+    :cond_2a
+    invoke-direct {p0}, Lcom/lrj/kpmr/LoginActivity;->prefs()Landroid/content/SharedPreferences;
+
+    move-result-object v1
+
+    invoke-interface {v1}, Landroid/content/SharedPreferences;->edit()Landroid/content/SharedPreferences$Editor;
+
+========== MAIN ACTIVITY METHODS ==========
+46:.method public static synthetic $r8$lambda$B-rF3m-6JRwTmUOuMc8D3tt0CKw(Lcom/lrj/kpmr/MainActivity;)V
+52:.end method
+54:.method public static synthetic $r8$lambda$BeqjVqQ2tZ325rCuBdhiztiXvj4(Lcom/lrj/kpmr/MainActivity;Ljava/lang/String;)V
+60:.end method
+62:.method public static synthetic $r8$lambda$DFBW7JMXdSMqhp4QdDl-wj8tjkk(Lcom/lrj/kpmr/MainActivity;)V
+68:.end method
+70:.method public static synthetic $r8$lambda$JNcDT4bkl21skLH41qdD59Rgxmc(Lcom/lrj/kpmr/MainActivity;)V
+73:    invoke-direct {p0}, Lcom/lrj/kpmr/MainActivity;->nativePaint()V
+76:.end method
+78:.method public static synthetic $r8$lambda$KaxLbbRy2hJvOBonTCMqd_b7ZOI(Lcom/lrj/kpmr/MainActivity;)V
+84:.end method
+86:.method public static synthetic $r8$lambda$MJ49wVFrlKHe8gTGbcbGkP1hZIA(Lcom/lrj/kpmr/MainActivity;Landroid/os/IBinder;)V
+92:.end method
+94:.method public static synthetic $r8$lambda$eqOyC3XAGKrFjjU2LCN5WanSrE4(Lcom/lrj/kpmr/MainActivity;)V
+100:.end method
+102:.method public static synthetic $r8$lambda$s7FaHzfKhwWf3FKQ-R2CgeG55mE(Lcom/lrj/kpmr/MainActivity;I)V
+108:.end method
+110:.method static bridge synthetic -$$Nest$mmarkFactoryGone(Lcom/lrj/kpmr/MainActivity;)V
+116:.end method
+118:.method static bridge synthetic -$$Nest$smlooksMissing(Ljava/lang/String;)Z
+126:.end method
+128:.method static constructor <clinit>()V
+137:.end method
+139:.method public constructor <init>()V
+146:.end method
+148:.method private askRemoveFactory()V
+247:.end method
+249:.method private installUpdate()V
+318:.end method
+320:.method private synthetic lambda$ezInstallUpdate$1()V
+354:.end method
+356:.method private synthetic lambda$ezUpdateFail$2()V
+376:.end method
+378:.method private synthetic lambda$ezUpdateProgress$0(Ljava/lang/String;)V
+387:.end method
+389:.method private synthetic lambda$onRequestPermissionResult$4(I)V
+394:    invoke-direct {p0, p1}, Lcom/lrj/kpmr/MainActivity;->nativePermission(I)V
+402:    invoke-direct {p0}, Lcom/lrj/kpmr/MainActivity;->nativePaint()V
+406:.end method
+408:.method private synthetic lambda$onServiceConnected$5(Landroid/os/IBinder;)V
+412:    invoke-direct {p0, p1}, Lcom/lrj/kpmr/MainActivity;->nativeBound(Landroid/os/IBinder;)V
+415:.end method
+417:.method private synthetic lambda$toastExit$3()V
+461:.end method
+463:.method private listenFactoryGone()V
+543:.end method
+545:.method private static looksMissing(Ljava/lang/String;)Z
+607:.end method
+609:.method private markFactoryGone()V
+632:.end method
+634:.method private native nativeBound(Landroid/os/IBinder;)V
+635:.end method
+637:.method private native nativeClick(I)V
+638:.end method
+640:.method private native nativeConsumeBack()Z
+641:.end method
+643:.method private native nativeCreate()V
+644:.end method
+646:.method private native nativePaint()V
+647:.end method
+649:.method private native nativePermission(I)V
+650:.end method
+652:.method private native nativeResume()V
+653:.end method
+655:.method private prefs()Landroid/content/SharedPreferences;
+668:.end method
+670:.method private setUpdateUi(Ljava/lang/String;Z)V
+704:.end method
+706:.method private toastUpdate(Ljava/lang/String;)V
+724:.end method
+728:.method public bindShell()V
+810:.end method
+812:.method public ezApplyUi()V
+829:    invoke-virtual {p0, v0}, Lcom/lrj/kpmr/MainActivity;->findViewById(I)Landroid/view/View;
+840:    invoke-virtual {p0, v0}, Lcom/lrj/kpmr/MainActivity;->findViewById(I)Landroid/view/View;
+851:    invoke-virtual {p0, v0}, Lcom/lrj/kpmr/MainActivity;->findViewById(I)Landroid/view/View;
+894:.end method
+896:.method public ezInstallUpdate()V
+907:.end method
+909:.method public ezNotify(Ljava/lang/String;Ljava/lang/String;)V
+1138:.end method
+1140:.method public ezOpenGame(Ljava/lang/String;)V
+1168:.end method
+1170:.method public ezPref(Ljava/lang/String;Z)Z
+1187:.end method
+1189:.method public ezPrefLong(Ljava/lang/String;J)J
+1206:.end method
+1208:.method public ezPrefStr(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+1233:.end method
+1235:.method public ezPrepareUpdate()Z
+1331:.end method
+1333:.method public ezRoundClip(Landroid/view/View;F)V
+1381:.end method
+1383:.method public ezSecure(Z)V
+1409:.end method
+1411:.method public ezSetPref(Ljava/lang/String;Z)V
+1485:.end method
+1487:.method public ezSetPrefLong(Ljava/lang/String;J)V
+1510:.end method
+1512:.method public ezSetPrefStr(Ljava/lang/String;Ljava/lang/String;)V
+1540:.end method
+1542:.method public ezToast(Ljava/lang/String;)V
+1560:.end method
+1562:.method public ezUpdateFail()V
+1573:.end method
+1575:.method public ezUpdateProgress(Ljava/lang/String;)V
+1586:.end method
+1588:.method public ezVersionCode()I
+1613:.end method
+1615:.method public ezVibrate()V
+1672:.end method
+1674:.method public onBackPressed()V
+1682:    invoke-direct {p0}, Lcom/lrj/kpmr/MainActivity;->nativeConsumeBack()Z
+1695:.end method
+1697:.method public onBinderReceived()V
+1708:.end method
+1710:.method public onClick(Landroid/view/View;)V
+1719:    invoke-direct {p0, p1}, Lcom/lrj/kpmr/MainActivity;->nativeClick(I)V
+1725:.end method
+1727:.method protected onCreate(Landroid/os/Bundle;)V
+1795:    sget-boolean v0, Lcom/lrj/kpmr/LoginActivity;->ISLOGIN:Z
+1802:    const-class v0, Lcom/lrj/kpmr/LoginActivity;
+1820:    invoke-direct {p0}, Lcom/lrj/kpmr/MainActivity;->nativeCreate()V
+1829:.end method
+1831:.method protected onDestroy()V
+1881:.end method
+1883:.method public onRequestPermissionResult(II)V
+1894:.end method
+1896:.method public onRequestPermissionsResult(I[Ljava/lang/String;[I)V
+1907:.end method
+1909:.method protected onResume()V
+1929:    invoke-direct {p0}, Lcom/lrj/kpmr/MainActivity;->nativeResume()V
+1932:.end method
+1934:.method public onServiceConnected(Landroid/content/ComponentName;Landroid/os/IBinder;)V
+1945:.end method
+1947:.method public onServiceDisconnected(Landroid/content/ComponentName;)V
+1951:.end method
+1953:.method public run()V
+1957:    invoke-direct {p0}, Lcom/lrj/kpmr/MainActivity;->nativePaint()V
+1960:.end method
+1962:.method public toastExit()V
+1973:.end method
+
+========== APPLICATION CLASSES ==========
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/ApkProvider.smali
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/Clone$$ExternalSyntheticLambda0.smali
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/Clone$$ExternalSyntheticLambda1.smali
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/Clone$$ExternalSyntheticLambda2.smali
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/Clone$$ExternalSyntheticLambda3.smali
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/Clone$$ExternalSyntheticLambda4.smali
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/Clone$1$$ExternalSyntheticLambda0.smali
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/Clone$1.smali
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/Clone$Pack.smali
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/Clone.smali
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/CyberHeaderView$$ExternalSyntheticLambda0.smali
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/CyberHeaderView.smali
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/EzBackgroundView.smali
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/EzLogoView.smali
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/IShellService$Default.smali
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/IShellService$Stub$Proxy.smali
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/IShellService$Stub.smali
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/IShellService.smali
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LedBorderView$$ExternalSyntheticLambda0.smali
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LedBorderView.smali
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity$$ExternalSyntheticLambda0.smali
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity$$ExternalSyntheticLambda1.smali
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity$$ExternalSyntheticLambda2.smali
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity$$ExternalSyntheticLambda3.smali
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity$$ExternalSyntheticLambda4.smali
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity$$ExternalSyntheticLambda5.smali
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity$$ExternalSyntheticLambda6.smali
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity$$ExternalSyntheticLambda7.smali
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity$$ExternalSyntheticLambda8.smali
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity$1.smali
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity.smali
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/MainActivity$$ExternalSyntheticLambda0.smali
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/MainActivity$$ExternalSyntheticLambda1.smali
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/MainActivity$$ExternalSyntheticLambda2.smali
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/MainActivity$$ExternalSyntheticLambda3.smali
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/MainActivity$$ExternalSyntheticLambda4.smali
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/MainActivity$$ExternalSyntheticLambda5.smali
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/MainActivity$$ExternalSyntheticLambda6.smali
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/MainActivity$$ExternalSyntheticLambda7.smali
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/MainActivity$1.smali
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/MainActivity$2.smali
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/MainActivity$3.smali
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/MainActivity.smali
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/R$attr.smali
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/R$color.smali
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/R$drawable.smali
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/R$id.smali
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/R$layout.smali
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/R$mipmap.smali
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/R$raw.smali
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/R$string.smali
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/R$style.smali
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/R$styleable.smali
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/R.smali
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/UserService.smali

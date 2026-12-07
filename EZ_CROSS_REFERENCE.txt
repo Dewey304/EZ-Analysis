@@ -1,0 +1,285 @@
+========== 1. ISLOGIN REFERENCES ==========
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity.smali:9:.field public static ISLOGIN:Z = false
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity.smali:175:    sput-boolean v0, Lcom/lrj/kpmr/LoginActivity;->ISLOGIN:Z
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/MainActivity.smali:1795:    sget-boolean v0, Lcom/lrj/kpmr/LoginActivity;->ISLOGIN:Z
+
+========== 2. KEY REFERENCES ==========
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity.smali:7:.field public static EXPTIME:Ljava/lang/String; = null
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity.smali:17:.field private static final PREFS:Ljava/lang/String; = "ez_key"
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity.smali:21:.field private static final PREF_KEY:Ljava/lang/String; = "KEY"
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity.smali:158:    sput-object v0, Lcom/lrj/kpmr/LoginActivity;->KEY:Ljava/lang/String;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity.smali:161:    sput-object v0, Lcom/lrj/kpmr/LoginActivity;->EXPTIME:Ljava/lang/String;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity.smali:880:    const-string v0, "ez_key"
+
+========== 3. NATIVE CHECK REFERENCES ==========
+grep: invalid option -- '>'
+Usage: grep [OPTION]... PATTERN [FILE]...
+Try 'grep --help' for more information.
+
+========== 4. NATIVE LIBRARY LOAD ==========
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity.smali:151:    const-string v0, "dfhotfix"
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity.smali:153:    invoke-static {v0}, Ljava/lang/System;->loadLibrary(Ljava/lang/String;)V
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/MainActivity.smali:132:    const-string v0, "dfhotfix"
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/MainActivity.smali:134:    invoke-static {v0}, Ljava/lang/System;->loadLibrary(Ljava/lang/String;)V
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/UserService.smali:41:    const-string v0, "dfhotfix"
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/UserService.smali:43:    invoke-static {v0}, Ljava/lang/System;->loadLibrary(Ljava/lang/String;)V
+
+========== 5. LOGIN ACTIVITY REFERENCES ==========
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity$$ExternalSyntheticLambda1.smali:1:.class public final synthetic Lcom/lrj/kpmr/LoginActivity$$ExternalSyntheticLambda1;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity$$ExternalSyntheticLambda1.smali:10:.field public final synthetic f$0:Lcom/lrj/kpmr/LoginActivity;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity$$ExternalSyntheticLambda1.smali:16:.method public synthetic constructor <init>(Lcom/lrj/kpmr/LoginActivity;Landroid/content/SharedPreferences;)V
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity$$ExternalSyntheticLambda1.smali:22:    iput-object p1, p0, Lcom/lrj/kpmr/LoginActivity$$ExternalSyntheticLambda1;->f$0:Lcom/lrj/kpmr/LoginActivity;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity$$ExternalSyntheticLambda1.smali:24:    iput-object p2, p0, Lcom/lrj/kpmr/LoginActivity$$ExternalSyntheticLambda1;->f$1:Landroid/content/SharedPreferences;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity$$ExternalSyntheticLambda1.smali:35:    iget-object v0, p0, Lcom/lrj/kpmr/LoginActivity$$ExternalSyntheticLambda1;->f$0:Lcom/lrj/kpmr/LoginActivity;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity$$ExternalSyntheticLambda1.smali:37:    iget-object v1, p0, Lcom/lrj/kpmr/LoginActivity$$ExternalSyntheticLambda1;->f$1:Landroid/content/SharedPreferences;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity$$ExternalSyntheticLambda1.smali:39:    invoke-static {v0, v1, p1, p2}, Lcom/lrj/kpmr/LoginActivity;->$r8$lambda$2p2V1Jk5QC58VLuiDaKdj2TjVAo(Lcom/lrj/kpmr/LoginActivity;Landroid/content/SharedPreferences;Landroid/widget/CompoundButton;Z)V
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity$$ExternalSyntheticLambda0.smali:1:.class public final synthetic Lcom/lrj/kpmr/LoginActivity$$ExternalSyntheticLambda0;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity$$ExternalSyntheticLambda0.smali:10:.field public final synthetic f$0:Lcom/lrj/kpmr/LoginActivity;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity$$ExternalSyntheticLambda0.smali:16:.method public synthetic constructor <init>(Lcom/lrj/kpmr/LoginActivity;Landroid/content/SharedPreferences;)V
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity$$ExternalSyntheticLambda0.smali:22:    iput-object p1, p0, Lcom/lrj/kpmr/LoginActivity$$ExternalSyntheticLambda0;->f$0:Lcom/lrj/kpmr/LoginActivity;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity$$ExternalSyntheticLambda0.smali:24:    iput-object p2, p0, Lcom/lrj/kpmr/LoginActivity$$ExternalSyntheticLambda0;->f$1:Landroid/content/SharedPreferences;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity$$ExternalSyntheticLambda0.smali:35:    iget-object v0, p0, Lcom/lrj/kpmr/LoginActivity$$ExternalSyntheticLambda0;->f$0:Lcom/lrj/kpmr/LoginActivity;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity$$ExternalSyntheticLambda0.smali:37:    iget-object v1, p0, Lcom/lrj/kpmr/LoginActivity$$ExternalSyntheticLambda0;->f$1:Landroid/content/SharedPreferences;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity$$ExternalSyntheticLambda0.smali:39:    invoke-static {v0, v1, p1, p2}, Lcom/lrj/kpmr/LoginActivity;->$r8$lambda$0uRa0b4QPi5Mq8lGKEgzyGDdzf4(Lcom/lrj/kpmr/LoginActivity;Landroid/content/SharedPreferences;Landroid/widget/CompoundButton;Z)V
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity$$ExternalSyntheticLambda7.smali:1:.class public final synthetic Lcom/lrj/kpmr/LoginActivity$$ExternalSyntheticLambda7;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity$$ExternalSyntheticLambda7.smali:10:.field public final synthetic f$0:Lcom/lrj/kpmr/LoginActivity;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity$$ExternalSyntheticLambda7.smali:16:.method public synthetic constructor <init>(Lcom/lrj/kpmr/LoginActivity;Z)V
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity$$ExternalSyntheticLambda7.smali:22:    iput-object p1, p0, Lcom/lrj/kpmr/LoginActivity$$ExternalSyntheticLambda7;->f$0:Lcom/lrj/kpmr/LoginActivity;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity$$ExternalSyntheticLambda7.smali:24:    iput-boolean p2, p0, Lcom/lrj/kpmr/LoginActivity$$ExternalSyntheticLambda7;->f$1:Z
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity$$ExternalSyntheticLambda7.smali:35:    iget-object v0, p0, Lcom/lrj/kpmr/LoginActivity$$ExternalSyntheticLambda7;->f$0:Lcom/lrj/kpmr/LoginActivity;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity$$ExternalSyntheticLambda7.smali:37:    iget-boolean v1, p0, Lcom/lrj/kpmr/LoginActivity$$ExternalSyntheticLambda7;->f$1:Z
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity$$ExternalSyntheticLambda7.smali:39:    invoke-static {v0, v1}, Lcom/lrj/kpmr/LoginActivity;->$r8$lambda$0w5Yzk2PuGk4xMSFTyvqTvSuRWk(Lcom/lrj/kpmr/LoginActivity;Z)V
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity$$ExternalSyntheticLambda6.smali:1:.class public final synthetic Lcom/lrj/kpmr/LoginActivity$$ExternalSyntheticLambda6;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity$$ExternalSyntheticLambda6.smali:10:.field public final synthetic f$0:Lcom/lrj/kpmr/LoginActivity;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity$$ExternalSyntheticLambda6.smali:18:.method public synthetic constructor <init>(Lcom/lrj/kpmr/LoginActivity;Ljava/lang/String;I)V
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity$$ExternalSyntheticLambda6.smali:24:    iput-object p1, p0, Lcom/lrj/kpmr/LoginActivity$$ExternalSyntheticLambda6;->f$0:Lcom/lrj/kpmr/LoginActivity;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity$$ExternalSyntheticLambda6.smali:26:    iput-object p2, p0, Lcom/lrj/kpmr/LoginActivity$$ExternalSyntheticLambda6;->f$1:Ljava/lang/String;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity$$ExternalSyntheticLambda6.smali:28:    iput p3, p0, Lcom/lrj/kpmr/LoginActivity$$ExternalSyntheticLambda6;->f$2:I
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity$$ExternalSyntheticLambda6.smali:39:    iget-object v0, p0, Lcom/lrj/kpmr/LoginActivity$$ExternalSyntheticLambda6;->f$0:Lcom/lrj/kpmr/LoginActivity;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity$$ExternalSyntheticLambda6.smali:41:    iget-object v1, p0, Lcom/lrj/kpmr/LoginActivity$$ExternalSyntheticLambda6;->f$1:Ljava/lang/String;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity$$ExternalSyntheticLambda6.smali:43:    iget v2, p0, Lcom/lrj/kpmr/LoginActivity$$ExternalSyntheticLambda6;->f$2:I
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity$$ExternalSyntheticLambda6.smali:45:    invoke-static {v0, v1, v2}, Lcom/lrj/kpmr/LoginActivity;->lambda$ShowDialog$8(Lcom/lrj/kpmr/LoginActivity;Ljava/lang/String;I)V
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity$$ExternalSyntheticLambda4.smali:1:.class public final synthetic Lcom/lrj/kpmr/LoginActivity$$ExternalSyntheticLambda4;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity$$ExternalSyntheticLambda4.smali:10:.field public final synthetic f$0:Lcom/lrj/kpmr/LoginActivity;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity$$ExternalSyntheticLambda4.smali:14:.method public synthetic constructor <init>(Lcom/lrj/kpmr/LoginActivity;)V
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity$$ExternalSyntheticLambda4.smali:20:    iput-object p1, p0, Lcom/lrj/kpmr/LoginActivity$$ExternalSyntheticLambda4;->f$0:Lcom/lrj/kpmr/LoginActivity;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity$$ExternalSyntheticLambda4.smali:31:    iget-object v0, p0, Lcom/lrj/kpmr/LoginActivity$$ExternalSyntheticLambda4;->f$0:Lcom/lrj/kpmr/LoginActivity;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity$$ExternalSyntheticLambda4.smali:33:    invoke-static {v0, p1}, Lcom/lrj/kpmr/LoginActivity;->$r8$lambda$K9jwUet4uqdaonJzDCJBBc47PUo(Lcom/lrj/kpmr/LoginActivity;Landroid/view/View;)V
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity$$ExternalSyntheticLambda5.smali:1:.class public final synthetic Lcom/lrj/kpmr/LoginActivity$$ExternalSyntheticLambda5;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity$$ExternalSyntheticLambda5.smali:10:.field public final synthetic f$0:Lcom/lrj/kpmr/LoginActivity;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity$$ExternalSyntheticLambda5.smali:14:.method public synthetic constructor <init>(Lcom/lrj/kpmr/LoginActivity;)V
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity$$ExternalSyntheticLambda5.smali:20:    iput-object p1, p0, Lcom/lrj/kpmr/LoginActivity$$ExternalSyntheticLambda5;->f$0:Lcom/lrj/kpmr/LoginActivity;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity$$ExternalSyntheticLambda5.smali:31:    iget-object v0, p0, Lcom/lrj/kpmr/LoginActivity$$ExternalSyntheticLambda5;->f$0:Lcom/lrj/kpmr/LoginActivity;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity$$ExternalSyntheticLambda5.smali:33:    invoke-static {v0}, Lcom/lrj/kpmr/LoginActivity;->lambda$ShowMenu$7(Lcom/lrj/kpmr/LoginActivity;)V
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity$$ExternalSyntheticLambda3.smali:1:.class public final synthetic Lcom/lrj/kpmr/LoginActivity$$ExternalSyntheticLambda3;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity$$ExternalSyntheticLambda3.smali:10:.field public final synthetic f$0:Lcom/lrj/kpmr/LoginActivity;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity$$ExternalSyntheticLambda3.smali:14:.method public synthetic constructor <init>(Lcom/lrj/kpmr/LoginActivity;)V
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity$$ExternalSyntheticLambda3.smali:20:    iput-object p1, p0, Lcom/lrj/kpmr/LoginActivity$$ExternalSyntheticLambda3;->f$0:Lcom/lrj/kpmr/LoginActivity;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity$$ExternalSyntheticLambda3.smali:31:    iget-object v0, p0, Lcom/lrj/kpmr/LoginActivity$$ExternalSyntheticLambda3;->f$0:Lcom/lrj/kpmr/LoginActivity;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity$$ExternalSyntheticLambda3.smali:33:    invoke-static {v0, p1}, Lcom/lrj/kpmr/LoginActivity;->$r8$lambda$Dv_SP8jRwiUwzhWxhBYn7Z-EHAE(Lcom/lrj/kpmr/LoginActivity;Landroid/view/View;)V
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity$$ExternalSyntheticLambda2.smali:1:.class public final synthetic Lcom/lrj/kpmr/LoginActivity$$ExternalSyntheticLambda2;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity$$ExternalSyntheticLambda2.smali:10:.field public final synthetic f$0:Lcom/lrj/kpmr/LoginActivity;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity$$ExternalSyntheticLambda2.smali:14:.method public synthetic constructor <init>(Lcom/lrj/kpmr/LoginActivity;)V
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity$$ExternalSyntheticLambda2.smali:20:    iput-object p1, p0, Lcom/lrj/kpmr/LoginActivity$$ExternalSyntheticLambda2;->f$0:Lcom/lrj/kpmr/LoginActivity;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity$$ExternalSyntheticLambda2.smali:31:    iget-object v0, p0, Lcom/lrj/kpmr/LoginActivity$$ExternalSyntheticLambda2;->f$0:Lcom/lrj/kpmr/LoginActivity;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity$$ExternalSyntheticLambda2.smali:33:    invoke-static {v0, p1}, Lcom/lrj/kpmr/LoginActivity;->$r8$lambda$TVkuE-H8NmygP6__0iLc7ythiEw(Lcom/lrj/kpmr/LoginActivity;Landroid/view/View;)V
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity.smali:1:.class public Lcom/lrj/kpmr/LoginActivity;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity.smali:3:.source "LoginActivity.java"
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity.smali:27:.field private static g:Lcom/lrj/kpmr/LoginActivity;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity.smali:57:.method public static synthetic $r8$lambda$0uRa0b4QPi5Mq8lGKEgzyGDdzf4(Lcom/lrj/kpmr/LoginActivity;Landroid/content/SharedPreferences;Landroid/widget/CompoundButton;Z)V
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity.smali:60:    invoke-direct {p0, p1, p2, p3}, Lcom/lrj/kpmr/LoginActivity;->lambda$onCreate$0(Landroid/content/SharedPreferences;Landroid/widget/CompoundButton;Z)V
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity.smali:65:.method public static synthetic $r8$lambda$0w5Yzk2PuGk4xMSFTyvqTvSuRWk(Lcom/lrj/kpmr/LoginActivity;Z)V
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity.smali:68:    invoke-direct {p0, p1}, Lcom/lrj/kpmr/LoginActivity;->lambda$setBusy$6(Z)V
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity.smali:73:.method public static synthetic $r8$lambda$2p2V1Jk5QC58VLuiDaKdj2TjVAo(Lcom/lrj/kpmr/LoginActivity;Landroid/content/SharedPreferences;Landroid/widget/CompoundButton;Z)V
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity.smali:76:    invoke-direct {p0, p1, p2, p3}, Lcom/lrj/kpmr/LoginActivity;->lambda$onCreate$1(Landroid/content/SharedPreferences;Landroid/widget/CompoundButton;Z)V
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity.smali:81:.method public static synthetic $r8$lambda$Dv_SP8jRwiUwzhWxhBYn7Z-EHAE(Lcom/lrj/kpmr/LoginActivity;Landroid/view/View;)V
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity.smali:84:    invoke-direct {p0, p1}, Lcom/lrj/kpmr/LoginActivity;->lambda$onCreate$3(Landroid/view/View;)V
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity.smali:89:.method public static synthetic $r8$lambda$K9jwUet4uqdaonJzDCJBBc47PUo(Lcom/lrj/kpmr/LoginActivity;Landroid/view/View;)V
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity.smali:92:    invoke-direct {p0, p1}, Lcom/lrj/kpmr/LoginActivity;->lambda$onCreate$4(Landroid/view/View;)V
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity.smali:97:.method public static synthetic $r8$lambda$TVkuE-H8NmygP6__0iLc7ythiEw(Lcom/lrj/kpmr/LoginActivity;Landroid/view/View;)V
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity.smali:100:    invoke-direct {p0, p1}, Lcom/lrj/kpmr/LoginActivity;->lambda$onCreate$2(Landroid/view/View;)V
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity.smali:105:.method public static synthetic $r8$lambda$cYZfmygDp3-COBu_BlOGQr5UtbI(Lcom/lrj/kpmr/LoginActivity;Landroid/content/Context;Ljava/lang/String;)V
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity.smali:108:    invoke-direct {p0, p1, p2}, Lcom/lrj/kpmr/LoginActivity;->lambda$submit$5(Landroid/content/Context;Ljava/lang/String;)V
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity.smali:113:.method static bridge synthetic -$$Nest$fgetnoticeH(Lcom/lrj/kpmr/LoginActivity;)Landroid/os/Handler;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity.smali:116:    iget-object p0, p0, Lcom/lrj/kpmr/LoginActivity;->noticeH:Landroid/os/Handler;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity.smali:121:.method static bridge synthetic -$$Nest$fgetnoticeOk(Lcom/lrj/kpmr/LoginActivity;)Z
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity.smali:124:    iget-boolean p0, p0, Lcom/lrj/kpmr/LoginActivity;->noticeOk:Z
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity.smali:129:.method static bridge synthetic -$$Nest$mnativeNoticeLeft(Lcom/lrj/kpmr/LoginActivity;)I
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity.smali:132:    invoke-direct {p0}, Lcom/lrj/kpmr/LoginActivity;->nativeNoticeLeft()I
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity.smali:139:.method static bridge synthetic -$$Nest$mpaintNoticeBtn(Lcom/lrj/kpmr/LoginActivity;)V
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity.smali:142:    invoke-direct {p0}, Lcom/lrj/kpmr/LoginActivity;->paintNoticeBtn()V
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity.smali:158:    sput-object v0, Lcom/lrj/kpmr/LoginActivity;->KEY:Ljava/lang/String;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity.smali:161:    sput-object v0, Lcom/lrj/kpmr/LoginActivity;->EXPTIME:Ljava/lang/String;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity.smali:164:    sput-object v0, Lcom/lrj/kpmr/LoginActivity;->TITLE:Ljava/lang/String;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity.smali:167:    sput-object v0, Lcom/lrj/kpmr/LoginActivity;->MENU_AOV:Ljava/lang/String;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity.smali:170:    sput-object v0, Lcom/lrj/kpmr/LoginActivity;->MENU_CFL:Ljava/lang/String;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity.smali:175:    sput-boolean v0, Lcom/lrj/kpmr/LoginActivity;->ISLOGIN:Z
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity.smali:195:    iput-object v0, p0, Lcom/lrj/kpmr/LoginActivity;->noticeH:Landroid/os/Handler;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity.smali:198:    new-instance v0, Lcom/lrj/kpmr/LoginActivity$1;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity.smali:200:    invoke-direct {v0, p0}, Lcom/lrj/kpmr/LoginActivity$1;-><init>(Lcom/lrj/kpmr/LoginActivity;)V
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity.smali:202:    iput-object v0, p0, Lcom/lrj/kpmr/LoginActivity;->noticeTick:Ljava/lang/Runnable;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity.smali:214:    sget-object v0, Lcom/lrj/kpmr/LoginActivity;->g:Lcom/lrj/kpmr/LoginActivity;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity.smali:222:    new-instance v1, Lcom/lrj/kpmr/LoginActivity$$ExternalSyntheticLambda6;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity.smali:224:    invoke-direct {v1, v0, p0, p1}, Lcom/lrj/kpmr/LoginActivity$$ExternalSyntheticLambda6;-><init>(Lcom/lrj/kpmr/LoginActivity;Ljava/lang/String;I)V
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity.smali:226:    invoke-virtual {v0, v1}, Lcom/lrj/kpmr/LoginActivity;->runOnUiThread(Ljava/lang/Runnable;)V
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity.smali:235:    sget-object v0, Lcom/lrj/kpmr/LoginActivity;->g:Lcom/lrj/kpmr/LoginActivity;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity.smali:243:    new-instance v1, Lcom/lrj/kpmr/LoginActivity$$ExternalSyntheticLambda5;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity.smali:245:    invoke-direct {v1, v0}, Lcom/lrj/kpmr/LoginActivity$$ExternalSyntheticLambda5;-><init>(Lcom/lrj/kpmr/LoginActivity;)V
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity.smali:247:    invoke-virtual {v0, v1}, Lcom/lrj/kpmr/LoginActivity;->runOnUiThread(Ljava/lang/Runnable;)V
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity.smali:256:    iget-boolean v0, p0, Lcom/lrj/kpmr/LoginActivity;->noticeOk:Z
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity.smali:264:    invoke-direct {p0}, Lcom/lrj/kpmr/LoginActivity;->nativeNoticeAccept()Z
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity.smali:273:    invoke-direct {p0}, Lcom/lrj/kpmr/LoginActivity;->paintNoticeBtn()V
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity.smali:276:    invoke-direct {p0}, Lcom/lrj/kpmr/LoginActivity;->nativeNoticeLeft()I
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity.smali:295:    invoke-virtual {p0, v1, v0}, Lcom/lrj/kpmr/LoginActivity;->getString(I[Ljava/lang/Object;)Ljava/lang/String;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity.smali:299:    invoke-direct {p0, v0}, Lcom/lrj/kpmr/LoginActivity;->toast(Ljava/lang/String;)V
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity.smali:305:    iput-boolean v1, p0, Lcom/lrj/kpmr/LoginActivity;->noticeOk:Z
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity.smali:308:    iget-object v0, p0, Lcom/lrj/kpmr/LoginActivity;->noticeH:Landroid/os/Handler;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity.smali:310:    iget-object v1, p0, Lcom/lrj/kpmr/LoginActivity;->noticeTick:Ljava/lang/Runnable;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity.smali:315:    iget-object v0, p0, Lcom/lrj/kpmr/LoginActivity;->notice:Landroid/view/View;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity.smali:322:    iget-boolean v0, p0, Lcom/lrj/kpmr/LoginActivity;->pendingAuto:Z
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity.smali:329:    iput-boolean v0, p0, Lcom/lrj/kpmr/LoginActivity;->pendingAuto:Z
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity.smali:332:    invoke-direct {p0}, Lcom/lrj/kpmr/LoginActivity;->submit()V
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity.smali:338:.method static synthetic lambda$ShowDialog$8(Lcom/lrj/kpmr/LoginActivity;Ljava/lang/String;I)V
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity.smali:344:    invoke-direct {p0, v0}, Lcom/lrj/kpmr/LoginActivity;->setBusy(Z)V
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity.smali:347:    iget-object v0, p0, Lcom/lrj/kpmr/LoginActivity;->status:Landroid/widget/TextView;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity.smali:364:    iget-object v0, p0, Lcom/lrj/kpmr/LoginActivity;->status:Landroid/widget/TextView;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity.smali:366:    invoke-virtual {p0}, Lcom/lrj/kpmr/LoginActivity;->getResources()Landroid/content/res/Resources;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity.smali:382:    invoke-virtual {p0}, Lcom/lrj/kpmr/LoginActivity;->getTheme()Landroid/content/res/Resources$Theme;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity.smali:407:.method static synthetic lambda$ShowMenu$7(Lcom/lrj/kpmr/LoginActivity;)V
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity.smali:413:    invoke-direct {p0, v0}, Lcom/lrj/kpmr/LoginActivity;->setBusy(Z)V
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity.smali:416:    invoke-direct {p0}, Lcom/lrj/kpmr/LoginActivity;->openMain()V
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity.smali:440:    iget-object p1, p0, Lcom/lrj/kpmr/LoginActivity;->autoBox:Landroid/widget/CheckBox;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity.smali:449:    iget-object p1, p0, Lcom/lrj/kpmr/LoginActivity;->autoBox:Landroid/widget/CheckBox;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity.smali:478:    iget-object p1, p0, Lcom/lrj/kpmr/LoginActivity;->saveBox:Landroid/widget/CheckBox;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity.smali:487:    iget-object p1, p0, Lcom/lrj/kpmr/LoginActivity;->saveBox:Landroid/widget/CheckBox;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity.smali:501:    invoke-direct {p0}, Lcom/lrj/kpmr/LoginActivity;->paste()V
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity.smali:510:    invoke-direct {p0}, Lcom/lrj/kpmr/LoginActivity;->submit()V
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity.smali:519:    invoke-direct {p0}, Lcom/lrj/kpmr/LoginActivity;->acceptNotice()V
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity.smali:528:    iget-object v0, p0, Lcom/lrj/kpmr/LoginActivity;->busy:Landroid/view/View;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity.smali:543:    iget-object v0, p0, Lcom/lrj/kpmr/LoginActivity;->status:Landroid/widget/TextView;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity.smali:549:    invoke-virtual {p0, p1}, Lcom/lrj/kpmr/LoginActivity;->getString(I)Ljava/lang/String;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity.smali:573:    invoke-static {p1, p2}, Lcom/lrj/kpmr/LoginActivity;->Check(Landroid/content/Context;Ljava/lang/String;)V
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity.smali:579:    iput-boolean v1, p0, Lcom/lrj/kpmr/LoginActivity;->logging:Z
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity.smali:606:    invoke-static {p1, p2}, Lcom/lrj/kpmr/LoginActivity;->ShowDialog(Ljava/lang/String;I)V
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity.smali:619:    iput-boolean v1, p0, Lcom/lrj/kpmr/LoginActivity;->logging:Z
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity.smali:650:    invoke-virtual {p0, v0}, Lcom/lrj/kpmr/LoginActivity;->startActivity(Landroid/content/Intent;)V
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity.smali:653:    invoke-virtual {p0}, Lcom/lrj/kpmr/LoginActivity;->finish()V
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity.smali:662:    invoke-direct {p0}, Lcom/lrj/kpmr/LoginActivity;->nativeNoticeLeft()I
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity.smali:677:    iget-object v2, p0, Lcom/lrj/kpmr/LoginActivity;->noticeGo:Landroid/widget/TextView;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity.smali:682:    iget-object v2, p0, Lcom/lrj/kpmr/LoginActivity;->noticeGo:Landroid/widget/TextView;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity.smali:687:    iget-object v2, p0, Lcom/lrj/kpmr/LoginActivity;->noticeGo:Landroid/widget/TextView;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity.smali:702:    iget-object v2, p0, Lcom/lrj/kpmr/LoginActivity;->noticeGo:Landroid/widget/TextView;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity.smali:708:    invoke-virtual {p0, v0}, Lcom/lrj/kpmr/LoginActivity;->getString(I)Ljava/lang/String;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity.smali:725:    invoke-virtual {p0, v1, v0}, Lcom/lrj/kpmr/LoginActivity;->getString(I[Ljava/lang/Object;)Ljava/lang/String;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity.smali:741:    invoke-virtual {p0, v0}, Lcom/lrj/kpmr/LoginActivity;->getSystemService(Ljava/lang/String;)Ljava/lang/Object;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity.smali:815:    invoke-virtual {p0, v0}, Lcom/lrj/kpmr/LoginActivity;->getString(I)Ljava/lang/String;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity.smali:819:    invoke-direct {p0, v0}, Lcom/lrj/kpmr/LoginActivity;->toast(Ljava/lang/String;)V
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity.smali:825:    iget-object v1, p0, Lcom/lrj/kpmr/LoginActivity;->keyBox:Landroid/widget/EditText;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity.smali:830:    iget-object v1, p0, Lcom/lrj/kpmr/LoginActivity;->keyBox:Landroid/widget/EditText;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity.smali:841:    invoke-virtual {p0, v0}, Lcom/lrj/kpmr/LoginActivity;->getString(I)Ljava/lang/String;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity.smali:845:    invoke-direct {p0, v0}, Lcom/lrj/kpmr/LoginActivity;->toast(Ljava/lang/String;)V
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity.smali:854:    invoke-virtual {p0, v0}, Lcom/lrj/kpmr/LoginActivity;->getString(I)Ljava/lang/String;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity.smali:858:    invoke-direct {p0, v0}, Lcom/lrj/kpmr/LoginActivity;->toast(Ljava/lang/String;)V
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity.smali:867:    invoke-virtual {p0, v0}, Lcom/lrj/kpmr/LoginActivity;->getString(I)Ljava/lang/String;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity.smali:871:    invoke-direct {p0, v0}, Lcom/lrj/kpmr/LoginActivity;->toast(Ljava/lang/String;)V
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity.smali:884:    invoke-virtual {p0, v0, v1}, Lcom/lrj/kpmr/LoginActivity;->getSharedPreferences(Ljava/lang/String;I)Landroid/content/SharedPreferences;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity.smali:895:    new-instance v0, Lcom/lrj/kpmr/LoginActivity$$ExternalSyntheticLambda7;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity.smali:897:    invoke-direct {v0, p0, p1}, Lcom/lrj/kpmr/LoginActivity$$ExternalSyntheticLambda7;-><init>(Lcom/lrj/kpmr/LoginActivity;Z)V
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity.smali:899:    invoke-virtual {p0, v0}, Lcom/lrj/kpmr/LoginActivity;->runOnUiThread(Ljava/lang/Runnable;)V
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity.smali:910:    iput-boolean v0, p0, Lcom/lrj/kpmr/LoginActivity;->noticeOk:Z
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity.smali:913:    invoke-direct {p0}, Lcom/lrj/kpmr/LoginActivity;->nativeNoticeArm()V
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity.smali:916:    iget-object v1, p0, Lcom/lrj/kpmr/LoginActivity;->notice:Landroid/view/View;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity.smali:921:    invoke-direct {p0}, Lcom/lrj/kpmr/LoginActivity;->paintNoticeBtn()V
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity.smali:924:    iget-object v0, p0, Lcom/lrj/kpmr/LoginActivity;->noticeH:Landroid/os/Handler;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity.smali:926:    iget-object v1, p0, Lcom/lrj/kpmr/LoginActivity;->noticeTick:Ljava/lang/Runnable;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity.smali:931:    iget-object v0, p0, Lcom/lrj/kpmr/LoginActivity;->noticeH:Landroid/os/Handler;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity.smali:933:    iget-object v1, p0, Lcom/lrj/kpmr/LoginActivity;->noticeTick:Ljava/lang/Runnable;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity.smali:946:    iget-boolean v0, p0, Lcom/lrj/kpmr/LoginActivity;->noticeOk:Z
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity.smali:950:    invoke-direct {p0}, Lcom/lrj/kpmr/LoginActivity;->nativeNoticeAccept()Z
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity.smali:960:    iget-object v0, p0, Lcom/lrj/kpmr/LoginActivity;->keyBox:Landroid/widget/EditText;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity.smali:986:    invoke-virtual {p0, v0}, Lcom/lrj/kpmr/LoginActivity;->getString(I)Ljava/lang/String;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity.smali:990:    invoke-static {v0, v2}, Lcom/lrj/kpmr/LoginActivity;->ShowDialog(Ljava/lang/String;I)V
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity.smali:996:    invoke-direct {p0}, Lcom/lrj/kpmr/LoginActivity;->prefs()Landroid/content/SharedPreferences;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity.smali:1005:    iget-object v3, p0, Lcom/lrj/kpmr/LoginActivity;->saveBox:Landroid/widget/CheckBox;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity.smali:1016:    iget-object v3, p0, Lcom/lrj/kpmr/LoginActivity;->autoBox:Landroid/widget/CheckBox;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity.smali:1027:    iget-object v3, p0, Lcom/lrj/kpmr/LoginActivity;->saveBox:Landroid/widget/CheckBox;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity.smali:1051:    iget-boolean v1, p0, Lcom/lrj/kpmr/LoginActivity;->logging:Z
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity.smali:1059:    iput-boolean v2, p0, Lcom/lrj/kpmr/LoginActivity;->logging:Z
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity.smali:1062:    invoke-direct {p0, v2}, Lcom/lrj/kpmr/LoginActivity;->setBusy(Z)V
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity.smali:1067:    new-instance v2, Lcom/lrj/kpmr/LoginActivity$$ExternalSyntheticLambda8;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity.smali:1069:    invoke-direct {v2, p0, p0, v0}, Lcom/lrj/kpmr/LoginActivity$$ExternalSyntheticLambda8;-><init>(Lcom/lrj/kpmr/LoginActivity;Landroid/content/Context;Ljava/lang/String;)V
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity.smali:1102:    iget-boolean v0, p0, Lcom/lrj/kpmr/LoginActivity;->noticeOk:Z
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity.smali:1107:    invoke-virtual {p0}, Lcom/lrj/kpmr/LoginActivity;->finish()V
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity.smali:1125:    sput-object p0, Lcom/lrj/kpmr/LoginActivity;->g:Lcom/lrj/kpmr/LoginActivity;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity.smali:1128:    invoke-virtual {p0}, Lcom/lrj/kpmr/LoginActivity;->getApplicationInfo()Landroid/content/pm/ApplicationInfo;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity.smali:1144:    invoke-virtual {p0}, Lcom/lrj/kpmr/LoginActivity;->getPackageName()Ljava/lang/String;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity.smali:1155:    invoke-direct {p0}, Lcom/lrj/kpmr/LoginActivity;->openMain()V
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity.smali:1164:    invoke-virtual {p0, p1}, Lcom/lrj/kpmr/LoginActivity;->setContentView(I)V
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity.smali:1169:    invoke-virtual {p0, p1}, Lcom/lrj/kpmr/LoginActivity;->findViewById(I)Landroid/view/View;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity.smali:1175:    iput-object p1, p0, Lcom/lrj/kpmr/LoginActivity;->keyBox:Landroid/widget/EditText;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity.smali:1180:    invoke-virtual {p0, p1}, Lcom/lrj/kpmr/LoginActivity;->findViewById(I)Landroid/view/View;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity.smali:1186:    iput-object p1, p0, Lcom/lrj/kpmr/LoginActivity;->saveBox:Landroid/widget/CheckBox;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity.smali:1191:    invoke-virtual {p0, p1}, Lcom/lrj/kpmr/LoginActivity;->findViewById(I)Landroid/view/View;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity.smali:1197:    iput-object p1, p0, Lcom/lrj/kpmr/LoginActivity;->autoBox:Landroid/widget/CheckBox;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity.smali:1202:    invoke-virtual {p0, p1}, Lcom/lrj/kpmr/LoginActivity;->findViewById(I)Landroid/view/View;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity.smali:1206:    iput-object p1, p0, Lcom/lrj/kpmr/LoginActivity;->busy:Landroid/view/View;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity.smali:1211:    invoke-virtual {p0, p1}, Lcom/lrj/kpmr/LoginActivity;->findViewById(I)Landroid/view/View;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity.smali:1217:    iput-object p1, p0, Lcom/lrj/kpmr/LoginActivity;->status:Landroid/widget/TextView;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity.smali:1222:    invoke-virtual {p0, p1}, Lcom/lrj/kpmr/LoginActivity;->findViewById(I)Landroid/view/View;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity.smali:1226:    iput-object p1, p0, Lcom/lrj/kpmr/LoginActivity;->notice:Landroid/view/View;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity.smali:1231:    invoke-virtual {p0, p1}, Lcom/lrj/kpmr/LoginActivity;->findViewById(I)Landroid/view/View;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity.smali:1237:    iput-object p1, p0, Lcom/lrj/kpmr/LoginActivity;->noticeGo:Landroid/widget/TextView;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity.smali:1240:    invoke-direct {p0}, Lcom/lrj/kpmr/LoginActivity;->prefs()Landroid/content/SharedPreferences;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity.smali:1263:    iget-object v3, p0, Lcom/lrj/kpmr/LoginActivity;->saveBox:Landroid/widget/CheckBox;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity.smali:1268:    iget-object v3, p0, Lcom/lrj/kpmr/LoginActivity;->autoBox:Landroid/widget/CheckBox;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity.smali:1275:    iget-object v0, p0, Lcom/lrj/kpmr/LoginActivity;->keyBox:Landroid/widget/EditText;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity.smali:1289:    iget-object v0, p0, Lcom/lrj/kpmr/LoginActivity;->saveBox:Landroid/widget/CheckBox;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity.smali:1291:    new-instance v3, Lcom/lrj/kpmr/LoginActivity$$ExternalSyntheticLambda0;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity.smali:1293:    invoke-direct {v3, p0, p1}, Lcom/lrj/kpmr/LoginActivity$$ExternalSyntheticLambda0;-><init>(Lcom/lrj/kpmr/LoginActivity;Landroid/content/SharedPreferences;)V
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity.smali:1298:    iget-object v0, p0, Lcom/lrj/kpmr/LoginActivity;->autoBox:Landroid/widget/CheckBox;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity.smali:1300:    new-instance v3, Lcom/lrj/kpmr/LoginActivity$$ExternalSyntheticLambda1;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity.smali:1302:    invoke-direct {v3, p0, p1}, Lcom/lrj/kpmr/LoginActivity$$ExternalSyntheticLambda1;-><init>(Lcom/lrj/kpmr/LoginActivity;Landroid/content/SharedPreferences;)V
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity.smali:1309:    invoke-virtual {p0, p1}, Lcom/lrj/kpmr/LoginActivity;->findViewById(I)Landroid/view/View;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity.smali:1313:    new-instance v0, Lcom/lrj/kpmr/LoginActivity$$ExternalSyntheticLambda2;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity.smali:1315:    invoke-direct {v0, p0}, Lcom/lrj/kpmr/LoginActivity$$ExternalSyntheticLambda2;-><init>(Lcom/lrj/kpmr/LoginActivity;)V
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity.smali:1322:    invoke-virtual {p0, p1}, Lcom/lrj/kpmr/LoginActivity;->findViewById(I)Landroid/view/View;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity.smali:1326:    new-instance v0, Lcom/lrj/kpmr/LoginActivity$$ExternalSyntheticLambda3;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity.smali:1328:    invoke-direct {v0, p0}, Lcom/lrj/kpmr/LoginActivity$$ExternalSyntheticLambda3;-><init>(Lcom/lrj/kpmr/LoginActivity;)V
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity.smali:1333:    iget-object p1, p0, Lcom/lrj/kpmr/LoginActivity;->noticeGo:Landroid/widget/TextView;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity.smali:1335:    new-instance v0, Lcom/lrj/kpmr/LoginActivity$$ExternalSyntheticLambda4;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity.smali:1337:    invoke-direct {v0, p0}, Lcom/lrj/kpmr/LoginActivity$$ExternalSyntheticLambda4;-><init>(Lcom/lrj/kpmr/LoginActivity;)V
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity.smali:1344:    iget-object p1, p0, Lcom/lrj/kpmr/LoginActivity;->keyBox:Landroid/widget/EditText;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity.smali:1365:    iput-boolean p1, p0, Lcom/lrj/kpmr/LoginActivity;->pendingAuto:Z
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity.smali:1369:    invoke-direct {p0}, Lcom/lrj/kpmr/LoginActivity;->startNotice()V
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity.smali:1378:    iget-object v0, p0, Lcom/lrj/kpmr/LoginActivity;->noticeH:Landroid/os/Handler;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity.smali:1385:    sget-object v0, Lcom/lrj/kpmr/LoginActivity;->g:Lcom/lrj/kpmr/LoginActivity;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity.smali:1390:    sput-object v1, Lcom/lrj/kpmr/LoginActivity;->g:Lcom/lrj/kpmr/LoginActivity;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity$1.smali:1:.class Lcom/lrj/kpmr/LoginActivity$1;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity$1.smali:3:.source "LoginActivity.java"
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity$1.smali:11:    value = Lcom/lrj/kpmr/LoginActivity;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity$1.smali:21:.field final synthetic this$0:Lcom/lrj/kpmr/LoginActivity;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity$1.smali:25:.method constructor <init>(Lcom/lrj/kpmr/LoginActivity;)V
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity$1.smali:37:    iput-object p1, p0, Lcom/lrj/kpmr/LoginActivity$1;->this$0:Lcom/lrj/kpmr/LoginActivity;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity$1.smali:50:    iget-object v0, p0, Lcom/lrj/kpmr/LoginActivity$1;->this$0:Lcom/lrj/kpmr/LoginActivity;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity$1.smali:52:    invoke-static {v0}, Lcom/lrj/kpmr/LoginActivity;->-$$Nest$fgetnoticeOk(Lcom/lrj/kpmr/LoginActivity;)Z
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity$1.smali:62:    iget-object v0, p0, Lcom/lrj/kpmr/LoginActivity$1;->this$0:Lcom/lrj/kpmr/LoginActivity;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity$1.smali:64:    invoke-static {v0}, Lcom/lrj/kpmr/LoginActivity;->-$$Nest$mpaintNoticeBtn(Lcom/lrj/kpmr/LoginActivity;)V
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity$1.smali:67:    iget-object v0, p0, Lcom/lrj/kpmr/LoginActivity$1;->this$0:Lcom/lrj/kpmr/LoginActivity;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity$1.smali:69:    invoke-static {v0}, Lcom/lrj/kpmr/LoginActivity;->-$$Nest$mnativeNoticeLeft(Lcom/lrj/kpmr/LoginActivity;)I
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity$1.smali:76:    iget-object v0, p0, Lcom/lrj/kpmr/LoginActivity$1;->this$0:Lcom/lrj/kpmr/LoginActivity;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity$1.smali:78:    invoke-static {v0}, Lcom/lrj/kpmr/LoginActivity;->-$$Nest$fgetnoticeH(Lcom/lrj/kpmr/LoginActivity;)Landroid/os/Handler;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity$$ExternalSyntheticLambda8.smali:1:.class public final synthetic Lcom/lrj/kpmr/LoginActivity$$ExternalSyntheticLambda8;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity$$ExternalSyntheticLambda8.smali:10:.field public final synthetic f$0:Lcom/lrj/kpmr/LoginActivity;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity$$ExternalSyntheticLambda8.smali:18:.method public synthetic constructor <init>(Lcom/lrj/kpmr/LoginActivity;Landroid/content/Context;Ljava/lang/String;)V
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity$$ExternalSyntheticLambda8.smali:24:    iput-object p1, p0, Lcom/lrj/kpmr/LoginActivity$$ExternalSyntheticLambda8;->f$0:Lcom/lrj/kpmr/LoginActivity;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity$$ExternalSyntheticLambda8.smali:26:    iput-object p2, p0, Lcom/lrj/kpmr/LoginActivity$$ExternalSyntheticLambda8;->f$1:Landroid/content/Context;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity$$ExternalSyntheticLambda8.smali:28:    iput-object p3, p0, Lcom/lrj/kpmr/LoginActivity$$ExternalSyntheticLambda8;->f$2:Ljava/lang/String;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity$$ExternalSyntheticLambda8.smali:39:    iget-object v0, p0, Lcom/lrj/kpmr/LoginActivity$$ExternalSyntheticLambda8;->f$0:Lcom/lrj/kpmr/LoginActivity;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity$$ExternalSyntheticLambda8.smali:41:    iget-object v1, p0, Lcom/lrj/kpmr/LoginActivity$$ExternalSyntheticLambda8;->f$1:Landroid/content/Context;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity$$ExternalSyntheticLambda8.smali:43:    iget-object v2, p0, Lcom/lrj/kpmr/LoginActivity$$ExternalSyntheticLambda8;->f$2:Ljava/lang/String;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity$$ExternalSyntheticLambda8.smali:45:    invoke-static {v0, v1, v2}, Lcom/lrj/kpmr/LoginActivity;->$r8$lambda$cYZfmygDp3-COBu_BlOGQr5UtbI(Lcom/lrj/kpmr/LoginActivity;Landroid/content/Context;Ljava/lang/String;)V
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/MainActivity.smali:1795:    sget-boolean v0, Lcom/lrj/kpmr/LoginActivity;->ISLOGIN:Z
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/MainActivity.smali:1802:    const-class v0, Lcom/lrj/kpmr/LoginActivity;
+
+========== 6. FILE SUMMARY ==========
+469

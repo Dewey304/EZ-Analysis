@@ -1,0 +1,23 @@
+===== BUILD TOOLS =====
+total 11K
+drwx------. 3 test test 3.4K Dec  7 15:19 .
+drwx------. 7 test test 3.4K Dec  7 15:19 ..
+drwx------. 6 test test 3.4K Dec  7 15:19 29.0.3
+
+===== SDK DIRECTORIES =====
+total 29K
+drwx------. 7 test test 3.4K Dec  7 15:19 .
+drwxr-xr-x. 5 test test 3.4K Dec  7 15:19 ..
+-rw-------. 1 test test   16 Oct 14  2020 .knownPackages
+drwx------. 3 test test 3.4K Dec  7 15:19 build-tools
+drwx------. 2 test test 3.4K Dec  7 15:19 licenses
+drwx------. 5 test test 3.4K Dec  7 15:19 platform-tools
+drwx------. 3 test test 3.4K Dec  7 15:19 platforms
+drwxr-xr-x. 5 test test 3.4K Dec  7 15:19 tools
+
+===== SEARCH DEXDUMP =====
+/opt/android_sdk/build-tools/29.0.3/dexdump
+
+===== CHECK OTHER DEX UTILITIES =====
+dexdump: /opt/android_sdk/build-tools/29.0.3/dexdump
+dex2oat: dexdump64: baksmali: jadx: apktool: 

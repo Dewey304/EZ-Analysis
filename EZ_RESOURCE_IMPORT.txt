@@ -1,0 +1,18 @@
+========== COPY ORIGINAL ASSETS ==========
+ASSETS_COPY=0
+
+========== COPY NATIVE LIBRARY ==========
+NATIVE_COPY=0
+
+========== VERIFY COPIED FILES ==========
+-rw-------. 1 test test 3.4M Dec  7 22:21 /storage/internal_new/EZ_REBUILD/app/src/main/assets/aov_tex.bin
+-rw-------. 1 test test 807K Dec  7 22:21 /storage/internal_new/EZ_REBUILD/app/src/main/assets/talent_tex.bin
+total 24M
+-rw-------. 1 test test 24M Dec  7 22:21 libdfhotfix.so
+
+========== SHA256 CHECK ==========
+146938e3b7890083cf9da82156c7683361041eecdcf6ea97805de2d6e99fa56d  /storage/internal_new/project/EZ_2.5/lib/arm64-v8a/libdfhotfix.so
+146938e3b7890083cf9da82156c7683361041eecdcf6ea97805de2d6e99fa56d  /storage/internal_new/EZ_REBUILD/app/src/main/jniLibs/arm64-v8a/libdfhotfix.so
+
+========== PROJECT SIZE ==========
+28M	/storage/internal_new/EZ_REBUILD/app/src/main

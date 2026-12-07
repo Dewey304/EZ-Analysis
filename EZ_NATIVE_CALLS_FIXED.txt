@@ -1,0 +1,187 @@
+========== 1. ALL CHECK REFERENCES ==========
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity.smali:129:.method static bridge synthetic -$$Nest$mnativeNoticeLeft(Lcom/lrj/kpmr/LoginActivity;)I
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity.smali:132:    invoke-direct {p0}, Lcom/lrj/kpmr/LoginActivity;->nativeNoticeLeft()I
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity.smali:207:.method public static native Check(Landroid/content/Context;Ljava/lang/String;)V
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity.smali:264:    invoke-direct {p0}, Lcom/lrj/kpmr/LoginActivity;->nativeNoticeAccept()Z
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity.smali:276:    invoke-direct {p0}, Lcom/lrj/kpmr/LoginActivity;->nativeNoticeLeft()I
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity.smali:573:    invoke-static {p1, p2}, Lcom/lrj/kpmr/LoginActivity;->Check(Landroid/content/Context;Ljava/lang/String;)V
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity.smali:625:.method private native nativeNoticeAccept()Z
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity.smali:628:.method private native nativeNoticeArm()V
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity.smali:631:.method private native nativeNoticeLeft()I
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity.smali:662:    invoke-direct {p0}, Lcom/lrj/kpmr/LoginActivity;->nativeNoticeLeft()I
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity.smali:913:    invoke-direct {p0}, Lcom/lrj/kpmr/LoginActivity;->nativeNoticeArm()V
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity.smali:950:    invoke-direct {p0}, Lcom/lrj/kpmr/LoginActivity;->nativeNoticeAccept()Z
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity$1.smali:69:    invoke-static {v0}, Lcom/lrj/kpmr/LoginActivity;->-$$Nest$mnativeNoticeLeft(Lcom/lrj/kpmr/LoginActivity;)I
+
+========== 2. LOGIN NATIVE DECLARATIONS ==========
+129:.method static bridge synthetic -$$Nest$mnativeNoticeLeft(Lcom/lrj/kpmr/LoginActivity;)I
+132:    invoke-direct {p0}, Lcom/lrj/kpmr/LoginActivity;->nativeNoticeLeft()I
+207:.method public static native Check(Landroid/content/Context;Ljava/lang/String;)V
+264:    invoke-direct {p0}, Lcom/lrj/kpmr/LoginActivity;->nativeNoticeAccept()Z
+276:    invoke-direct {p0}, Lcom/lrj/kpmr/LoginActivity;->nativeNoticeLeft()I
+573:    invoke-static {p1, p2}, Lcom/lrj/kpmr/LoginActivity;->Check(Landroid/content/Context;Ljava/lang/String;)V
+625:.method private native nativeNoticeAccept()Z
+628:.method private native nativeNoticeArm()V
+631:.method private native nativeNoticeLeft()I
+662:    invoke-direct {p0}, Lcom/lrj/kpmr/LoginActivity;->nativeNoticeLeft()I
+913:    invoke-direct {p0}, Lcom/lrj/kpmr/LoginActivity;->nativeNoticeArm()V
+950:    invoke-direct {p0}, Lcom/lrj/kpmr/LoginActivity;->nativeNoticeAccept()Z
+
+========== 3. MAIN ACTIVITY LOGIN GATE ==========
+
+    goto :goto_22
+
+    :cond_21
+    move v0, v1
+
+    :goto_22
+    iput-boolean v0, p0, Lcom/lrj/kpmr/MainActivity;->factory:Z
+
+    if-eqz v0, :cond_31
+
+    .line 66
+    new-instance p1, Lcom/lrj/kpmr/Clone;
+
+    invoke-direct {p1, p0}, Lcom/lrj/kpmr/Clone;-><init>(Landroid/app/Activity;)V
+
+    iput-object p1, p0, Lcom/lrj/kpmr/MainActivity;->clone:Lcom/lrj/kpmr/Clone;
+
+    .line 67
+    invoke-virtual {p1}, Lcom/lrj/kpmr/Clone;->open()V
+
+    return-void
+
+    .line 70
+    :cond_31
+    sget-boolean v0, Lcom/lrj/kpmr/LoginActivity;->ISLOGIN:Z
+
+    if-nez v0, :cond_43
+
+    .line 71
+    new-instance p1, Landroid/content/Intent;
+
+    const-class v0, Lcom/lrj/kpmr/LoginActivity;
+
+    invoke-direct {p1, p0, v0}, Landroid/content/Intent;-><init>(Landroid/content/Context;Ljava/lang/Class;)V
+
+    invoke-virtual {p0, p1}, Lcom/lrj/kpmr/MainActivity;->startActivity(Landroid/content/Intent;)V
+
+    .line 72
+    invoke-virtual {p0}, Lcom/lrj/kpmr/MainActivity;->finish()V
+
+    return-void
+
+    :cond_43
+    const/4 v0, 0x0
+
+    .line 75
+    invoke-virtual {p0, v0}, Lcom/lrj/kpmr/MainActivity;->getExternalFilesDir(Ljava/lang/String;)Ljava/io/File;
+
+    .line 76
+    invoke-direct {p0}, Lcom/lrj/kpmr/MainActivity;->nativeCreate()V
+
+    if-nez p1, :cond_4f
+
+    .line 78
+    invoke-direct {p0}, Lcom/lrj/kpmr/MainActivity;->askRemoveFactory()V
+
+========== 4. LOGIN CHECK IMPLEMENTATION CALL ==========
+
+    move-result-object p1
+
+    goto :goto_18
+
+    :cond_16
+    const-string p1, ""
+
+    :goto_18
+    invoke-virtual {v0, p1}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
+
+    return-void
+.end method
+
+.method private synthetic lambda$submit$5(Landroid/content/Context;Ljava/lang/String;)V
+    .registers 5
+
+    const-string v0, "L\u1ed7i \u0111\u0103ng nh\u1eadp: "
+
+    const/4 v1, 0x0
+
+    .line 204
+    :try_start_3
+    invoke-static {p1, p2}, Lcom/lrj/kpmr/LoginActivity;->Check(Landroid/content/Context;Ljava/lang/String;)V
+    :try_end_6
+    .catchall {:try_start_3 .. :try_end_6} :catchall_9
+
+    .line 208
+    :goto_6
+    iput-boolean v1, p0, Lcom/lrj/kpmr/LoginActivity;->logging:Z
+
+    goto :goto_20
+
+    :catchall_9
+    move-exception p1
+
+    .line 206
+    :try_start_a
+    new-instance p2, Ljava/lang/StringBuilder;
+
+    invoke-direct {p2, v0}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {p1}, Ljava/lang/Throwable;->getMessage()Ljava/lang/String;
+
+    move-result-object p1
+
+    invoke-virtual {p2, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    move-result-object p1
+
+    invoke-virtual {p1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p1
+
+    const/4 p2, 0x1
+
+    invoke-static {p1, p2}, Lcom/lrj/kpmr/LoginActivity;->ShowDialog(Ljava/lang/String;I)V
+    :try_end_1f
+    .catchall {:try_start_a .. :try_end_1f} :catchall_21
+
+    goto :goto_6
+
+    :goto_20
+    return-void
+
+    :catchall_21
+    move-exception p1
+
+    .line 208
+    iput-boolean v1, p0, Lcom/lrj/kpmr/LoginActivity;->logging:Z
+
+    .line 209
+    throw p1
+.end method
+
+.method private native nativeNoticeAccept()Z
+.end method
+
+.method private native nativeNoticeArm()V
+.end method
+
+
+========== 5. USER SERVICE NATIVE REFERENCES ==========
+7:.field private static nativeReady:Z
+33:    sget-boolean v0, Lcom/lrj/kpmr/UserService;->nativeReady:Z
+41:    const-string v0, "dfhotfix"
+48:    sput-boolean v0, Lcom/lrj/kpmr/UserService;->nativeReady:Z
+53:.method private static native nativeDeploy([B)I
+56:.method private static native nativeExit()V
+68:    invoke-static {p1}, Lcom/lrj/kpmr/UserService;->nativeDeploy([B)I
+82:    invoke-static {}, Lcom/lrj/kpmr/UserService;->nativeExit()V
+
+========== 6. OTHER CLASSES USING LOGIN STATE ==========
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity.smali:7:.field public static EXPTIME:Ljava/lang/String; = null
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity.smali:9:.field public static ISLOGIN:Z = false
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity.smali:158:    sput-object v0, Lcom/lrj/kpmr/LoginActivity;->KEY:Ljava/lang/String;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity.smali:161:    sput-object v0, Lcom/lrj/kpmr/LoginActivity;->EXPTIME:Ljava/lang/String;
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/LoginActivity.smali:175:    sput-boolean v0, Lcom/lrj/kpmr/LoginActivity;->ISLOGIN:Z
+/storage/internal_new/EZ_SMALI/com/lrj/kpmr/MainActivity.smali:1795:    sget-boolean v0, Lcom/lrj/kpmr/LoginActivity;->ISLOGIN:Z
